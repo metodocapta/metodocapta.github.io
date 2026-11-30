@@ -29,7 +29,7 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -46,7 +46,7 @@
    "http_status": 403,
    "url_final": "https://www.gov.br/mds/pt-br/acesso-a-informacao/licitacoes-e-contratos/editais-abertos/editais-2026-1/edital-de-chamamento-publico-no-012026.pdf",
    "link_classe": "bloqueado",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "EDITAL DE CHAMAMENTO PÚBLICO N° 01/2026 – SEAS",
@@ -79,7 +79,7 @@
    "http_status": null,
    "url_final": "https://www.seas.am.gov.br/edital-de-chamamento-publico-n-01-2026-seas/",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 01/2026 - CultBR Editais",
@@ -108,11 +108,11 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 404,
    "url_final": "https://culteditais.cultura.gov.br/oportunidade/13250/",
    "link_classe": "morto",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Edital de Fomento Multiartes | Secretaria da Cultura",
@@ -141,11 +141,11 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://www.cultura.pr.gov.br/Pagina/Edital-de-Fomento-Multiartes",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Editais de fomento - Ministério da Igualdade Racial",
@@ -177,7 +177,7 @@
    "http_status": 200,
    "url_final": "https://www.gov.br/igualdaderacial/pt-br/assuntos/editais/editais-de-fomento",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Edital Acessível | Edital de Fomento Multiartes | Secretaria ...",
@@ -206,11 +206,11 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://www.cultura.pr.gov.br/Pagina/Edital-Acessivel-Edital-de-Fomento-Multiartes",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "CHAMAMENTO PÚBLICO Nº 06/2026 – PROCESSO Nº 23713/2026",
@@ -239,7 +239,7 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -257,7 +257,7 @@
    "http_status": 200,
    "url_final": "https://planaltina.go.gov.br/chamamento-publico-no-06-2026-processo-no-23713-2026/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "CHAMAMENTO PÚBLICO N° 008/SME/2026 - Seleção de Organização ...",
@@ -286,7 +286,7 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -300,7 +300,7 @@
    "http_status": 200,
    "url_final": "https://itaqua.sp.gov.br/publicacoes/licitacao.php?id=2792",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Chamada Pública nº 034/2026 - Ipea",
@@ -343,7 +343,7 @@
    "http_status": 200,
    "url_final": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16523-chamada-publica-n-034-2026",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "EDITAL DE CHAMAMENTO PÚBLICO N 002/2026 – FOMENTO CULTURAL ...",
@@ -372,11 +372,11 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 404,
    "url_final": "https://culteditais.cultura.gov.br/oportunidade/11851/",
    "link_classe": "morto",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Editais - Aldir Blanc Sergipe",
@@ -408,7 +408,7 @@
    "http_status": 200,
    "url_final": "https://aldirblanc.se.gov.br/editais",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 01/2026 – ALDIR BLANC ...",
@@ -439,11 +439,11 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://novaveneza.go.gov.br/edital-de-chamamento-publico-no-01-2026/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 52/2026",
@@ -472,11 +472,11 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://saojeronimo.rs.gov.br/pagina/id/1108/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "CHAMAMENTO PÚBLICO Nº 001/2026 – ALDIR BLANC",
@@ -505,7 +505,7 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -521,7 +521,7 @@
    "http_status": 200,
    "url_final": "https://santaremnovo.pa.gov.br/chamamento-publico-no-001-2026-aldir-blanc/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "CHAMAMENTO PÚBLICO 01_2026_Completo_docx - gov.br",
@@ -550,11 +550,11 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 403,
    "url_final": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/licitacoes-e-contratos/licitacoes/rfb/unidades-federativas-uf/mg/drf-jfa-uasg-170092/2026/chamamento-publico/chamamento-publico-drf-jfa-01_2026.pdf/@@download/file",
    "link_classe": "bloqueado",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Edital de Chamamento Público SNSA/MCID nº 01/2026 - gov.br",
@@ -583,11 +583,11 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 403,
    "url_final": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico/edital-de-chamamento-publico-snsa-mcid-no-01-2026",
    "link_classe": "bloqueado",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "SELEÇÃO DE CATADORES DE MATERIAIS RECICLÁVEIS E/OU REUTILIZÁVEIS",
@@ -616,7 +616,7 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "RG e CPF dos dirigentes",
@@ -627,7 +627,7 @@
    "http_status": 200,
    "url_final": "https://assistenciasocial.se.gov.br/wp-content/uploads/2026/05/EDITAL-DE-CHAMAMENTO-PUBLICO-N-02.2026-SELECAO-DE-CATADORES-DE-MATERIAIS-RECICLAVEIS-E.OU-REUTILIZAVEIS.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "ABERTURA DE CHAMAMENTO PÚBLICO SMASDH Nº 04/2026",
@@ -659,7 +659,7 @@
    "http_status": 200,
    "url_final": "https://prefeitura.pbh.gov.br/assistencia-social-e-direitos-humanos/chamamentos-publicos/termo-de-colaboracao-04-2026",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Edital 2026 — Lei Estadual de Incentivo ao Esporte ...",
@@ -688,7 +688,7 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -704,7 +704,7 @@
    "http_status": 200,
    "url_final": "https://esportes.pe.gov.br/editais/lei-estadual-de-incentivo-ao-esporte-2026",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "EDITAL DE CHAMADA PÚBLICA No 001/2026 PARA PROJETOS DE ...",
@@ -733,11 +733,11 @@
     "em": "2026-11-27",
     "modelo": "jev-1.14.0"
    },
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://www.cachoeiro.es.gov.br/site-pmci/wp-content/uploads/editais/2026/08/edital-fia-2026-revisado-assinado.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Edital de Selecao Publica FI 2026 vFinal - bndes.gov.br",
@@ -747,11 +747,11 @@
    "prazo": "",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://www.bndes.gov.br/wps/wcm/connect/site/3d4ff94b-43f8-4dbc-80a0-5080cafbb820/Edital+de+Selecao+Publica+FI+2026.pdf?MOD=AJPERES",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "FUNDO_IDOSO",
     "prob": 1.0,
@@ -780,7 +780,7 @@
    "prazo": "",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "Comprovação de experiência"
@@ -790,7 +790,7 @@
    "http_status": null,
    "url_final": "https://prefeitura.sp.gov.br/web/direitos_humanos/w/prefeitura-de-são-paulo-lança-edital-para-fundo-municipal-da-pessoa-idosa-com-investimento-de-mais-12-milhões-de-reais",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "FUNDO_IDOSO",
     "prob": 0.95,
@@ -822,7 +822,7 @@
    "http_status": null,
    "url_final": "https://www.bnb.gov.br/documents/45887/10205353/EDITAL+SOCIAL+-+IDOSO_2026.pdf/e44f5d98-eee2-b676-8878-ec5018975c5c?t=1786133274287",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "FUNDO_IDOSO",
     "prob": 0.48,
@@ -851,13 +851,13 @@
    "prazo": "2026-10-20",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "prazo_fonte": "documento",
    "prazo_gatilho": "envio",
    "http_status": 403,
    "url_final": "https://www.gov.br/mda/pt-br/acesso-a-informacao/participacao-social/Editais-de-chamamento-publico/2026/edital-de-chamamento-publico-no-02-2026-seab/sei_57839206_edital-1.pdf",
    "link_classe": "bloqueado",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "MROSC",
     "prob": 0.99,
@@ -886,7 +886,7 @@
    "prazo": "",
    "mecanismo": "LIR",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -905,7 +905,7 @@
    "http_status": 200,
    "url_final": "https://reserva.pr.gov.br/wp-content/uploads/2026/03/Edital-de-Chamada-Publica-n.o-001-2026-Cooperativas-ou-Associacao-Catadores-de-Reciclavel-1.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "MROSC",
     "prob": 0.93,
@@ -934,11 +934,11 @@
    "prazo": "",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://www.gov.br/florestal/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico/edital-de-chamamento-publico-sfb-n-01-2026/edital-fndf-01-2026-apresentacao-sintese.pdf/@@display-file/file",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "MROSC",
     "prob": 0.65,
@@ -967,11 +967,11 @@
    "prazo": "",
    "mecanismo": "LIR",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://www.casadamoeda.gov.br/arquivos/pcmb/negocios/chamamento-publico/selecao-de-assoc-cooperat-de-catadores-de-mat-reciclaveis-2026/edital-selecao-de-assoc-cooperat-de-catadores-de-mat-reciclaveis-2026.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "LIR",
     "prob": 0.7,
@@ -1000,7 +1000,7 @@
    "prazo": "",
    "mecanismo": "LIR",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -1013,7 +1013,7 @@
    "http_status": 200,
    "url_final": "https://limpurb.salvador.ba.gov.br/wp-content/uploads/2026/01/1.-Edital-de-Chamamento-Publico.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "LIR",
     "prob": 0.6,
@@ -1042,7 +1042,7 @@
    "prazo": "",
    "mecanismo": "LIR",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -1057,7 +1057,7 @@
    "http_status": 200,
    "url_final": "https://www.jacarei.sp.gov.br/wp-content/uploads/2026/06/EDITAL-DE-CHAMAMENTO-PUBLICO.REV03-assinado-2.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "MROSC",
     "prob": 0.96,
@@ -1086,11 +1086,11 @@
    "prazo": "",
    "mecanismo": "MROSC",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://www.paudalho.pe.gov.br/portal/publicacao/termo-de-fomento-n-o-005-2026/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "MROSC",
     "prob": 0.76,
@@ -1122,7 +1122,7 @@
    "http_status": 200,
    "url_final": "https://www.rioverde.go.gov.br/download/cooperativa-de-trabalho-de-catadores-de-material-reciclavel-em-geral-do-sudoeste-goiano-coop-recicla-22/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "MROSC",
     "prob": 0.94,
@@ -1151,7 +1151,7 @@
    "prazo": "",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -1171,7 +1171,7 @@
    "http_status": 200,
    "url_final": "https://saude.sp.gov.br/ses/perfil/cidadao/homepage/outros-destaques/editais-de-chamamento-publico",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "MROSC",
     "prob": 0.6,
@@ -1200,11 +1200,11 @@
    "prazo": "",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 403,
    "url_final": "https://www.gov.br/gestao/pt-br/acesso-a-informacao/licitacoes-e-contratos/doacoes/chamamentos-publicos",
    "link_classe": "bloqueado",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "OUTRO",
     "prob": 0.91,
@@ -1233,13 +1233,13 @@
    "prazo": "2026-10-19",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "prazo_fonte": "documento",
    "prazo_gatilho": "prazo",
    "http_status": 200,
    "url_final": "https://educacao.sme.prefeitura.sp.gov.br/chamamento-publico/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "MROSC",
     "prob": 1.0,
@@ -1268,11 +1268,11 @@
    "prazo": "",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 403,
    "url_final": "https://www.serpro.gov.br/consultas-publicas",
    "link_classe": "bloqueado",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "OUTRO",
     "prob": 0.81,
@@ -1304,7 +1304,7 @@
    "http_status": 200,
    "url_final": "https://www.gov.br/senappen/pt-br/acesso-a-informacao/licitacoes-e-contratos/licitacoes/chamamento-publico",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "MROSC",
     "prob": 0.85,
@@ -1333,7 +1333,7 @@
    "prazo": "",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNDT (trabalhista)",
@@ -1345,7 +1345,7 @@
    "http_status": 200,
    "url_final": "https://cpc.cps.sp.gov.br/chamamento-publico/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "OUTRO",
     "prob": 0.79,
@@ -1374,7 +1374,7 @@
    "prazo": "",
    "mecanismo": "LIR",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -1389,7 +1389,7 @@
    "http_status": 200,
    "url_final": "https://camboriu.sc.gov.br/wp-content/uploads/2026/02/Edital-no-001.2026.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "LIR",
     "prob": 0.65,
@@ -1418,11 +1418,11 @@
    "prazo": "",
    "mecanismo": "LIR",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 200,
    "url_final": "https://camboriu.sc.gov.br/wp-content/uploads/2025/08/1754328920_edicao_4905_assinada-1.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "LIR",
     "prob": 0.71,
@@ -1451,7 +1451,7 @@
    "prazo": "",
    "mecanismo": "LIR",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "RG e CPF dos dirigentes",
@@ -1462,7 +1462,7 @@
    "http_status": 200,
    "url_final": "https://assistenciasocial.se.gov.br/wp-content/uploads/2026/07/EDITAL-02.2026-SELECAO-DE-CATADORES-ESTACAO-ACOLHER.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "jev": {
     "mecanismo": "OUTRO",
     "prob": 0.9,
@@ -1494,7 +1494,26 @@
    "http_status": 404,
    "url_final": "https://mapacultural.pa.gov.br/oportunidade/2107/",
    "link_classe": "morto",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "PNAB",
+    "prob": 0.6,
+    "confianca": 0.56,
+    "naturezas": {
+     "associacao": 0.65,
+     "fundacao": 0.52,
+     "cooperativa": 0.52,
+     "federacao": 0.38
+    },
+    "resultado": {
+     "prob": 0.27,
+     "base": "trecho",
+     "carga": 240
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "Edital de Chamamento Público - seplad.pa.gov.br",
@@ -1504,7 +1523,7 @@
    "prazo": "",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ"
@@ -1514,7 +1533,26 @@
    "http_status": 200,
    "url_final": "https://www.seplad.pa.gov.br/chamamento-pub-jun-2026/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 0.74,
+    "confianca": 0.71,
+    "naturezas": {
+     "associacao": 0.48,
+     "fundacao": 0.35,
+     "cooperativa": 0.39,
+     "federacao": 0.29
+    },
+    "resultado": {
+     "prob": 0.22,
+     "base": "documento",
+     "carga": 3425
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 003/2026 SELEÇÃO DE PROJETOS ...",
@@ -1527,7 +1565,26 @@
    "http_status": 404,
    "url_final": "https://mapacultural.pa.gov.br/oportunidade/2068/",
    "link_classe": "morto",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "PNAB",
+    "prob": 0.69,
+    "confianca": 0.66,
+    "naturezas": {
+     "associacao": 0.7,
+     "fundacao": 0.57,
+     "cooperativa": 0.54,
+     "federacao": 0.38
+    },
+    "resultado": {
+     "prob": 0.3,
+     "base": "trecho",
+     "carga": 240
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "EDITAL DE CHAMAMENTO PÚBLICO No 001/2026 - itupiranga.pa.gov.br",
@@ -1550,7 +1607,26 @@
    "http_status": 200,
    "url_final": "https://itupiranga.pa.gov.br/wp-content/uploads/2026/11/EDITAL-DE-CHAMAMENTO-PUBLICO-No-001-2026-ABONO-PRECATORIO-FUNDEF-MUNICIPIO-DE-ITUPIRANGA_PA.pdf",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 0.97,
+    "confianca": 0.97,
+    "naturezas": {
+     "associacao": 0.08,
+     "fundacao": 0.09,
+     "cooperativa": 0.06,
+     "federacao": 0.09
+    },
+    "resultado": {
+     "prob": 0.04,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "CHAMAMENTO PÚBLICO 02/2026 - SR/PF/PA — Polícia Federal",
@@ -1560,11 +1636,30 @@
    "prazo": "",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "http_status": 403,
    "url_final": "https://www.gov.br/pf/pt-br/assuntos/licitacoes/2026/para/dispensa-de-licitacao/chamamento-publico-02-2026-sr-pf-pa",
    "link_classe": "bloqueado",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 0.93,
+    "confianca": 0.92,
+    "naturezas": {
+     "associacao": 0.37,
+     "fundacao": 0.35,
+     "cooperativa": 0.3,
+     "federacao": 0.31
+    },
+    "resultado": {
+     "prob": 0.16,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "CHAMAMENTO PÚBLICO - CHAMAMENTO PÚBLICO",
@@ -1577,12 +1672,31 @@
    "idioma": "outro",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 400,
    "url_final": "https://pncp.gov.br/pncp-api/v1/orgaos/01067479000146/compras/2026/239/arquivos/2#1#13#1",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "MROSC",
+    "prob": 0.86,
+    "confianca": 0.85,
+    "naturezas": {
+     "associacao": 0.59,
+     "fundacao": 0.53,
+     "cooperativa": 0.53,
+     "federacao": 0.43
+    },
+    "resultado": {
+     "prob": 0.25,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "Edital de Chamamento Público nº 000001/2026 - Edital de Chamamento Público nº 000001/2026",
@@ -1595,12 +1709,31 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 400,
    "url_final": "https://pncp.gov.br/pncp-api/v1/orgaos/13966711000167/compras/2026/9/arquivos/2#1#1#1",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "MROSC",
+    "prob": 0.85,
+    "confianca": 0.84,
+    "naturezas": {
+     "associacao": 0.57,
+     "fundacao": 0.54,
+     "cooperativa": 0.5,
+     "federacao": 0.42
+    },
+    "resultado": {
+     "prob": 0.24,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "Edital de Chamamento Público n° (2438) | 8-0/2026 - Edital de Chamamento Público n° (2438) | 8-0/2026",
@@ -1613,12 +1746,31 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 400,
    "url_final": "https://pncp.gov.br/pncp-api/v1/orgaos/11359904000124/compras/2026/20/arquivos/10#1#1#1",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "MROSC",
+    "prob": 0.77,
+    "confianca": 0.75,
+    "naturezas": {
+     "associacao": 0.57,
+     "fundacao": 0.53,
+     "cooperativa": 0.51,
+     "federacao": 0.42
+    },
+    "resultado": {
+     "prob": 0.25,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "AVISO DE EDITAL CHAMAMENTO PÚBLICO PARA CREDENCIAMENTO Nº",
@@ -1631,12 +1783,31 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 400,
    "url_final": "https://pncp.gov.br/pncp-api/v1/orgaos/75829416000116/compras/2026/80/arquivos/1#1#1#1",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "MROSC",
+    "prob": 0.53,
+    "confianca": 0.48,
+    "naturezas": {
+     "associacao": 0.65,
+     "fundacao": 0.58,
+     "cooperativa": 0.59,
+     "federacao": 0.49
+    },
+    "resultado": {
+     "prob": 0.19,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "EDITAL DE CHAMAMENTO PÚBLICO 001/2026",
@@ -1654,7 +1825,26 @@
    "http_status": 400,
    "url_final": "https://pncp.gov.br/pncp-api/v1/orgaos/03239027000120/compras/2026/1/arquivos/1#1#8#1",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "MROSC",
+    "prob": 0.74,
+    "confianca": 0.71,
+    "naturezas": {
+     "associacao": 0.51,
+     "fundacao": 0.44,
+     "cooperativa": 0.5,
+     "federacao": 0.36
+    },
+    "resultado": {
+     "prob": 0.25,
+     "base": "trecho",
+     "carga": 0
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "Edital de Chamamento Público para Termo de Colaboração CHAMAMENTO PÚBLICO Nº 001/2026",
@@ -1667,12 +1857,31 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 400,
    "url_final": "https://pncp.gov.br/pncp-api/v1/orgaos/13825476000103/compras/2026/139/arquivos/1#1#25#1",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "MROSC",
+    "prob": 0.99,
+    "confianca": 0.99,
+    "naturezas": {
+     "associacao": 0.73,
+     "fundacao": 0.67,
+     "cooperativa": 0.63,
+     "federacao": 0.56
+    },
+    "resultado": {
+     "prob": 0.34,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "Concorrência Eletrônica nº 005/2026",
@@ -1685,12 +1894,31 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 200,
    "url_final": "https://www.mirassol.sp.gov.br/portal/editais/0/1/2031/#conteudo_esquerda",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 1.0,
+    "confianca": 1.0,
+    "naturezas": {
+     "associacao": 0.52,
+     "fundacao": 0.37,
+     "cooperativa": 0.58,
+     "federacao": 0.2
+    },
+    "resultado": {
+     "prob": 0.11,
+     "base": "documento",
+     "carga": 5812
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "AVISO PREGÃO ELETRÔNICO 042/2026",
@@ -1708,7 +1936,7 @@
    "http_status": 200,
    "url_final": "https://www.pombal.pb.gov.br/aviso-pregao-eletronico-042-2026/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -1721,6 +1949,25 @@
      "Certidão estadual/municipal"
     ],
     "trecho": "item anterior podera ensejar desclassificacao no momento da habilitacao. da participacao no pregao. poderao participar deste pregao interessados cujo ramo de atividade seja compativel com o objeto desta licitacao, que atenda as condicoes do edital e que estejam com credenciamento regular no portal de compras publicas. sera concedido tratamento favorecido para as microempresas e empresas de pequeno"
+   },
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 0.99,
+    "confianca": 0.99,
+    "naturezas": {
+     "associacao": 0.44,
+     "fundacao": 0.46,
+     "cooperativa": 0.85,
+     "federacao": 0.25
+    },
+    "resultado": {
+     "prob": 0.08,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
    }
   },
   {
@@ -1739,12 +1986,31 @@
    "http_status": 200,
    "url_final": "https://licitapncp.com.br/licitacao/chamamento-credenciamento-visando-a-contratacao-de-vagas-nas-88000906000157-1-000460-2026",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ"
     ],
     "trecho": "chamamento / credenciamento visando... (alvorada/rs) | licitapncp como ela chega no alerta caixa de entrada de: licitapncp · 7:00 nova licitacao para “vagas” chamamento / credenciamento visando a contratacao de vagas nas instituicoes para mulheres... alvorada/rs · credenciamento r$ 306 mil propostas ate 05/12 receba as proximas assim, no dia em que saem. pro: e-mail todo dia as 7h e resumo no what"
+   },
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 0.92,
+    "confianca": 0.91,
+    "naturezas": {
+     "associacao": 0.71,
+     "fundacao": 0.6,
+     "cooperativa": 0.73,
+     "federacao": 0.37
+    },
+    "resultado": {
+     "prob": 0.14,
+     "base": "documento",
+     "carga": 4132
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
    }
   },
   {
@@ -1763,7 +2029,7 @@
    "http_status": 200,
    "url_final": "https://www.pombal.pb.gov.br/aviso-licitacao-concorrencia-eletronica-no-022-2026/",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
@@ -1779,6 +2045,25 @@
      "Comprovação de experiência"
     ],
     "trecho": "item anterior podera ensejar desclassificacao no momento da habilitacao. da participacao na concorrencia. poderao participar desta concorrencia interessados cujo ramo de atividade seja compativel com o objeto desta licitacao, e que estejam com credenciamento regular na portal de compras publicas. sera concedido tratamento favorecido para as microempresas e empresas de pequeno porte, para as socied"
+   },
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 0.99,
+    "confianca": 0.99,
+    "naturezas": {
+     "associacao": 0.33,
+     "fundacao": 0.33,
+     "cooperativa": 0.79,
+     "federacao": 0.23
+    },
+    "resultado": {
+     "prob": 0.06,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
    }
   },
   {
@@ -1792,12 +2077,31 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 200,
    "url_final": "https://www.mirassol.sp.gov.br/portal/editais/0/1/2134",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 1.0,
+    "confianca": 1.0,
+    "naturezas": {
+     "associacao": 0.6,
+     "fundacao": 0.52,
+     "cooperativa": 0.68,
+     "federacao": 0.25
+    },
+    "resultado": {
+     "prob": 0.07,
+     "base": "documento",
+     "carga": 3561
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "SUMÁRIO",
@@ -1815,13 +2119,32 @@
    "http_status": 200,
    "url_final": "https://www.saomanuel.sp.gov.br/portal/diario-oficial/ver/2757",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28",
+   "verificado_em": "2026-11-30",
    "requisitos": {
     "documentos": [
      "CNPJ",
      "RG e CPF dos dirigentes"
     ],
     "trecho": "prefeitura municipal de sao manuel - sp - diario oficial /2026 acessibilidade ✕ aumentar zoom diminuir zoom alto contraste libras ir para o conteudo --> politica de cookies e privacidade personalize as suas preferencias de cookies. clique aqui e consulte nossas politicas . cookies necessarios essenciais para uma navegacao eficiente em nosso site. checkbox cookies de estatisticas recomendados para"
+   },
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 0.91,
+    "confianca": 0.9,
+    "naturezas": {
+     "associacao": 0.3,
+     "fundacao": 0.3,
+     "cooperativa": 0.33,
+     "federacao": 0.23
+    },
+    "resultado": {
+     "prob": 0.16,
+     "base": "documento",
+     "carga": 1697
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
    }
   },
   {
@@ -1835,12 +2158,31 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 200,
    "url_final": "https://igarapava.sislicita.com.br/portal/proc/840/arquivo/4682/#1#18#1",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "MROSC",
+    "prob": 0.55,
+    "confianca": 0.5,
+    "naturezas": {
+     "associacao": 0.57,
+     "fundacao": 0.59,
+     "cooperativa": 0.58,
+     "federacao": 0.47
+    },
+    "resultado": {
+     "prob": 0.15,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "AVISO DE CHAMAMENTO",
@@ -1853,12 +2195,31 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 200,
    "url_final": "https://igarapava.sislicita.com.br/portal/proc/799/arquivo/4292/#1#50#1",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "MROSC",
+    "prob": 0.59,
+    "confianca": 0.55,
+    "naturezas": {
+     "associacao": 0.6,
+     "fundacao": 0.58,
+     "cooperativa": 0.56,
+     "federacao": 0.46
+    },
+    "resultado": {
+     "prob": 0.18,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "**ERRATA Nº 002/2026 AO EDITAL DE CHAMAMENTO PÚBLICO Nº 001/2026** - **ERRATA Nº 002/2026 AO EDITAL DE CHAMAMENTO PÚBLICO Nº 001/2026**",
@@ -1871,12 +2232,31 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 400,
    "url_final": "https://www.pncp.gov.br/pncp-api/v1/orgaos/24851511000185/compras/2026/527/arquivos/15#1#1#1",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30",
+   "jev": {
+    "mecanismo": "MROSC",
+    "prob": 0.75,
+    "confianca": 0.72,
+    "naturezas": {
+     "associacao": 0.55,
+     "fundacao": 0.54,
+     "cooperativa": 0.5,
+     "federacao": 0.37
+    },
+    "resultado": {
+     "prob": 0.24,
+     "base": "documento",
+     "carga": 14000
+    },
+    "cobra_resultado": "EXECUCAO",
+    "em": "2026-11-30",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
    "titulo": "AVISO DE CHAMAMENTO",
@@ -1889,12 +2269,12 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 200,
    "url_final": "https://igarapava.sislicita.com.br/portal/proc/850/arquivo/4751/#1#30#1",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Anexos: 2026_03_04_PNCP_PE_013_2026.pdf 2026_03_04_SAAE_PE_013_2026.pdf",
@@ -1912,7 +2292,7 @@
    "http_status": 200,
    "url_final": "https://www.saaeaparecida.sp.gov.br/portal/download/licitacoes-anexos/nqxx-o/#49#51#49",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "**CREDENCIAMENTO Nº 003/2026**",
@@ -1925,12 +2305,12 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 200,
    "url_final": "https://transparencia.capimgrosso.ba.gov.br/wp-includes/ExternalApps/downloader.php?hurl=aHR0cDovL2RvZW0ub3JnLmJyL2JhL2NhcGltZ3Jvc3NvL2FycXVpdm9zL2Rvd25sb2FkLzEyMjBmNmEzMTllNzRlMzg5MGU0OWQ5Yzk3OGRjZGVlL2MyYjBmZjFhZmVjZDgxZTY0NjJiNjliYzUyYTQ4MGNlLnBkZg%3D%3D#1",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Estado do Ceará - Prefeitura Municipal de Cedro - Aviso - Chamamento Público N°",
@@ -1943,12 +2323,12 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 400,
    "url_final": "https://www.saae.quixeramobim.ce.gov.br/arquivos_download/licitacao/286/1404#1#1#1",
    "link_classe": "falha",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "AVISO DE LICITAÇÃO - EDITAL N° 104/2026 - CREDENCIAMENTO PARA CHAMAMENTO PUBLICO - A Secreta- ria Municipal de Administração do ... - AVISO ",
@@ -1961,12 +2341,12 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca",
    "http_status": 200,
    "url_final": "https://portalc1.com.br/wp-content/uploads/2026/07/quinta-16-07-2026.pdf#1#1#1",
    "link_classe": "vivo",
-   "verificado_em": "2026-11-28"
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "EDITAL DE CHAMAMENTO PÚBLICO",
@@ -1979,8 +2359,12 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
-   "fonte": "pncp-busca"
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca",
+   "http_status": 400,
+   "url_final": "https://pncp.gov.br/pncp-api/v1/orgaos/07777639000127/compras/2026/58/arquivos/1#1#6#1",
+   "link_classe": "falha",
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "CHAMAMENTO PÚBLICO Nº 008/2026",
@@ -1993,8 +2377,12 @@
    "idioma": "outro",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
-   "fonte": "pncp-busca"
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca",
+   "http_status": 400,
+   "url_final": "https://pncp.gov.br/pncp-api/v1/orgaos/13910211000103/compras/2026/103/arquivos/1#1#6#1",
+   "link_classe": "falha",
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "PROCEDIMENTO DE MANIFESTAÇÃO DE INTERESSE Nº 003/2026",
@@ -2007,8 +2395,12 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
-   "fonte": "pncp-busca"
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca",
+   "http_status": 400,
+   "url_final": "https://pncp.gov.br/pncp-api/v1/orgaos/29115474000160/compras/2026/271/arquivos/1#1#7#1",
+   "link_classe": "falha",
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Contratação 004/2026 | GanhaLicita",
@@ -2021,8 +2413,19 @@
    "idioma": "outro",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
-   "fonte": "pncp-busca"
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca",
+   "http_status": 200,
+   "url_final": "https://ganhalicita.com.br/contratacao/41cdfcbd-8166-409d-bb56-4d01e77be3b1/",
+   "link_classe": "vivo",
+   "verificado_em": "2026-11-30",
+   "requisitos": {
+    "documentos": [
+     "Planilha orçamentária",
+     "Comprovação de experiência"
+    ],
+    "trecho": "construcao 20 unidades — padre carvalho/mg · encerrada pular para o conteudo principal construcao 20 unidades habitacionais contratacao no 004/2026 · concorrencia eletronica municipio de padre carvalho (mg) ver licitacoes abertas em minas gerais → concorrencia eletronica prazo encerrado em 18/05/2026 valor estimado r$ 2.869.998,65 baixar o documento (pdf) · r$ 9,90 proc r$ 9,90 por todos os docume"
+   }
   },
   {
    "titulo": "**ÍNDICE**",
@@ -2035,8 +2438,12 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
-   "fonte": "pncp-busca"
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca",
+   "http_status": 200,
+   "url_final": "https://transparencia.capimgrosso.ba.gov.br/wp-includes/ExternalApps/downloader.php?hurl=aHR0cDovL2RvZW0ub3JnLmJyL2JhL2NhcGltZ3Jvc3NvL2FycXVpdm9zL2Rvd25sb2FkLzE0NjBkNWQ5YTNmNWRiMDJmNjUwZTRjZjk1Nzk2YWNiLzU1ZjZlNjk1M2IyNDZhNTZmZmVjN2ZjZjBkNGM4YjViLnBkZg%3D%3D#1",
+   "link_classe": "vivo",
+   "verificado_em": "2026-11-30"
   },
   {
    "titulo": "Contratação 00010/2026 | GanhaLicita",
@@ -2049,8 +2456,20 @@
    "idioma": "outro",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
-   "fonte": "pncp-busca"
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca",
+   "http_status": 200,
+   "url_final": "https://ganhalicita.com.br/contratacao/fbf13e39-d73a-46b4-b89e-d5237538159d/",
+   "link_classe": "vivo",
+   "verificado_em": "2026-11-30",
+   "requisitos": {
+    "documentos": [
+     "CNPJ",
+     "Planilha orçamentária",
+     "Comprovação de experiência"
+    ],
+    "trecho": "secretaria municipal — pindamonhangaba/sp · encerrada pular para o conteudo principal secretaria municipal de servicos publicos contratacao no 00010/2026 · concorrencia eletronica municipio de pindamonhangaba (sp) ver licitacoes abertas em pindamonhangaba → · ver licitacoes abertas em sao paulo → concorrencia eletronica prazo encerrado em 27/07/2026 valor estimado r$ 194.738,49 baixar o edital · r"
+   }
   },
   {
    "titulo": "Contratação de serviços comuns… (Brasília/DF) | LicitaPNCP",
@@ -2063,11 +2482,176 @@
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-11-28",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca",
+   "http_status": 200,
+   "url_final": "https://licitapncp.com.br/licitacao/contratacao-de-servicos-comuns-de-engenharia-destinados-a-00394445000101-1-000301-2026",
+   "link_classe": "vivo",
+   "verificado_em": "2026-11-30",
+   "requisitos": {
+    "documentos": [
+     "CNPJ",
+     "Planilha orçamentária"
+    ],
+    "trecho": "contratacao de servicos comuns... (brasilia/df) | licitapncp como ela chega no alerta caixa de entrada de: licitapncp · 7:00 nova licitacao para “engenharia” contratacao de servicos comuns de engenharia destinados a revitalizacao das instalacoes... brasilia/df · pregao eletronico r$ 94,8 milhoes propostas ate 10/12 receba as proximas assim, no dia em que saem. pro: e-mail todo dia as 7h e resumo n"
+   }
+  },
+  {
+   "titulo": "CREDENCIAMENTO 007/2026 Edital de Chamamento Público PROCESSO ADMINISTRATIVO SEI Nº 14781/2026",
+   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45780103000150/compras/2026/644/arquivos/1#1#6#1",
+   "orgao": "GOV.BR",
+   "prazo": "2026-08-10",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "PRAZO LIMITE PARA ENTREGA DO ENVELOPE Nº 2 (HABILITAÇÃO TÉCNICA E DOCUMENTOS DAS PROPOSTAS DE PROJETOS E DE PREÇOS): \n\n10/08/2026 às 09h30min",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "**EDITAL CHAMAMENTO PÚBLICO ELETRÔNICO - Nº 03/2026** - **EDITAL CHAMAMENTO PÚBLICO ELETRÔNICO - Nº 03/2026**",
+   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03173317000118/compras/2026/39/arquivos/1#1#11#1",
+   "orgao": "GOV.BR",
+   "prazo": "2026-06-13",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "ENCERRAMENTO DO ACOLHIMENTO DO CREDENCIAMENTO | EM 13/06/2026 às 08:30h",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "EDITAL DE CREDENCIAMENTO Chamamento Público/Credenciamento – 005/2026",
+   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07333598000180/compras/2026/17/arquivos/1#1#2#1",
+   "orgao": "GOV.BR",
+   "prazo": "2027-07-24",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "Recebimento de proposta a partir de 24 de julho a de 2026, a 24 de julho de 2027.",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "OPENING OF PUBLIC CALL FOR THE ACQUISITION OF UP TO...",
+   "url": "https://bidsfactory.com/en/tenders/abertura-de-chamamento-publico-para-a-aquisicao-de-brazil_pncp-1661592357adece7",
+   "orgao": "Derelict Property Study Update",
+   "prazo": "2026-12-10",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "Data de encerramento de propostas: 10/12/2026 23:59",
+   "prazo_conf": "alta",
+   "idioma": "en",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "public call intended to receive proposals for...",
+   "url": "https://bidsfactory.com/en/tenders/chamamento-publico-destinado-a-receber-propostas-d-brazil_pncp-aa4ec6073407fd3c",
+   "orgao": "Derelict Property Study Update",
+   "prazo": "2026-11-25",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "Data de encerramento de propostas: 25/11/2026 17:59",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "PUBLIC CALL AIMED AT THE CREDENTIALING OF LEGAL OR...",
+   "url": "https://bidsfactory.com/en/tenders/chamamento-publico-que-tem-como-objetivo-o-credenc-brazil_pncp-6d89ab57d1019690",
+   "orgao": "Derelict Property Study Update",
+   "prazo": "2027-11-12",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "Data de encerramento de propostas: 12/11/2027 23:59",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "**PREFEITURA MUNICIPAL DE PIÊN**",
+   "url": "https://www.pien.pr.gov.br/storage/files/2026/11/edital-1795718094.pdf#1",
+   "orgao": "Prefeitura Municipal de Piên",
+   "prazo": "2026-12-11",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "As propostas serão encaminhadas exclusivamente por meio do sistema eletrônico até as 09:29h do dia 11/12/2026.",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "CHAMAMENTO PÚBLICO Nº 001/2026 - CHAMAMENTO PÚBLICO Nº 001/2026",
+   "url": "http://www.santanadomundau.al.gov.br/arquivo/42/44/352/pdf#1#15#1",
+   "orgao": "Prefeitura Municipal de Santana do Mundaú/AL",
+   "prazo": "2026-07-10",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "até o dia 10 de julho de 2026 às 12:00, não sendo considerados os envelopes apresentados em atraso",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de Contratações Públicas (PNCP) https://pncp",
+   "url": "https://www.diariomunicipal.com.br/amp/download/edicao/C32B3F2F#141#977#141",
+   "orgao": "Diário Oficial dos Municípios",
+   "prazo": "2026-08-13",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "RECEBIMENTO DAS PROPOSTAS: A partir de sua publicação até às 14:00 horas do dia 13 de agosto de 2026.",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "AVISO DE RETIFICAÇÃO CHAMAMENTO PÚBLICO Nº 003/2026 PROCESSO ADMINISTRATIVO",
+   "url": "http://www.marmeleiro.pr.gov.br/arquivos/licitacoes/290726_1785348546-1%20-%20Fase%20Interna.pdf#322#322#322",
+   "orgao": "Prefeitura de Marmeleiro - PR",
+   "prazo": "2026-08-10",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "O credenciamento dos interessados deverá ser efetuado no período de **08 de julho de 2026 a 10 de agosto de 2026**, até as **11h00min**",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "Sexta-feira, 27 de novembro de 2026 às 17:04, Florianópolis - SC",
+   "url": "https://static.dom.sc.gov.br/?r=site%2FatoView&id=9003642&_x_output_type_b6db407c4_=embedded_pdf#1",
+   "orgao": "PNCP",
+   "prazo": "2026-12-14",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "Recebimento das propostas: do dia 27/11/2026 a partir das 18h00 até o dia 14/12/2026 às 08h59",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2026-11-30",
    "fonte": "pncp-busca"
   }
  ],
- "jev_em": "2026-11-28",
- "prazos_em": "2026-11-28",
- "links_em": "2026-11-28"
+ "jev_em": "2026-11-30",
+ "prazos_em": "2026-11-30",
+ "links_em": "2026-11-30"
 }
