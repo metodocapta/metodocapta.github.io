@@ -79,7 +79,13 @@ jobs:
               s = re.sub(r"<[^>]+>", " ", s)
               s = " ".join(html.unescape(s).split())
               if limite and len(s) > limite:
-                  s = (s[:limite].rsplit(" ", 1)[0] or s[:limite]).rstrip(",.;:") + "\u2026"
+                  s = (s[:limite].rsplit(" ", 1)[0] or s[:limite]).rstrip(",.;:")
+                  # card nao mostra parentese aberto: "( High Output…" corta antes
+                  if s.count("(") > s.count(")"):
+                      i = s.rfind("(")
+                      if i > len(s) // 3:
+                          s = s[:i].rstrip(" ,;:-")
+                  s += "\u2026"
               return s
 
           def _encoded(item):
