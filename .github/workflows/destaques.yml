@@ -198,19 +198,22 @@ jobs:
 
           tipo, bruto = pegar_feed()
           if not bruto:
-              # Sem fonte: mantem o arquivo. So falha (alerta) se ele estiver
-              # parado ha mais de 3 dias — o silencio eterno era o problema.
+              # Sem fonte: mantem o arquivo. O alerta e' sobre a ROTINA parada
+              # (gerado_em), nao sobre o ultimo post: newsletter semanal deixa o
+              # item mais novo com 7 dias de proposito. So falha se a rotina
+              # estiver sem rodar ha mais de 3 dias.
               dias = 999
               try:
                   with open(SAIDA, encoding="utf-8") as fh:
-                      atual = mais_novo(json.load(fh).get("itens", []))
-                  dias = (date.today() - date.fromisoformat(atual)).days if atual else 999
+                      arq = json.load(fh)
+                  carimbo = arq.get("gerado_em") or mais_novo(arq.get("itens", []))
+                  dias = (date.today() - date.fromisoformat(carimbo)).days if carimbo else 999
               except (OSError, ValueError):
                   pass
               if dias > 3:
-                  print("ERRO: feed do Substack inacessivel e destaques parados ha %s dias." % dias)
+                  print("ERRO: feed do Substack inacessivel e a rotina nao roda ha %s dias." % dias)
                   raise SystemExit(1)
-              print("AVISO: feed inacessivel; mantendo destaques (atualizado ha %s dia(s))." % dias)
+              print("AVISO: feed inacessivel; mantendo destaques (rotina OK, rodou ha %s dia(s))." % dias)
               raise SystemExit(0)
 
           import xml.etree.ElementTree as ET
