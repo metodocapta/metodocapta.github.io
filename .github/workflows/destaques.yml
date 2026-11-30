@@ -40,7 +40,7 @@ jobs:
           from datetime import date
 
           FEED  = "https://minutocaptamais.substack.com/feed"
-          API   = "https://minutocaptamais.substack.com/api/v1/archive?sort=new&limit=20&offset=0"
+          API   = "https://minutocaptamais.substack.com/api/v1/archive?sort=new&limit=20"
           SAIDA = "assets/destaques.json"
           LIMITE = 5
           MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"]
@@ -177,7 +177,10 @@ jobs:
                   try:
                       bruto = baixar(src)
                       if tipo == "api":
-                          if bruto.lstrip().startswith("[") and '"canonical_url"' in bruto:
+                          # a API devolve {"posts":[...], "nextCursor":...} (e antes
+                          # devolvia lista); offset=0 passou a ser rejeitado com 400
+                          inicio = bruto.lstrip()[:2]
+                          if inicio in ("[{", '{"') and '"canonical_url"' in bruto:
                               print("fonte OK (api):", src[:74])
                               return tipo, bruto
                           print("api sem posts:", src[:60])
@@ -226,7 +229,9 @@ jobs:
                       print("corpo do RSS:", len(corpo), "post(s)")
               except Exception as exc:
                   print("sem corpo do RSS:", exc)
-              for p in json.loads(bruto):
+              dados = json.loads(bruto)
+              posts = dados if isinstance(dados, list) else (dados.get("posts") or [])
+              for p in posts:
                   titulo = texto(p.get("title"))
                   link = (p.get("canonical_url") or "").strip()
                   if not titulo or not link:
