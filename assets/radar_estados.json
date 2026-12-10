@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-11-30",
+ "gerado_em": "2026-12-10",
  "fonte": "Capta+ Plataforma · Radar · por UF",
  "nota": "Números agregados por UF. Nenhuma organização é identificada.",
  "estados": {
   "PR": {
-   "oportunidades": 667,
+   "oportunidades": 886,
    "areas": [
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 594
+     "total": 807
     },
     {
      "codigo": "MROSC",
@@ -29,7 +29,7 @@
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 50
+     "total": 56
     },
     {
      "codigo": "FUNDO_IDOSO",
@@ -39,12 +39,12 @@
    ]
   },
   "SP": {
-   "oportunidades": 175,
+   "oportunidades": 187,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 102
+     "total": 115
     },
     {
      "codigo": "MROSC",
@@ -54,7 +54,7 @@
     {
      "codigo": "FIA",
      "rotulo": "FIA",
-     "total": 3
+     "total": 2
     },
     {
      "codigo": "ROUANET",
@@ -74,12 +74,12 @@
    ]
   },
   "SC": {
-   "oportunidades": 285,
+   "oportunidades": 300,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 56
+     "total": 71
     },
     {
      "codigo": "ROUANET",
@@ -139,7 +139,7 @@
    ]
   },
   "RJ": {
-   "oportunidades": 48,
+   "oportunidades": 50,
    "areas": [
     {
      "codigo": "LIR",
@@ -154,7 +154,7 @@
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 16
+     "total": 18
     },
     {
      "codigo": "ROUANET",
@@ -199,7 +199,7 @@
    ]
   },
   "MG": {
-   "oportunidades": 48,
+   "oportunidades": 52,
    "areas": [
     {
      "codigo": "MROSC",
@@ -224,7 +224,7 @@
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 27
+     "total": 31
     },
     {
      "codigo": "LIR",
@@ -284,12 +284,12 @@
    ]
   },
   "PA": {
-   "oportunidades": 18,
+   "oportunidades": 20,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 14
+     "total": 16
     },
     {
      "codigo": "ROUANET",
@@ -359,12 +359,17 @@
    ]
   },
   "MT": {
-   "oportunidades": 2,
+   "oportunidades": 3,
    "areas": [
     {
      "codigo": "LIR",
      "rotulo": "LIR RECICLAGEM",
      "total": 2
+    },
+    {
+     "codigo": "FIA",
+     "rotulo": "FIA",
+     "total": 1
     }
    ]
   },

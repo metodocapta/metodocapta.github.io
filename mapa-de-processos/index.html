@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mapa interativo dos processos e subprocessos de captação de recursos, execução, prestação de contas e monitoramento do Método Capta+. Seis etapas, 17 subetapas, quatro raias e cinco message flows.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://metodocapta.github.io/mapa-de-processos/">
+<link rel="icon" type="image/svg+xml" href="../assets/marca/favicon.svg?v=2">
+<meta name="theme-color" content="#062531">
+<meta property="og:title" content="Mapa de Processos BPMN | Método Capta+">
+<meta property="og:description" content="Seis etapas, 17 subetapas, quatro raias e cinco message flows: o mapa interativo da captação à prestação de contas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://metodocapta.github.io/mapa-de-processos/">
+<meta property="og:image" content="https://metodocapta.github.io/assets/marca/og-metodo-capta.jpg">
+<meta property="og:site_name" content="Método Capta+">
+<meta name="twitter:card" content="summary_large_image">
+
+<title>Mapa de Processos BPMN | Método Capta+</title>
+<style>
+  :root{
+    --navy0:#04202A; --navy:#062531; --navy2:#0A3A45; --navy3:#0E4A57;
+    --card:#0A3A45; --card2:#0D4350; --thead:#08323D;
+    --teal:#0ABCB0; --teal-dark:#067A72; --teal-light:#7FE3D8;
+    --orange:#D97B4D; --text:#E4F4F1; --muted:#A9CFCB; --white:#fff;
+    --ink:#132229; --ink2:#3C4A52; --line:#1E4A52;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--navy);color:var(--text);
+    font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+  .map-top{position:sticky;top:0;z-index:30;background:rgba(6,37,49,.97);
+    border-bottom:1px solid var(--line);padding:12px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .map-top h1{font-size:15px;margin:0;letter-spacing:.02em;color:var(--teal-light);font-weight:700}
+  .map-top .sub{font-size:11.5px;color:var(--muted)}
+  .map-top .tools{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+  .map-top .back{color:var(--teal-light);text-decoration:none;font-size:12px;border:1px solid var(--line);
+    border-radius:8px;padding:5px 9px;white-space:nowrap}
+  .map-top .back:hover{border-color:var(--teal)}
+  .map-top .hd-cta{background:var(--teal);color:var(--navy0);border:0;border-radius:8px;padding:7px 11px;
+    font:700 12px "Segoe UI";text-decoration:none;white-space:nowrap}
+  .map-top .hd-cta:hover{filter:brightness(1.08)}
+  button{background:var(--navy2);color:var(--text);border:1px solid var(--line);
+    border-radius:8px;padding:6px 10px;font:12px "Segoe UI";cursor:pointer}
+  button:hover{border-color:var(--teal);color:var(--teal-light)}
+  button.on{background:var(--teal);color:var(--navy0);border-color:var(--teal);font-weight:700}
+  #app{display:flex;min-height:calc(100vh - 62px)}
+  #stageArea{flex:1;min-width:0;position:relative;overflow:auto;padding:18px}
+  #bc{font-size:12px;color:var(--muted);margin-bottom:10px;display:flex;gap:6px;align-items:center}
+  #bc a{color:var(--teal-light);cursor:pointer;text-decoration:none}
+  #bc a:hover{text-decoration:underline}
+  #canvas{transform-origin:top left;transition:transform .12s ease}
+  svg{display:block;background:transparent}
+  .node{cursor:pointer}
+  .node:hover .shape{filter:brightness(1.25)}
+  .node.sel .shape{stroke:var(--orange)!important;stroke-width:3!important}
+  .node.dim{opacity:.18}
+  .shape{transition:filter .12s}
+  .label{font:11px "Segoe UI";fill:var(--text);pointer-events:none}
+  .label.small{font-size:9.5px;fill:var(--muted)}
+  .edge{stroke:#5E8C88;stroke-width:1.6;fill:none}
+  .edge.msg{stroke:var(--teal);stroke-dasharray:6 4}
+  .edge-label{font:9.5px "Segoe UI";fill:var(--muted)}
+  .stage-card{fill:var(--card);stroke:#2A7C86;stroke-width:1.6;rx:10}
+  .stage-card:hover{stroke:var(--teal)}
+  .stage-title{font:700 12px "Segoe UI";fill:var(--teal-light)}
+  .stage-sub{font:10px "Segoe UI";fill:var(--muted)}
+  .lane-band{fill:rgba(255,255,255,.02);stroke:#1B444D}
+  .lane-title{font:700 10.5px "Segoe UI";fill:var(--teal-light)}
+  .group{fill:rgba(10,188,176,.05);stroke:#2A7C86;stroke-dasharray:5 4;rx:14}
+  .group-label{font:700 10px "Segoe UI";fill:var(--teal-light)}
+  #panel{width:390px;max-width:42vw;background:var(--navy2);border-left:1px solid var(--line);
+    padding:16px;overflow:auto;display:none}
+  #panel.open{display:block}
+  #panel h2{font-size:13px;margin:0 0 4px;color:var(--teal-light);text-transform:uppercase;letter-spacing:.05em}
+  #panel .id{font:11px monospace;color:var(--orange)}
+  #panel .field{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+  #panel .k{font:700 9.5px "Segoe UI";letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  #panel .v{font-size:12px;line-height:1.45;margin-top:2px}
+  #panel .close{float:right;background:transparent;border:0;color:var(--muted);font-size:18px;cursor:pointer}
+  #panel .badge{display:inline-block;background:rgba(10,188,176,.14);border:1px solid rgba(10,188,176,.4);
+    color:var(--teal-light);border-radius:20px;padding:2px 8px;font-size:10px;margin:2px 4px 0 0}
+  #search{background:var(--navy3);border:1px solid var(--line);border-radius:8px;color:var(--text);
+    padding:6px 10px;font:12px "Segoe UI";min-width:220px}
+  #legend{font-size:10.5px;color:var(--muted);margin-top:8px;display:flex;gap:12px;flex-wrap:wrap}
+  #legend b{color:var(--teal-light)}
+  #msgTable{margin-top:12px}
+  table.msgs{width:100%;max-width:920px;border-collapse:collapse;font-size:11.5px}
+  table.msgs th,table.msgs td{border:1px solid var(--line);padding:5px 8px;text-align:left}
+  table.msgs th{background:var(--thead);color:var(--teal-light);font-size:10px;text-transform:uppercase;letter-spacing:.04em}
+  table.msgs td b{color:var(--teal-light)}
+  .hint{font-size:11px;color:var(--muted);margin-top:6px}
+  @media(max-width:900px){#panel{position:fixed;right:0;top:62px;bottom:0;width:92vw;max-width:none;z-index:40}}
+</style>
+<style>.mapa-footer{max-width:1680px;margin:18px auto 0;padding:14px 18px 28px;border-top:1px solid #1E4A52;font:11.5px "Segoe UI",Arial,sans-serif;color:#A9CFCB;display:flex;gap:14px;flex-wrap:wrap}.mapa-footer a{color:#7FE3D8;text-decoration:none}.mapa-footer a:hover{text-decoration:underline}</style>
+</head>
+<body>
+<div class="map-top">
+  <a class="back" href="https://metodocapta.github.io/">← Método Capta+</a>
+  <div>
+    <h1>Mapa de Processo BPMN Capta+ V3</h1>
+    <div class="sub">Captação · Execução · Prestação de contas · Monitoramento da cadeia produtiva</div>
+  </div>
+  <div class="tools">
+    <input id="search" placeholder="Buscar ID, nome, regra, dono..." aria-label="Buscar elemento">
+    <button id="btnMacro" class="on">Macro (6 etapas)</button>
+    <button id="btnEtapas">Ver etapas</button>
+    <button id="btnZoomOut">−</button>
+    <button id="btnZoomIn">+</button>
+    <button id="btnZoomFit">Ajustar</button>
+    <a href="capta_processo_v3.bpmn" download><button>Baixar .bpmn</button></a>
+    <a class="hd-cta" data-cta-primario="1" href="https://metodocapta.github.io/diagnostico-de-prontidao/">Pedir diagnóstico</a>
+  </div>
+</div>
+<div id="app">
+  <div id="stageArea">
+    <div id="bc"></div>
+    <div id="canvas"></div>
+    <div id="msgTable"></div>
+    <div id="legend"><b>— sequência</b> <span style="color:var(--teal)">- - mensagem</span> <b>gateway (XOR/OR)</b> <b>evento (círculo)</b> <b>tarefa (retângulo)</b> <b>subprocesso (retângulo +)</b> <b>call activity (borda dupla)</b></div>
+    <div class="hint">Clique em uma etapa para abrir as subetapas. Clique em qualquer nó para ver tipo, regra, evidência, dono e ONDE VIVE.</div>
+  </div>
+  <aside id="panel" aria-live="polite"></aside>
+</div>
+<script id="modelo" type="application/json">{"meta": {"titulo": "Mapa de Processo BPMN Capta+ V3", "subtitulo": "Captação, execução, prestação de contas e monitoramento da cadeia produtiva", "versao": "3.0", "fonte": "ESTRATEGIAS/GOVERNANCA/METODO_ETAPAS_E_PORTOES.md + BPMN_CAPTA_V2"}, "lanes": [{"id": "gov", "nome": "Governança"}, {"id": "ctl", "nome": "Controladoria"}, {"id": "exe", "nome": "Execução"}, {"id": "acc", "nome": "Accountability & Parcerias"}], "stages": [{"id": "S1", "nome": "Encontrar", "verbo": "Conhecer", "ord": 1, "def": "Existe oportunidade aberta, com prazo e objeto, aderente à entidade?", "owner": "Presidência / Captação", "gate": "P1→2", "subs": [{"id": "S1.1", "nome": "Captar demanda e contexto", "desc": "Registrar a demanda social, o edital ou a oportunidade institucional que abre o ciclo."}, {"id": "S1.2", "nome": "Diagnosticar prontidão institucional", "desc": "Ler maturidade gerencial, regularidade e capacidade antes de disputar a oportunidade."}]}, {"id": "S2", "nome": "Compreender", "verbo": "Avaliar", "ord": 2, "def": "Quais requisitos o edital exige e como são pontuados?", "owner": "Presidência", "gate": "P2→3", "subs": [{"id": "S2.1", "nome": "Planejar estrategicamente", "desc": "Desdobrar a missão em metas SMART e ações 5W2H."}, {"id": "S2.2", "nome": "Orçar o projeto", "desc": "Estimar custos por rubrica e preço do projeto, com memória de cálculo."}]}, {"id": "S3", "nome": "Compatibilizar", "verbo": "Planejar", "ord": 3, "def": "Vale se candidatar? Com qual mecanismo e qual parceiro?", "owner": "Presidência", "gate": "P3→4", "subs": [{"id": "S3.1", "nome": "Testar aderência e capacidade", "desc": "Decidir go/no-go com base na missão, capacidade e retorno esperado."}, {"id": "S3.2", "nome": "Registrar declínio", "desc": "Encerrar a tentativa com motivo documentado e retornar ao início em novo ciclo."}]}, {"id": "S4", "nome": "Estruturar", "verbo": "Trazer", "ord": 4, "def": "O projeto tem meta, etapa, rubrica e indicador?", "owner": "Responsável técnico", "gate": "P4→5", "subs": [{"id": "S4.1", "nome": "Verificar habilitação e certidões", "desc": "Conferir estatuto, ata, certidões e CNAE vigentes na data da submissão."}, {"id": "S4.2", "nome": "Submeter proposta", "desc": "Protocolar a proposta no mecanismo e registrar na carteira de captação."}, {"id": "S4.3", "nome": "Classificar mecanismo e esfera fiscal", "desc": "Identificar se o recurso é federal, estadual, municipal ou privado e qual o rito."}]}, {"id": "S5", "nome": "Preparar", "verbo": "Aplicar", "ord": 5, "def": "A entidade está habilitada na data da submissão?", "owner": "Administrativo / Controladoria", "gate": "P5→6", "subs": [{"id": "S5.1", "nome": "Formalizar instrumento e conta", "desc": "Assinar termo/contrato, abrir conta vinculada e registrar parcelas."}, {"id": "S5.2", "nome": "Parametrizar plano de contas", "desc": "Criar o plano de contas e o centro de custo do instrumento (ITG 2002 R1)."}]}, {"id": "S6", "nome": "Acompanhar", "verbo": "Assegurar", "ord": 6, "def": "Cada meta tem despesa com nexo e comprovante?", "owner": "Controladoria / Responsável técnico", "gate": "P6→encerramento", "subs": [{"id": "S6.1", "nome": "Receber e escriturar aportes", "desc": "Registrar cada parcela recebida no extrato e no livro, sem interromper a execução."}, {"id": "S6.2", "nome": "Controlar orçamento e equilíbrio", "desc": "Comparar previsto e realizado, tratar superávit ou déficit e registrar remanejamentos."}, {"id": "S6.3", "nome": "Executar e monitorar entregas", "desc": "Executar as atividades finalísticas, manter controles e coletar evidências."}, {"id": "S6.4", "nome": "Avaliar resultados", "desc": "Consolidar os 50 indicadores em 5 dimensões e 11 temas."}, {"id": "S6.5", "nome": "Prestar contas e divulgar", "desc": "Selecionar as rotas de prestação, impacto e transparência e convergi-las."}, {"id": "S6.6", "nome": "Diligenciar, CEBAS e encerrar", "desc": "Responder diligência, manter o CEBAS e encerrar o instrumento."}]}], "nodes": [{"id": "E1", "nome": "Início do Ciclo / Oportunidade Institucional", "tipo": "startEvent", "stage": "S1", "sub": "S1.1", "lane": "gov", "regra": "O ciclo começa com demanda social, edital ou oportunidade institucional documentada.", "evidencia": "Demanda registrada ou edital recebido.", "dono": "Presidência", "ondeVive": "dEntidade", "baseLegal": "—", "portao": "P1", "ord": 1}, {"id": "T1", "nome": "Diagnóstico Institucional & Prontidão", "tipo": "userTask", "stage": "S1", "sub": "S1.2", "lane": "gov", "regra": "Avaliar maturidade gerencial, regularidade e capacidade antes de disputar oportunidade.", "evidencia": "Relatório de diagnóstico + matriz SWOT.", "dono": "Presidência", "ondeVive": "dEntidade", "baseLegal": "—", "portao": "P1→2", "ord": 2}, {"id": "T2", "nome": "Planejamento Estratégico Simplificado (5W2H/SMART)", "tipo": "userTask", "stage": "S2", "sub": "S2.1", "lane": "gov", "regra": "Desdobrar a missão em metas SMART e ações 5W2H.", "evidencia": "Plano estratégico aprovado.", "dono": "Presidência", "ondeVive": "6a/6b", "baseLegal": "—", "portao": "P2→3", "ord": 1}, {"id": "T2b", "nome": "Orçamento Base & Precificação do Projeto", "tipo": "userTask", "stage": "S2", "sub": "S2.2", "lane": "gov", "regra": "Estimar custos por rubrica e preço do projeto, com memória de cálculo.", "evidencia": "Planilha orçamentária (abas 9/10).", "dono": "Presidência + Controladoria", "ondeVive": "9/10 orçamento", "baseLegal": "—", "portao": "P2→3", "ord": 2}, {"id": "G0", "nome": "Gate de Aderência Estratégica e Capacidade", "tipo": "exclusiveGateway", "stage": "S3", "sub": "S3.1", "lane": "gov", "regra": "Só avança se a oportunidade for aderente à missão e à capacidade; caso contrário, declina.", "evidencia": "Parecer de aderência datado.", "dono": "Presidência", "ondeVive": "plataforma", "baseLegal": "—", "portao": "P3→4", "ord": 1}, {"id": "F1", "nome": "Declínio / Ajuste de Portfólio", "tipo": "endEvent", "stage": "S3", "sub": "S3.2", "lane": "gov", "regra": "Registrar o motivo do declínio e retornar ao início em novo ciclo.", "evidencia": "Registro de declínio com motivo.", "dono": "Presidência", "ondeVive": "—", "baseLegal": "—", "portao": "—", "ord": 2}, {"id": "T3", "nome": "Verificar Habilitação Jurídica, Certidões e CNAE", "tipo": "userTask", "stage": "S4", "sub": "S4.1", "lane": "ctl", "regra": "Conferir estatuto, ata, certidões e CNAE vigentes na data da submissão.", "evidencia": "Checklist de habilitação com validades.", "dono": "Administrativo", "ondeVive": "fCobranca + dCertidoes", "baseLegal": "MROSC arts. 33–34", "portao": "P5→6", "ord": 1}, {"id": "G1", "nome": "Gate de Regularidade & Aptidão Documental", "tipo": "exclusiveGateway", "stage": "S4", "sub": "S4.1", "lane": "ctl", "regra": "Se pendente, regulariza e retorna; se regular, segue para submissão.", "evidencia": "Checklist regular e assinado.", "dono": "Administrativo", "ondeVive": "fCobranca", "baseLegal": "MROSC arts. 33–34", "portao": "P5→6", "ord": 2}, {"id": "T4", "nome": "Submissão de Proposta & Captação em Carteira", "tipo": "userTask", "stage": "S4", "sub": "S4.2", "lane": "gov", "regra": "Submeter a proposta no mecanismo e registrar na carteira de captação.", "evidencia": "Protocolo de submissão + comprovante.", "dono": "Captação", "ondeVive": "plataforma Carteira", "baseLegal": "Edital / mecanismo", "portao": "P4→5", "ord": 3}, {"id": "T4b", "nome": "Classificar Mecanismo e Esfera Fiscal", "tipo": "userTask", "stage": "S4", "sub": "S4.3", "lane": "gov", "regra": "Identificar se o recurso é federal, estadual, municipal ou privado e qual o rito.", "evidencia": "Classificação registrada no instrumento.", "dono": "Captação + Controladoria", "ondeVive": "instrumento mecanismo", "baseLegal": "—", "portao": "P4→5", "ord": 4}, {"id": "T4c", "nome": "Formalizar Instrumento, Banco & Parcelas", "tipo": "userTask", "stage": "S5", "sub": "S5.1", "lane": "gov", "regra": "Assinar termo/contrato, abrir conta vinculada e registrar parcelas.", "evidencia": "Instrumento assinado + conta + quadro de parcelas.", "dono": "Presidência + Tesouraria", "ondeVive": "instrumento Banco/Parcela + 7/8", "baseLegal": "MROSC / mecanismo", "portao": "P5→6", "ord": 1}, {"id": "T5a", "nome": "Parametrizar Plano de Contas (ITG 2002 R1)", "tipo": "userTask", "stage": "S5", "sub": "S5.2", "lane": "ctl", "regra": "Criar/parametrizar o plano de contas e o centro de custo do instrumento.", "evidencia": "Plano de contas ativo.", "dono": "Controladoria", "ondeVive": "dPlanoContas", "baseLegal": "ITG 2002 (R1)", "portao": "P5→6", "ord": 2}, {"id": "E2", "nome": "Recebimento do Aporte por Parcela", "tipo": "subProcess", "stage": "S6", "sub": "S6.1", "lane": "ctl", "regra": "Cada parcela recebida é registrada no extrato e no livro, sem interromper a execução.", "evidencia": "Extrato + lançamento.", "dono": "Tesouraria", "ondeVive": "fExtrato + fLivro + 7/8", "baseLegal": "—", "portao": "P6", "ord": 0}, {"id": "T5", "nome": "Escriturar, Conciliar e Controlar", "tipo": "userTask", "stage": "S6", "sub": "S6.1", "lane": "ctl", "regra": "Registrar receitas com restrição e despesas, conciliar banco e manter controles.", "evidencia": "Lançamentos conciliados.", "dono": "Controladoria", "ondeVive": "fLancamentos + fAprovacoes", "baseLegal": "ITG 2002 (R1)", "portao": "P6", "ord": 1}, {"id": "T6", "nome": "Controle Orçamentário (Previsto × Realizado)", "tipo": "userTask", "stage": "S6", "sub": "S6.2", "lane": "ctl", "regra": "Comparar previsto e realizado por rubrica e meta.", "evidencia": "Relatório orçamentário.", "dono": "Controladoria", "ondeVive": "fOrcamento derivado + fExtrato", "baseLegal": "ITG 2002 (R1)", "portao": "P6", "ord": 2}, {"id": "G4", "nome": "Gate de Equilíbrio Financeiro na DRP", "tipo": "exclusiveGateway", "stage": "S6", "sub": "S6.2", "lane": "ctl", "regra": "Superávit vai para reserva; déficit vai para renegociação/remanejamento.", "evidencia": "DRP do período.", "dono": "Controladoria", "ondeVive": "derivado DRP", "baseLegal": "ITG 2002 (R1)", "portao": "P6", "ord": 3}, {"id": "T6a", "nome": "Constituir Reserva / Aplicar Superávit", "tipo": "userTask", "stage": "S6", "sub": "S6.2", "lane": "ctl", "regra": "Destinar o superávit conforme deliberação e política.", "evidencia": "Ata/deliberação + lançamento.", "dono": "Tesouraria", "ondeVive": "derivado", "baseLegal": "—", "portao": "P6", "ord": 4}, {"id": "T6b", "nome": "Renegociar / Remanejar Orçamento", "tipo": "userTask", "stage": "S6", "sub": "S6.2", "lane": "ctl", "regra": "Ajustar rubricas com autorização e registro do remanejamento.", "evidencia": "Termo de remanejamento.", "dono": "Controladoria + Direção", "ondeVive": "derivado", "baseLegal": "—", "portao": "P6", "ord": 5}, {"id": "T7", "nome": "Controles Internos, Inventário & Termos", "tipo": "userTask", "stage": "S6", "sub": "S6.3", "lane": "acc", "regra": "Manter inventário, termos de guarda e controles internos.", "evidencia": "Inventário + termos.", "dono": "Controladoria", "ondeVive": "dControles + fInventario + vTermos", "baseLegal": "—", "portao": "P6", "ord": 6}, {"id": "T8", "nome": "Execução Finalística & Destinação Social", "tipo": "userTask", "stage": "S6", "sub": "S6.3", "lane": "exe", "regra": "Executar as entregas finalísticas e registrar evidências.", "evidencia": "Relatório de execução + evidências.", "dono": "Responsável técnico", "ondeVive": "12-Destinação + fExecucao", "baseLegal": "—", "portao": "P6", "ord": 7}, {"id": "E3", "nome": "Monitoramento Periódico (Boundary Timer)", "tipo": "boundaryEvent", "stage": "S6", "sub": "S6.3", "lane": "exe", "regra": "A cada ciclo mensal, disparar a coleta e a correção de rota sem parar a execução.", "evidencia": "Pauta/ata do ritual mensal.", "dono": "Responsável técnico", "ondeVive": "derivado rituais", "baseLegal": "—", "portao": "P6", "ord": 8}, {"id": "T9", "nome": "Monitoramento & Coleta de Evidências", "tipo": "userTask", "stage": "S6", "sub": "S6.3", "lane": "acc", "regra": "Coletar evidências e ouvir beneficiários para corrigir rota.", "evidencia": "Registro de escuta + evidências.", "dono": "Accountability", "ondeVive": "plataforma", "baseLegal": "—", "portao": "P6", "ord": 9}, {"id": "T10", "nome": "Avaliação de Métricas 5D & Achados de Impacto", "tipo": "userTask", "stage": "S6", "sub": "S6.4", "lane": "acc", "regra": "Consolidar os 50 indicadores em 5 dimensões e 11 temas.", "evidencia": "Painel 5D + achados.", "dono": "Accountability", "ondeVive": "dMetricas + dAchados", "baseLegal": "—", "portao": "P6", "ord": 10}, {"id": "T13", "nome": "CEBAS — Processo Próprio de Isenção & Renovação", "tipo": "callActivity", "stage": "S6", "sub": "S6.6", "lane": "ctl", "regra": "Analisar CNAE/estatuto, manter requisitos e renovar no prazo.", "evidencia": "dCEBAS + protocolo SISCEBAS.", "dono": "Controladoria", "ondeVive": "dCEBAS a criar", "baseLegal": "LC 187/2021", "portao": "—", "ord": 11}, {"id": "G6", "nome": "Gateway OR — Seleção de Rotas de Prestação & Divulgação", "tipo": "inclusiveGateway", "stage": "S6", "sub": "S6.5", "lane": "acc", "regra": "Selecionar as rotas aplicáveis: prestação formal, impacto e transparência.", "evidencia": "Matriz de rotas por financiador.", "dono": "Accountability", "ondeVive": "derivado", "baseLegal": "MROSC / mecanismo", "portao": "P6→encerramento", "ord": 12}, {"id": "T11a", "nome": "Prestação de Contas Formal ao Financiador", "tipo": "userTask", "stage": "S6", "sub": "S6.5", "lane": "acc", "regra": "Protocolar relatório de execução e prestação no órgão/financiador.", "evidencia": "Protocolo + relatório.", "dono": "Controladoria", "ondeVive": "plataforma prestação", "baseLegal": "MROSC arts. 33–34", "portao": "P6→encerramento", "ord": 13}, {"id": "T11b", "nome": "Demonstração de Impacto para Stakeholders", "tipo": "userTask", "stage": "S6", "sub": "S6.5", "lane": "acc", "regra": "Traduzir métricas em demonstração de impacto.", "evidencia": "Relatório de impacto.", "dono": "Accountability", "ondeVive": "dMetricas + plataforma", "baseLegal": "—", "portao": "P6→encerramento", "ord": 14}, {"id": "T11c", "nome": "Transparência Ativa & Relatório Anual Público", "tipo": "userTask", "stage": "S6", "sub": "S6.5", "lane": "acc", "regra": "Publicar relatório anual e dados abertos.", "evidencia": "Publicação no site/portal.", "dono": "Comunicação", "ondeVive": "plataforma transparência", "baseLegal": "—", "portao": "P6→encerramento", "ord": 15}, {"id": "G6j", "nome": "Convergência OR Join das Rotas de Prestação", "tipo": "inclusiveGateway", "stage": "S6", "sub": "S6.5", "lane": "acc", "regra": "Só encerra a prestação quando todas as rotas selecionadas convergirem.", "evidencia": "Checklist de rotas concluídas.", "dono": "Accountability", "ondeVive": "—", "baseLegal": "—", "portao": "P6→encerramento", "ord": 16}, {"id": "G7", "nome": "Gate de Aprovação de Contas ou Diligência", "tipo": "exclusiveGateway", "stage": "S6", "sub": "S6.6", "lane": "gov", "regra": "Se aprovado, encerra; se diligência, abre T12 e retorna.", "evidencia": "Parecer de aprovação.", "dono": "Presidência", "ondeVive": "plataforma diligências", "baseLegal": "MROSC", "portao": "P6→encerramento", "ord": 17}, {"id": "T12", "nome": "Sub-processo de Diligência com SLA & Loop", "tipo": "subProcess", "stage": "S6", "sub": "S6.6", "lane": "ctl", "regra": "Responder diligência no SLA e corrigir a causa; loop para T5/G7.", "evidencia": "Resposta protocolada + correção.", "dono": "Controladoria", "ondeVive": "plataforma / fDiligencias a criar", "baseLegal": "MROSC", "portao": "P6→encerramento", "ord": 18}, {"id": "T14", "nome": "Encerramento Formal do Instrumento", "tipo": "userTask", "stage": "S6", "sub": "S6.6", "lane": "acc", "regra": "Fechar saldo, bens, relatório final e quitação.", "evidencia": "Termo de encerramento + quitação.", "dono": "Presidência + Controladoria", "ondeVive": "resumo saldo/bens + plataforma", "baseLegal": "MROSC", "portao": "P6→encerramento", "ord": 19}, {"id": "E4", "nome": "Fim do Instrumento", "tipo": "endEvent", "stage": "S6", "sub": "S6.6", "lane": "acc", "regra": "Encerra o ciclo; novo ciclo começa em E1.", "evidencia": "Instrumento encerrado.", "dono": "Presidência", "ondeVive": "—", "baseLegal": "—", "portao": "—", "ord": 20}], "flows": [{"stage": "S1", "from": "E1", "to": "T1", "label": ""}, {"stage": "S2", "from": "T2", "to": "T2b", "label": ""}, {"stage": "S3", "from": "G0", "to": "F1", "label": "não"}, {"stage": "S4", "from": "T3", "to": "G1", "label": ""}, {"stage": "S4", "from": "G1", "to": "T4", "label": "regular"}, {"stage": "S4", "from": "G1", "to": "T3", "label": "pendente"}, {"stage": "S4", "from": "T4", "to": "T4b", "label": ""}, {"stage": "S5", "from": "T4c", "to": "T5a", "label": ""}, {"stage": "S6", "from": "T5", "to": "T6", "label": ""}, {"stage": "S6", "from": "T6", "to": "G4", "label": ""}, {"stage": "S6", "from": "G4", "to": "T6a", "label": "superávit"}, {"stage": "S6", "from": "G4", "to": "T6b", "label": "déficit"}, {"stage": "S6", "from": "T6a", "to": "T7", "label": ""}, {"stage": "S6", "from": "T6b", "to": "T7", "label": ""}, {"stage": "S6", "from": "T7", "to": "T8", "label": ""}, {"stage": "S6", "from": "T8", "to": "T9", "label": ""}, {"stage": "S6", "from": "T9", "to": "T10", "label": ""}, {"stage": "S6", "from": "T10", "to": "T13", "label": ""}, {"stage": "S6", "from": "T13", "to": "G6", "label": ""}, {"stage": "S6", "from": "G6", "to": "T11a", "label": "formal"}, {"stage": "S6", "from": "G6", "to": "T11b", "label": "impacto"}, {"stage": "S6", "from": "G6", "to": "T11c", "label": "transparência"}, {"stage": "S6", "from": "T11a", "to": "G6j", "label": ""}, {"stage": "S6", "from": "T11b", "to": "G6j", "label": ""}, {"stage": "S6", "from": "T11c", "to": "G6j", "label": ""}, {"stage": "S6", "from": "G6j", "to": "G7", "label": ""}, {"stage": "S6", "from": "G7", "to": "T14", "label": "aprovado"}, {"stage": "S6", "from": "G7", "to": "T12", "label": "diligência"}, {"stage": "S6", "from": "T12", "to": "G7", "label": "corrigido"}, {"stage": "S6", "from": "T14", "to": "E4", "label": ""}], "messages": [{"id": "MF_proposta", "nome": "proposta", "from": "S4", "to": "Pool_Externa", "dir": "OSC → Externa", "conteudo": "proposta submetida"}, {"id": "MF_aporte", "nome": "aporte", "from": "Pool_Externa", "to": "S6", "dir": "Externa → OSC", "conteudo": "recurso liberado por parcela"}, {"id": "MF_prestacao", "nome": "prestação", "from": "S6", "to": "Pool_Externa", "dir": "OSC → Externa", "conteudo": "relatório e comprovantes"}, {"id": "MF_diligencia", "nome": "diligência", "from": "Pool_Externa", "to": "S6", "dir": "Externa → OSC", "conteudo": "pedido de esclarecimento"}, {"id": "MF_cebas", "nome": "CEBAS", "from": "S6", "to": "Pool_Externa", "dir": "OSC → Externa", "conteudo": "requerimento/renovação"}]}</script>
+<script>
+const M = JSON.parse(document.getElementById('modelo').textContent);
+const LANE = Object.fromEntries(M.lanes.map(l => [l.id, l.nome]));
+const NODE = Object.fromEntries(M.nodes.map(n => [n.id, n]));
+const STAGE = Object.fromEntries(M.stages.map(s => [s.id, s]));
+const state = {view:'macro', stage:null, selected:null, zoom:1};
+
+const $ = (s) => document.querySelector(s);
+const svgNS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs = {}, parent = null) {
+  const e = document.createElementNS(svgNS, tag);
+  for (const [k,v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function txt(x, y, s, cls='label', parent) {
+  const t = el('text', {x, y, class:cls}, parent);
+  t.textContent = s; return t;
+}
+function shapeFor(n, x, y, w, h, parent) {
+  const g = el('g', {class:'node', 'data-id':n.id, tabindex:'0', role:'button'}, parent);
+  const t = n.tipo;
+  if (t === 'exclusiveGateway' || t === 'inclusiveGateway') {
+    const cx = x + w/2, cy = y + h/2;
+    el('polygon', {points:`${cx},${y} ${x+w},${cy} ${cx},${y+h} ${x},${cy}`,
+      class:'shape', fill:'#0A3A45', stroke: t==='inclusiveGateway' ? '#C9A6E0' : '#E0A458', 'stroke-width':'2.4'}, g);
+    txt(cx, cy+32, n.id + ' · ' + (t==='inclusiveGateway'?'OR':'XOR'), 'label small', g);
+  } else if (t === 'startEvent' || t === 'endEvent' || t === 'boundaryEvent') {
+    const cx = x + w/2, cy = y + h/2;
+    el('circle', {cx, cy, r: Math.min(w,h)/2, class:'shape', fill:'#0A3A45',
+      stroke: t==='endEvent' ? '#E07A5F' : (t==='boundaryEvent' ? '#E0C46A' : '#7FE3D8'),
+      'stroke-width':'2.6', 'stroke-dasharray': t==='boundaryEvent' ? '3 2' : '0'}, g);
+    txt(cx, cy+34, n.id, 'label small', g);
+  } else {
+    const isSub = t === 'subProcess', isCall = t === 'callActivity';
+    el('rect', {x, y, width:w, height:h, rx:8, class:'shape', fill:'#123F4A',
+      stroke: isCall ? '#7FE3D8' : (isSub ? '#C9A6E0' : '#2A7C86'),
+      'stroke-width': isCall ? '3' : (isSub ? '2.2' : '1.4'),
+      'stroke-dasharray': isSub ? '4 3' : '0'}, g);
+    if (isSub) txt(x + w - 14, y + 16, '+', 'label', g);
+    const words = wrap(n.nome, 22);
+    words.slice(0,3).forEach((line,i) => txt(x + w/2, y + 16 + i*13, line, 'label', g));
+    txt(x + w/2, y + h - 6, n.id, 'label small', g);
+  }
+  g.addEventListener('click', () => { if (t === 'subProcess' || t === 'callActivity') openSub(n); else select(n.id); });
+  g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(n.id); } });
+  return g;
+}
+function wrap(s, n) {
+  const out = []; let line = '';
+  for (const w of (s||'').split(/\s+/)) {
+    if ((line + ' ' + w).trim().length > n) { out.push(line.trim()); line = w; }
+    else line += ' ' + w;
+  }
+  if (line.trim()) out.push(line.trim());
+  return out;
+}
+function arrow(parent, x1,y1,x2,y2, cls='edge') {
+  const p = el('path', {d:`M ${x1} ${y1} L ${x2} ${y2}`, class:cls, 'marker-end':'url(#arw)'}, parent);
+  return p;
+}
+function defs(svg) {
+  const d = el('defs', {}, svg);
+  const m = el('marker', {id:'arw', markerWidth:'9', markerHeight:'7', refX:'8', refY:'3.5', orient:'auto'}, d);
+  el('polygon', {points:'0 0, 9 3.5, 0 7', fill:'#5E8C88'}, m);
+  const m2 = el('marker', {id:'arwm', markerWidth:'9', markerHeight:'7', refX:'8', refY:'3.5', orient:'auto'}, d);
+  el('polygon', {points:'0 0, 9 3.5, 0 7', fill:'#0ABCB0'}, m2);
+}
+function clearCanvas(w,h,fit=false) {
+  const c = $('#canvas'); c.innerHTML = '';
+  const attrs = {viewBox:`0 0 ${w} ${h}`, width: fit ? '100%' : w};
+  if (!fit) attrs.height = h;
+  const svg = el('svg', attrs, c);
+  if (fit) svg.style.height = 'auto';
+  defs(svg); return svg;
+}
+
+/* ------------------------------ MACRO ------------------------------ */
+function renderMacro() {
+  state.view = 'macro'; state.stage = null; state.selected = null;
+  $('#bc').innerHTML = `<a data-go="macro">Ciclo Capta+</a> <span>›</span> <span>visão macro</span>`;
+  $('#btnMacro').classList.add('on'); $('#btnEtapas').classList.remove('on');
+  const W = 1680, H = 520;
+  const svg = clearCanvas(W, H, true);
+  // pool OSC
+  el('rect', {x:30, y:40, width:1620, height:240, fill:'rgba(255,255,255,.02)', stroke:'#1E4A52', rx:8}, svg);
+  txt(44, 62, 'POOL OSC · CICLO CAPTA+', 'lane-title', svg);
+  // pool externa
+  el('rect', {x:30, y:340, width:1620, height:110, fill:'rgba(255,255,255,.03)', stroke:'#1E4A52', rx:8}, svg);
+  txt(44, 362, 'POOL EXTERNA (colapsada) · Órgão Público · Empresa Incentivadora · Doador', 'lane-title', svg);
+
+  // start
+  const sx = 70, sy = 140;
+  el('circle', {cx:sx, cy:sy, r:18, fill:'#0A3A45', stroke:'#7FE3D8', 'stroke-width':3}, svg);
+  txt(sx, sy+34, 'E1', 'label small', svg);
+  // stage cards
+  M.stages.forEach((s, i) => {
+    const x = 140 + i * 250, y = 110, w = 200, h = 100;
+    const g = el('g', {class:'node', 'data-id':s.id, tabindex:'0', role:'button'}, svg);
+    el('rect', {x, y, width:w, height:h, rx:10, class:'shape stage-card'}, g);
+    txt(x+12, y+22, `${s.id} · ${s.nome}`, 'stage-title', g);
+    txt(x+12, y+39, s.verbo, 'stage-sub', g);
+    txt(x+12, y+58, `dono: ${s.owner}`, 'stage-sub', g);
+    txt(x+12, y+74, `portão: ${s.gate}`, 'stage-sub', g);
+    txt(x+12, y+90, `${s.subs.length} subetapas`, 'stage-sub', g);
+    g.addEventListener('click', () => openStage(s.id));
+    g.addEventListener('keydown', (e) => { if (e.key==='Enter'||e.key===' ') { e.preventDefault(); openStage(s.id); } });
+    if (i < M.stages.length-1) arrow(svg, x+w, y+h/2, x+250-10, y+h/2);
+  });
+  // end
+  const ex = 1640, ey = 140;
+  el('circle', {cx:ex, cy:ey, r:18, fill:'#0A3A45', stroke:'#E07A5F', 'stroke-width':3}, svg);
+  txt(ex, ey+34, 'E4', 'label small', svg);
+
+  // message flows: dois conectores + tabela (os 5 nomes ficam legíveis)
+  const s4x = 140 + 3*250 + 100, s6x = 140 + 5*250 + 100;
+  el('path', {d:`M ${s4x} 210 L ${s4x} 340`, class:'edge msg', 'marker-end':'url(#arwm)'}, svg);
+  txt(s4x+5, 280, 'proposta', 'edge-label', svg);
+  el('path', {d:`M ${s6x} 210 L ${s6x} 340`, class:'edge msg', 'marker-end':'url(#arwm)'}, svg);
+  txt(s6x+5, 280, 'aporte · prestação · diligência · CEBAS', 'edge-label', svg);
+  const mt = $('#msgTable');
+  if (mt) mt.innerHTML = `<table class="msgs"><thead><tr><th>Message flow</th><th>Direção</th><th>Conteúdo</th></tr></thead><tbody>` +
+    M.messages.map(m=>`<tr><td><b>${m.nome}</b></td><td>${m.dir}</td><td>${m.conteudo}</td></tr>`).join('') +
+    `</tbody></table>`;
+
+  // legend/notes
+  txt(44, 500, 'Sequência estrita: E1 → S1 → S2 → S3 → S4 → S5 → S6 → E4. F1 (declínio) vive dentro de S3 e retorna a E1 em novo ciclo.', 'label small', svg);
+}
+
+/* ------------------------------ ETAPAS ------------------------------ */
+function openStage(id) {
+  state.view = 'stage'; state.stage = id; state.selected = null;
+  const mt = $('#msgTable'); if (mt) mt.innerHTML = '';
+  $('#bc').innerHTML = `<a data-go="macro">Ciclo Capta+</a> <span>›</span> <span>${id} · ${STAGE[id].nome} (${STAGE[id].verbo})</span>`;
+  $('#btnMacro').classList.remove('on'); $('#btnEtapas').classList.add('on');
+  renderStage(id);
+}
+function renderStage(id) {
+  const s = STAGE[id];
+  const nodes = M.nodes.filter(n => n.stage === id);
+  const laneIdx = Object.fromEntries(M.lanes.map((l,i) => [l.id, i]));
+  const laneH = 110, top = 70;
+  const maxOrd = Math.max(...nodes.map(n => n.ord), 1);
+  const w = 280 + maxOrd * 180 + 340;
+  const h = top + 4*laneH + 180;
+  const svg = clearCanvas(w, h);
+  // lanes
+  M.lanes.forEach((l, i) => {
+    const y = top + i*laneH;
+    el('rect', {x:30, y, width:w-60, height:laneH, class:'lane-band', rx:6}, svg);
+    txt(42, y+18, l.nome, 'lane-title', svg);
+  });
+  // posições (E2 fora da sequência, E3 anexado a T8)
+  const pos = {};
+  nodes.filter(n => n.id !== 'E3').sort((a,b) => a.ord - b.ord).forEach(n => {
+    if (n.id === 'E2') {
+      pos[n.id] = {x:170, y:top + 4*laneH + 30, w:320, h:96};
+    } else if (n.id === 'T12') {
+      pos[n.id] = {x:170 + (n.ord-1)*180, y:top + laneIdx[n.lane]*laneH + 26, w:150, h:70};
+    } else {
+      const isGw = n.tipo === 'exclusiveGateway' || n.tipo === 'inclusiveGateway';
+      const isEv = n.tipo === 'startEvent' || n.tipo === 'endEvent' || n.tipo === 'boundaryEvent';
+      const nw = isGw ? 50 : (isEv ? 44 : 150);
+      const nh = isGw ? 50 : (isEv ? 44 : 70);
+      pos[n.id] = {x:170 + (n.ord-1)*180, y:top + laneIdx[n.lane]*laneH + 26, w:nw, h:nh};
+    }
+  });
+  if (pos.T8) pos.E3 = {x:pos.T8.x + 75, y:pos.T8.y + 58, w:34, h:34};
+  // grupos de subetapa (E2 não entra no grupo: é event subprocess)
+  s.subs.forEach(sub => {
+    const ns = nodes.filter(n => n.sub === sub.id && n.id !== 'E2' && pos[n.id]);
+    if (!ns.length) return;
+    const xs = ns.map(n => pos[n.id].x);
+    const ys = ns.map(n => pos[n.id].y);
+    const x1 = Math.min(...xs) - 14;
+    const x2 = Math.max(...ns.map(n => pos[n.id].x + pos[n.id].w)) + 14;
+    const y1 = Math.min(...ys) - 18;
+    const y2 = Math.max(...ns.map(n => pos[n.id].y + pos[n.id].h)) + 10;
+    el('rect', {x:x1, y:y1, width:x2-x1, height:y2-y1, class:'group', rx:14}, svg);
+    txt(x1+8, y1+12, sub.id + ' · ' + sub.nome, 'group-label', svg);
+  });
+  // nós
+  nodes.forEach(n => {
+    const p = pos[n.id]; if (!p) return;
+    shapeFor(n, p.x, p.y, p.w, p.h, svg);
+    if (n.id === 'E2') txt(p.x + 8, p.y - 8, 'E2 · event subprocess (aporte por parcela)', 'group-label', svg);
+  });
+  // fluxos
+  M.flows.filter(f => f.stage === id).forEach(f => {
+    const a = pos[f.from], b = pos[f.to];
+    if (!a || !b) return;
+    const x1 = a.x + a.w, y1 = a.y + a.h/2;
+    const x2 = b.x, y2 = b.y + b.h/2;
+    if (Math.abs(y1-y2) < 6) {
+      arrow(svg, x1+2, y1, x2-4, y2);
+    } else {
+      const mx = x1 + 30;
+      el('path', {d:`M ${x1} ${y1} L ${mx} ${y1} L ${mx} ${y2} L ${x2-4} ${y2}`, class:'edge', 'marker-end':'url(#arw)'}, svg);
+    }
+    if (f.label) txt((x1+x2)/2, Math.min(y1,y2)-4, f.label, 'edge-label', svg);
+  });
+  // start/end containers
+  if (!nodes.some(n => n.tipo==='startEvent')) {
+    el('circle', {cx:80, cy:top+30, r:14, fill:'#0A3A45', stroke:'#7FE3D8', 'stroke-width':2.4}, svg);
+    txt(80, top+52, 'início', 'label small', svg);
+  }
+  if (!nodes.some(n => n.tipo==='endEvent' && n.id!=='F1')) {
+    const lx = 170 + maxOrd * 180 + 40;
+    el('circle', {cx:lx, cy:top+30, r:14, fill:'#0A3A45', stroke:'#E07A5F', 'stroke-width':2.4}, svg);
+    txt(lx, top+52, 'fim', 'label small', svg);
+  }
+  txt(42, h-14, 'Clique em um nó para inspecionar. Subprocessos/call activities abrem o detalhe interno no painel.', 'label small', svg);
+}
+
+/* ------------------------------ PAINEL ------------------------------ */
+function select(id) {
+  state.selected = id;
+  document.querySelectorAll('.node').forEach(g => g.classList.toggle('sel', g.dataset.id === id));
+  const n = NODE[id]; if (!n) return;
+  const s = STAGE[n.stage];
+  const sub = (s.subs.find(x => x.id === n.sub)||{}).nome || n.sub;
+  $('#panel').classList.add('open');
+  $('#panel').innerHTML = `
+    <button class="close" aria-label="Fechar" onclick="closePanel()">×</button>
+    <div class="id">${n.id} · ${n.tipo}</div>
+    <h2>${n.nome}</h2>
+    <div><span class="badge">${s.id} ${s.nome}</span><span class="badge">${n.sub} ${sub}</span><span class="badge">${LANE[n.lane]}</span></div>
+    <div class="field"><div class="k">Regra operacional</div><div class="v">${n.regra}</div></div>
+    <div class="field"><div class="k">Evidência de saída</div><div class="v">${n.evidencia}</div></div>
+    <div class="field"><div class="k">Dono</div><div class="v">${n.dono}</div></div>
+    <div class="field"><div class="k">ONDE VIVE</div><div class="v">${n.ondeVive}</div></div>
+    <div class="field"><div class="k">Base legal</div><div class="v">${n.baseLegal}</div></div>
+    <div class="field"><div class="k">Portão</div><div class="v">${n.portao}</div></div>
+  `;
+}
+function openSub(n) {
+  select(n.id);
+  const extra = n.id === 'T12'
+    ? '<div class="field"><div class="k">Passos internos</div><div class="v">Receber diligência → responder e corrigir → verificar se corrigido (loop) → encerrar.</div></div>'
+    : n.id === 'E2'
+    ? '<div class="field"><div class="k">Passos internos</div><div class="v">Evento de mensagem (aporte) → registrar no extrato e no livro → fim. Não interrompe a execução.</div></div>'
+    : n.id === 'T13'
+    ? '<div class="field"><div class="k">Processo chamado</div><div class="v">P_CEBAS: analisar CNAE/estatuto → manter requisitos → protocolar renovação no SISCEBAS → fim.</div></div>'
+    : '';
+  $('#panel').insertAdjacentHTML('beforeend', extra);
+}
+function closePanel(){ $('#panel').classList.remove('open'); state.selected=null;
+  document.querySelectorAll('.node').forEach(g=>g.classList.remove('sel')); }
+
+/* ------------------------------ NAVEGAÇÃO ------------------------------ */
+document.addEventListener('click', (e) => {
+  const go = e.target.closest('[data-go]');
+  if (go && go.dataset.go === 'macro') renderMacro();
+});
+$('#btnMacro').onclick = renderMacro;
+$('#btnEtapas').onclick = () => openStage(state.stage || 'S1');
+$('#btnZoomIn').onclick = () => { state.zoom = Math.min(2, state.zoom*1.15); applyZoom(); };
+$('#btnZoomOut').onclick = () => { state.zoom = Math.max(.4, state.zoom/1.15); applyZoom(); };
+$('#btnZoomFit').onclick = () => { state.zoom = 1; applyZoom(); };
+function applyZoom(){ $('#canvas').style.transform = `scale(${state.zoom})`; }
+$('#search').addEventListener('input', (e) => {
+  const q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll('.node').forEach(g => {
+    const n = NODE[g.dataset.id]; if (!n) return;
+    const hay = `${n.id} ${n.nome} ${n.regra} ${n.dono} ${n.ondeVive} ${n.baseLegal}`.toLowerCase();
+    g.classList.toggle('dim', q.length > 0 && !hay.includes(q));
+  });
+});
+window.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (state.view==='stage') renderMacro(); else closePanel(); } });
+function bindNodes(){ document.querySelectorAll('.node').forEach(g => {
+  if (g.dataset.bound) return; g.dataset.bound = '1';
+}); }
+
+/* hash: #S6/T8 */
+function route(){
+  const h = location.hash.replace('#','');
+  if (!h) return renderMacro();
+  const [sid, nid] = h.split('/');
+  if (STAGE[sid]) { openStage(sid); if (nid && NODE[nid]) setTimeout(()=>select(nid), 60); }
+  else renderMacro();
+}
+window.addEventListener('hashchange', route);
+renderMacro();
+if (location.hash) route();
+</script>
+<footer class="mapa-footer"><a href="https://metodocapta.github.io/">Início</a><a href="https://metodocapta.github.io/metodo-capta-plus/">Método Capta+</a><a href="https://metodocapta.github.io/diagnostico-de-prontidao/">Diagnóstico de prontidão</a><a href="https://metodocapta.github.io/como-sabemos/">Como sabemos</a><a href="https://metodocapta.github.io/mapa-do-site/">Mapa do site</a></footer>
+</body>
+</html>

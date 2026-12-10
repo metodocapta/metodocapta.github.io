@@ -40,7 +40,7 @@ jobs:
           from datetime import date
 
           FEED  = "https://minutocaptamais.substack.com/feed"
-          API   = "https://minutocaptamais.substack.com/api/v1/archive?sort=new&limit=20"
+          API   = "https://minutocaptamais.substack.com/api/v1/archive?sort=new&limit=20&offset=0"
           SAIDA = "assets/destaques.json"
           LIMITE = 5
           MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"]
@@ -79,13 +79,7 @@ jobs:
               s = re.sub(r"<[^>]+>", " ", s)
               s = " ".join(html.unescape(s).split())
               if limite and len(s) > limite:
-                  s = (s[:limite].rsplit(" ", 1)[0] or s[:limite]).rstrip(",.;:")
-                  # card nao mostra parentese aberto: "( High Output…" corta antes
-                  if s.count("(") > s.count(")"):
-                      i = s.rfind("(")
-                      if i > len(s) // 3:
-                          s = s[:i].rstrip(" ,;:-")
-                  s += "\u2026"
+                  s = (s[:limite].rsplit(" ", 1)[0] or s[:limite]).rstrip(",.;:") + "\u2026"
               return s
 
           def _encoded(item):
@@ -183,10 +177,7 @@ jobs:
                   try:
                       bruto = baixar(src)
                       if tipo == "api":
-                          # a API devolve {"posts":[...], "nextCursor":...} (e antes
-                          # devolvia lista); offset=0 passou a ser rejeitado com 400
-                          inicio = bruto.lstrip()[:2]
-                          if inicio in ("[{", '{"') and '"canonical_url"' in bruto:
+                          if bruto.lstrip().startswith("[") and '"canonical_url"' in bruto:
                               print("fonte OK (api):", src[:74])
                               return tipo, bruto
                           print("api sem posts:", src[:60])
@@ -204,22 +195,19 @@ jobs:
 
           tipo, bruto = pegar_feed()
           if not bruto:
-              # Sem fonte: mantem o arquivo. O alerta e' sobre a ROTINA parada
-              # (gerado_em), nao sobre o ultimo post: newsletter semanal deixa o
-              # item mais novo com 7 dias de proposito. So falha se a rotina
-              # estiver sem rodar ha mais de 3 dias.
+              # Sem fonte: mantem o arquivo. So falha (alerta) se ele estiver
+              # parado ha mais de 3 dias — o silencio eterno era o problema.
               dias = 999
               try:
                   with open(SAIDA, encoding="utf-8") as fh:
-                      arq = json.load(fh)
-                  carimbo = arq.get("gerado_em") or mais_novo(arq.get("itens", []))
-                  dias = (date.today() - date.fromisoformat(carimbo)).days if carimbo else 999
+                      atual = mais_novo(json.load(fh).get("itens", []))
+                  dias = (date.today() - date.fromisoformat(atual)).days if atual else 999
               except (OSError, ValueError):
                   pass
               if dias > 3:
-                  print("ERRO: feed do Substack inacessivel e a rotina nao roda ha %s dias." % dias)
+                  print("ERRO: feed do Substack inacessivel e destaques parados ha %s dias." % dias)
                   raise SystemExit(1)
-              print("AVISO: feed inacessivel; mantendo destaques (rotina OK, rodou ha %s dia(s))." % dias)
+              print("AVISO: feed inacessivel; mantendo destaques (atualizado ha %s dia(s))." % dias)
               raise SystemExit(0)
 
           import xml.etree.ElementTree as ET
@@ -238,9 +226,7 @@ jobs:
                       print("corpo do RSS:", len(corpo), "post(s)")
               except Exception as exc:
                   print("sem corpo do RSS:", exc)
-              dados = json.loads(bruto)
-              posts = dados if isinstance(dados, list) else (dados.get("posts") or [])
-              for p in posts:
+              for p in json.loads(bruto):
                   titulo = texto(p.get("title"))
                   link = (p.get("canonical_url") or "").strip()
                   if not titulo or not link:

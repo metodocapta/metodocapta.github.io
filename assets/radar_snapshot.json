@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-11-30",
- "gerado_em_ts": "2026-11-30T09:04:24-03:00",
+ "gerado_em": "2026-12-10",
+ "gerado_em_ts": "2026-12-10T11:17:40-03:00",
  "fonte": "Capta+ Plataforma · Radar de Oportunidades",
  "nota": "Números agregados do sistema. Nenhuma organização é identificada.",
  "kpis": {
-  "oportunidades": 2614,
-  "elegiveis": 13,
+  "oportunidades": 2989,
+  "elegiveis": 15,
   "estruturados": 6,
   "matches": 4
  },
@@ -13,17 +13,17 @@
   {
    "codigo": "EDITAL_PUBLICO",
    "rotulo": "EDITAIS",
-   "total": 1133
+   "total": 1284
   },
   {
    "codigo": "MROSC",
    "rotulo": "CHAMAMENTOS PÚBLICOS",
-   "total": 65
+   "total": 70
   },
   {
    "codigo": "ROUANET",
    "rotulo": "PRONAC ROUANET",
-   "total": 1099
+   "total": 1315
   },
   {
    "codigo": "LIR",
@@ -38,12 +38,12 @@
   {
    "codigo": "FIA",
    "rotulo": "FIA",
-   "total": 29
+   "total": 31
   },
   {
    "codigo": "FUNDO_IDOSO",
    "rotulo": "FUNDO DO IDOSO",
-   "total": 14
+   "total": 15
   },
   {
    "codigo": "LIE",
@@ -647,6 +647,186 @@
     "EMENDA": 1,
     "FIA": 29,
     "FUNDO_IDOSO": 14,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2640,
+   "elegiveis": 13,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-01",
+   "areas": {
+    "EDITAL_PUBLICO": 1158,
+    "MROSC": 66,
+    "ROUANET": 1099,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 29,
+    "FUNDO_IDOSO": 14,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2698,
+   "elegiveis": 13,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-02",
+   "areas": {
+    "EDITAL_PUBLICO": 1169,
+    "MROSC": 67,
+    "ROUANET": 1144,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 30,
+    "FUNDO_IDOSO": 14,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2722,
+   "elegiveis": 14,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-03",
+   "areas": {
+    "EDITAL_PUBLICO": 1175,
+    "MROSC": 68,
+    "ROUANET": 1161,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 30,
+    "FUNDO_IDOSO": 14,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2745,
+   "elegiveis": 15,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-04",
+   "areas": {
+    "EDITAL_PUBLICO": 1189,
+    "MROSC": 69,
+    "ROUANET": 1170,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 29,
+    "FUNDO_IDOSO": 14,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2776,
+   "elegiveis": 15,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-05",
+   "areas": {
+    "EDITAL_PUBLICO": 1196,
+    "MROSC": 69,
+    "ROUANET": 1194,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 29,
+    "FUNDO_IDOSO": 14,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2781,
+   "elegiveis": 15,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-06",
+   "areas": {
+    "EDITAL_PUBLICO": 1200,
+    "MROSC": 69,
+    "ROUANET": 1195,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 29,
+    "FUNDO_IDOSO": 14,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2795,
+   "elegiveis": 15,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-07",
+   "areas": {
+    "EDITAL_PUBLICO": 1212,
+    "MROSC": 70,
+    "ROUANET": 1195,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 29,
+    "FUNDO_IDOSO": 15,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2809,
+   "elegiveis": 15,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-08",
+   "areas": {
+    "EDITAL_PUBLICO": 1226,
+    "MROSC": 70,
+    "ROUANET": 1195,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 29,
+    "FUNDO_IDOSO": 15,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2881,
+   "elegiveis": 15,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-09",
+   "areas": {
+    "EDITAL_PUBLICO": 1264,
+    "MROSC": 70,
+    "ROUANET": 1229,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 29,
+    "FUNDO_IDOSO": 15,
+    "LIE": 14,
+    "PNAB": 9
+   }
+  },
+  {
+   "oportunidades": 2989,
+   "elegiveis": 15,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-10",
+   "areas": {
+    "EDITAL_PUBLICO": 1284,
+    "MROSC": 70,
+    "ROUANET": 1315,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 31,
+    "FUNDO_IDOSO": 15,
     "LIE": 14,
     "PNAB": 9
    }
