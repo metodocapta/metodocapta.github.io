@@ -50,8 +50,8 @@
 </bpmn:lane>
 </bpmn:laneSet>
 <bpmn:endEvent id="S1_end" name="Fim Encontrar"/>
-<bpmn:startEvent id="E1" name="Início do Ciclo / Oportunidade Institucional"/>
-<bpmn:userTask id="T1" name="Diagnóstico Institucional &amp; Prontidão"/>
+<bpmn:startEvent id="E1" name="Início do Ciclo / Oportunidade Institucional"><bpmn:documentation>{"id": "E1", "stage": "S1", "sub": "S1.1", "dono": "Presidência", "evidencia": "Demanda registrada ou edital recebido.", "ondeVive": "dEntidade", "ondeStatus": "existe", "portao": "P1"}</bpmn:documentation></bpmn:startEvent>
+<bpmn:userTask id="T1" name="Diagnóstico Institucional &amp; Prontidão"><bpmn:documentation>{"id": "T1", "stage": "S1", "sub": "S1.2", "dono": "Presidência", "evidencia": "Relatório de diagnóstico + matriz SWOT.", "ondeVive": "dEntidade + dControles_Internos", "ondeStatus": "existe", "portao": "P1→2"}</bpmn:documentation></bpmn:userTask>
 <bpmn:sequenceFlow id="F_S1_0" sourceRef="E1" targetRef="T1"/>
 <bpmn:sequenceFlow id="F_S1_end" sourceRef="T1" targetRef="S1_end"/>
 </bpmn:process>
@@ -72,8 +72,8 @@
 </bpmn:laneSet>
 <bpmn:startEvent id="S2_start" name="Início Compreender"/>
 <bpmn:endEvent id="S2_end" name="Fim Compreender"/>
-<bpmn:userTask id="T2" name="Planejamento Estratégico Simplificado (5W2H/SMART)"/>
-<bpmn:userTask id="T2b" name="Orçamento Base &amp; Precificação do Projeto"/>
+<bpmn:userTask id="T2" name="Planejamento Estratégico Simplificado (5W2H/SMART)"><bpmn:documentation>{"id": "T2", "stage": "S2", "sub": "S2.1", "dono": "Presidência", "evidencia": "Plano estratégico aprovado.", "ondeVive": "6a - Metas + 6b - Etapas", "ondeStatus": "existe", "portao": "P2→3"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T2b" name="Orçamento Base &amp; Precificação do Projeto"><bpmn:documentation>{"id": "T2b", "stage": "S2", "sub": "S2.2", "dono": "Presidência + Controladoria", "evidencia": "Planilha orçamentária (abas 9/10).", "ondeVive": "9 - Plano de Aplicação Detalhado + 10 - Plano de Aplicação Consolidado", "ondeStatus": "existe", "portao": "P2→3"}</bpmn:documentation></bpmn:userTask>
 <bpmn:sequenceFlow id="F_S2_0" sourceRef="T2" targetRef="T2b"/>
 <bpmn:sequenceFlow id="F_S2_start" sourceRef="S2_start" targetRef="T2"/>
 <bpmn:sequenceFlow id="F_S2_end" sourceRef="T2b" targetRef="S2_end"/>
@@ -95,8 +95,8 @@
 </bpmn:laneSet>
 <bpmn:startEvent id="S3_start" name="Início Compatibilizar"/>
 <bpmn:endEvent id="S3_end" name="Fim Compatibilizar"/>
-<bpmn:exclusiveGateway id="G0" name="Gate de Aderência Estratégica e Capacidade"/>
-<bpmn:endEvent id="F1" name="Declínio / Ajuste de Portfólio"/>
+<bpmn:exclusiveGateway id="G0" name="Gate de Aderência Estratégica e Capacidade"><bpmn:documentation>{"id": "G0", "stage": "S3", "sub": "S3.1", "dono": "Presidência", "evidencia": "Parecer de aderência datado.", "ondeVive": "dEntidade + dPlanoVersoes", "ondeStatus": "existe", "portao": "P3→4"}</bpmn:documentation></bpmn:exclusiveGateway>
+<bpmn:endEvent id="F1" name="Declínio / Ajuste de Portfólio"><bpmn:documentation>{"id": "F1", "stage": "S3", "sub": "S3.2", "dono": "Presidência", "evidencia": "Registro de declínio com motivo.", "ondeVive": "dPlanoVersoes + fLog_Alteracoes", "ondeStatus": "existe", "portao": "—"}</bpmn:documentation></bpmn:endEvent>
 <bpmn:sequenceFlow id="F_S3_0" sourceRef="G0" targetRef="F1" name="não"/>
 <bpmn:sequenceFlow id="F_S3_start" sourceRef="S3_start" targetRef="G0"/>
 <bpmn:sequenceFlow id="F_S3_sim" sourceRef="G0" targetRef="S3_end" name="sim"/>
@@ -120,10 +120,10 @@
 </bpmn:laneSet>
 <bpmn:startEvent id="S4_start" name="Início Estruturar"/>
 <bpmn:endEvent id="S4_end" name="Fim Estruturar"/>
-<bpmn:userTask id="T3" name="Verificar Habilitação Jurídica, Certidões e CNAE"/>
-<bpmn:exclusiveGateway id="G1" name="Gate de Regularidade &amp; Aptidão Documental"/>
-<bpmn:userTask id="T4" name="Submissão de Proposta &amp; Captação em Carteira"/>
-<bpmn:userTask id="T4b" name="Classificar Mecanismo e Esfera Fiscal"/>
+<bpmn:userTask id="T3" name="Verificar Habilitação Jurídica, Certidões e CNAE"><bpmn:documentation>{"id": "T3", "stage": "S4", "sub": "S4.1", "dono": "Administrativo", "evidencia": "Checklist de habilitação com validades.", "ondeVive": "dCertidoes + dEntidade", "ondeStatus": "existe", "portao": "P5→6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:exclusiveGateway id="G1" name="Gate de Regularidade &amp; Aptidão Documental"><bpmn:documentation>{"id": "G1", "stage": "S4", "sub": "S4.1", "dono": "Administrativo", "evidencia": "Checklist regular e assinado.", "ondeVive": "dCertidoes", "ondeStatus": "existe", "portao": "P5→6"}</bpmn:documentation></bpmn:exclusiveGateway>
+<bpmn:userTask id="T4" name="Submissão de Proposta &amp; Captação em Carteira"><bpmn:documentation>{"id": "T4", "stage": "S4", "sub": "S4.2", "dono": "Captação", "evidencia": "Protocolo de submissão + comprovante.", "ondeVive": "dPlataformas + fCobranca", "ondeStatus": "existe", "portao": "P4→5"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T4b" name="Classificar Mecanismo e Esfera Fiscal"><bpmn:documentation>{"id": "T4b", "stage": "S4", "sub": "S4.3", "dono": "Captação + Controladoria", "evidencia": "Classificação registrada no instrumento.", "ondeVive": "dPlataformas + dRegimeTributario", "ondeStatus": "existe", "portao": "P4→5"}</bpmn:documentation></bpmn:userTask>
 <bpmn:sequenceFlow id="F_S4_0" sourceRef="T3" targetRef="G1"/>
 <bpmn:sequenceFlow id="F_S4_1" sourceRef="G1" targetRef="T4" name="regular"/>
 <bpmn:sequenceFlow id="F_S4_2" sourceRef="G1" targetRef="T3" name="pendente"/>
@@ -148,8 +148,8 @@
 </bpmn:laneSet>
 <bpmn:startEvent id="S5_start" name="Início Preparar"/>
 <bpmn:endEvent id="S5_end" name="Fim Preparar"/>
-<bpmn:userTask id="T4c" name="Formalizar Instrumento, Banco &amp; Parcelas"/>
-<bpmn:userTask id="T5a" name="Parametrizar Plano de Contas (ITG 2002 R1)"/>
+<bpmn:userTask id="T4c" name="Formalizar Instrumento, Banco &amp; Parcelas"><bpmn:documentation>{"id": "T4c", "stage": "S5", "sub": "S5.1", "dono": "Presidência + Tesouraria", "evidencia": "Instrumento assinado + conta + quadro de parcelas.", "ondeVive": "7 - Cronograma de Desembolso + dPlanoVersoes", "ondeStatus": "existe", "portao": "P5→6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T5a" name="Parametrizar Plano de Contas (ITG 2002 R1)"><bpmn:documentation>{"id": "T5a", "stage": "S5", "sub": "S5.2", "dono": "Controladoria", "evidencia": "Plano de contas ativo.", "ondeVive": "dPlanoContas_ETL + dCentroCusto", "ondeStatus": "existe", "portao": "P5→6"}</bpmn:documentation></bpmn:userTask>
 <bpmn:sequenceFlow id="F_S5_0" sourceRef="T4c" targetRef="T5a"/>
 <bpmn:sequenceFlow id="F_S5_start" sourceRef="S5_start" targetRef="T4c"/>
 <bpmn:sequenceFlow id="F_S5_end" sourceRef="T5a" targetRef="S5_end"/>
@@ -190,27 +190,27 @@
 </bpmn:lane>
 </bpmn:laneSet>
 <bpmn:startEvent id="S6_start" name="Início Acompanhar"/>
-<bpmn:subProcess id="E2" name="Recebimento do Aporte por Parcela" triggeredByEvent="true"><bpmn:startEvent id="E2_start" isInterrupting="false"><bpmn:messageEventDefinition messageRef="Msg_aporte"/></bpmn:startEvent><bpmn:userTask id="E2_registrar" name="Registrar aporte no extrato e no livro"/><bpmn:endEvent id="E2_end"/><bpmn:sequenceFlow id="E2_f1" sourceRef="E2_start" targetRef="E2_registrar"/><bpmn:sequenceFlow id="E2_f2" sourceRef="E2_registrar" targetRef="E2_end"/></bpmn:subProcess>
-<bpmn:userTask id="T5" name="Escriturar, Conciliar e Controlar"/>
-<bpmn:userTask id="T6" name="Controle Orçamentário (Previsto × Realizado)"/>
-<bpmn:exclusiveGateway id="G4" name="Gate de Equilíbrio Financeiro na DRP"/>
-<bpmn:userTask id="T6a" name="Constituir Reserva / Aplicar Superávit"/>
-<bpmn:userTask id="T6b" name="Renegociar / Remanejar Orçamento"/>
-<bpmn:userTask id="T7" name="Controles Internos, Inventário &amp; Termos"/>
-<bpmn:userTask id="T8" name="Execução Finalística &amp; Destinação Social"/>
-<bpmn:boundaryEvent id="E3" name="Monitoramento Periódico (Boundary Timer)" attachedToRef="T8" cancelActivity="false"><bpmn:timerEventDefinition/></bpmn:boundaryEvent>
-<bpmn:userTask id="T9" name="Monitoramento &amp; Coleta de Evidências"/>
-<bpmn:userTask id="T10" name="Avaliação de Métricas 5D &amp; Achados de Impacto"/>
-<bpmn:callActivity id="T13" name="CEBAS — Processo Próprio de Isenção &amp; Renovação" calledElement="P_CEBAS"/>
-<bpmn:inclusiveGateway id="G6" name="Gateway OR — Seleção de Rotas de Prestação &amp; Divulgação"/>
-<bpmn:userTask id="T11a" name="Prestação de Contas Formal ao Financiador"/>
-<bpmn:userTask id="T11b" name="Demonstração de Impacto para Stakeholders"/>
-<bpmn:userTask id="T11c" name="Transparência Ativa &amp; Relatório Anual Público"/>
-<bpmn:inclusiveGateway id="G6j" name="Convergência OR Join das Rotas de Prestação"/>
-<bpmn:exclusiveGateway id="G7" name="Gate de Aprovação de Contas ou Diligência"/>
-<bpmn:subProcess id="T12" name="Sub-processo de Diligência com SLA &amp; Loop"><bpmn:startEvent id="T12_start"/><bpmn:userTask id="T12_responder" name="Responder e corrigir"/><bpmn:exclusiveGateway id="T12_gate" name="Corrigido?"/><bpmn:endEvent id="T12_end"/><bpmn:sequenceFlow id="T12_f1" sourceRef="T12_start" targetRef="T12_responder"/><bpmn:sequenceFlow id="T12_f2" sourceRef="T12_responder" targetRef="T12_gate"/><bpmn:sequenceFlow id="T12_f3" sourceRef="T12_gate" targetRef="T12_end" name="sim"/><bpmn:sequenceFlow id="T12_f4" sourceRef="T12_gate" targetRef="T12_responder" name="não"/></bpmn:subProcess>
-<bpmn:userTask id="T14" name="Encerramento Formal do Instrumento"/>
-<bpmn:endEvent id="E4" name="Fim do Instrumento"/>
+<bpmn:subProcess id="E2" name="Recebimento do Aporte por Parcela" triggeredByEvent="true"><bpmn:documentation>{"id": "E2", "stage": "S6", "sub": "S6.1", "dono": "Tesouraria", "evidencia": "Extrato + lançamento.", "ondeVive": "fExtrato_Bancario + fLivro_Eventos + 7 - Cronograma de Desembolso", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation><bpmn:startEvent id="E2_start" isInterrupting="false"><bpmn:messageEventDefinition messageRef="Msg_aporte"/></bpmn:startEvent><bpmn:userTask id="E2_registrar" name="Registrar aporte no extrato e no livro"/><bpmn:endEvent id="E2_end"/><bpmn:sequenceFlow id="E2_f1" sourceRef="E2_start" targetRef="E2_registrar"/><bpmn:sequenceFlow id="E2_f2" sourceRef="E2_registrar" targetRef="E2_end"/></bpmn:subProcess>
+<bpmn:userTask id="T5" name="Escriturar, Conciliar e Controlar"><bpmn:documentation>{"id": "T5", "stage": "S6", "sub": "S6.1", "dono": "Controladoria", "evidencia": "Lançamentos conciliados.", "ondeVive": "fLivro_Eventos + fLancamentos_Diarios + fAprovacoes + fBatimento_Mensal", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T6" name="Controle Orçamentário (Previsto × Realizado)"><bpmn:documentation>{"id": "T6", "stage": "S6", "sub": "S6.2", "dono": "Controladoria", "evidencia": "Relatório orçamentário.", "ondeVive": "fOrcamento_Controle_ETL + fExtrato_Bancario", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:exclusiveGateway id="G4" name="Gate de Equilíbrio Financeiro na DRP"><bpmn:documentation>{"id": "G4", "stage": "S6", "sub": "S6.2", "dono": "Controladoria", "evidencia": "DRP do período.", "ondeVive": "DRP + fOrcamento_Controle_ETL", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation></bpmn:exclusiveGateway>
+<bpmn:userTask id="T6a" name="Constituir Reserva / Aplicar Superávit"><bpmn:documentation>{"id": "T6a", "stage": "S6", "sub": "S6.2", "dono": "Tesouraria", "evidencia": "Ata/deliberação + lançamento.", "ondeVive": "DRP + dPlanoContas_ETL + fAprovacoes", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T6b" name="Renegociar / Remanejar Orçamento"><bpmn:documentation>{"id": "T6b", "stage": "S6", "sub": "S6.2", "dono": "Controladoria + Direção", "evidencia": "Termo de remanejamento.", "ondeVive": "dPlanoVersoes + fAprovacoes + dPlanoContas_ETL", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T7" name="Controles Internos, Inventário &amp; Termos"><bpmn:documentation>{"id": "T7", "stage": "S6", "sub": "S6.3", "dono": "Controladoria", "evidencia": "Inventário + termos.", "ondeVive": "dControles_Internos + fInventario + vTermos", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T8" name="Execução Finalística &amp; Destinação Social"><bpmn:documentation>{"id": "T8", "stage": "S6", "sub": "S6.3", "dono": "Responsável técnico", "evidencia": "Relatório de execução + evidências.", "ondeVive": "12 - Destinação Física + fExecucao_Metas", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:boundaryEvent id="E3" name="Monitoramento Periódico (Boundary Timer)" attachedToRef="T8" cancelActivity="false"><bpmn:documentation>{"id": "E3", "stage": "S6", "sub": "S6.3", "dono": "Responsável técnico", "evidencia": "Pauta/ata do ritual mensal.", "ondeVive": "fBatimento_Mensal + fLog_Alteracoes", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation><bpmn:timerEventDefinition/></bpmn:boundaryEvent>
+<bpmn:userTask id="T9" name="Monitoramento &amp; Coleta de Evidências"><bpmn:documentation>{"id": "T9", "stage": "S6", "sub": "S6.3", "dono": "Accountability", "evidencia": "Registro de escuta + evidências.", "ondeVive": "fLivro_Eventos + fExecucao_Metas + fInventario", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T10" name="Avaliação de Métricas 5D &amp; Achados de Impacto"><bpmn:documentation>{"id": "T10", "stage": "S6", "sub": "S6.4", "dono": "Accountability", "evidencia": "Painel 5D + achados.", "ondeVive": "dMetricas_Indicadores_DAX + dAchados_Auditoria", "ondeStatus": "existe", "portao": "P6"}</bpmn:documentation></bpmn:userTask>
+<bpmn:callActivity id="T13" name="CEBAS — Processo Próprio de Isenção &amp; Renovação" calledElement="P_CEBAS"><bpmn:documentation>{"id": "T13", "stage": "S6", "sub": "S6.6", "dono": "Controladoria", "evidencia": "dCEBAS + protocolo SISCEBAS.", "ondeVive": "dRegimeTributario + dCertidoes + dCEBAS (a levantar)", "ondeStatus": "a_levantar", "portao": "—"}</bpmn:documentation></bpmn:callActivity>
+<bpmn:inclusiveGateway id="G6" name="Gateway OR — Seleção de Rotas de Prestação &amp; Divulgação"><bpmn:documentation>{"id": "G6", "stage": "S6", "sub": "S6.5", "dono": "Accountability", "evidencia": "Matriz de rotas por financiador.", "ondeVive": "fAprovacoes + dPlataformas", "ondeStatus": "existe", "portao": "P6→encerramento"}</bpmn:documentation></bpmn:inclusiveGateway>
+<bpmn:userTask id="T11a" name="Prestação de Contas Formal ao Financiador"><bpmn:documentation>{"id": "T11a", "stage": "S6", "sub": "S6.5", "dono": "Controladoria", "evidencia": "Protocolo + relatório.", "ondeVive": "dDemonstracoes_ETL + fLivro_Eventos + fAprovacoes", "ondeStatus": "existe", "portao": "P6→encerramento"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T11b" name="Demonstração de Impacto para Stakeholders"><bpmn:documentation>{"id": "T11b", "stage": "S6", "sub": "S6.5", "dono": "Accountability", "evidencia": "Relatório de impacto.", "ondeVive": "dMetricas_Indicadores_DAX + dAchados_Auditoria", "ondeStatus": "existe", "portao": "P6→encerramento"}</bpmn:documentation></bpmn:userTask>
+<bpmn:userTask id="T11c" name="Transparência Ativa &amp; Relatório Anual Público"><bpmn:documentation>{"id": "T11c", "stage": "S6", "sub": "S6.5", "dono": "Comunicação", "evidencia": "Publicação no site/portal.", "ondeVive": "dMetricas_Indicadores_DAX + dPlataformas", "ondeStatus": "existe", "portao": "P6→encerramento"}</bpmn:documentation></bpmn:userTask>
+<bpmn:inclusiveGateway id="G6j" name="Convergência OR Join das Rotas de Prestação"><bpmn:documentation>{"id": "G6j", "stage": "S6", "sub": "S6.5", "dono": "Accountability", "evidencia": "Checklist de rotas concluídas.", "ondeVive": "fAprovacoes + dPlanoVersoes", "ondeStatus": "existe", "portao": "P6→encerramento"}</bpmn:documentation></bpmn:inclusiveGateway>
+<bpmn:exclusiveGateway id="G7" name="Gate de Aprovação de Contas ou Diligência"><bpmn:documentation>{"id": "G7", "stage": "S6", "sub": "S6.6", "dono": "Presidência", "evidencia": "Parecer de aprovação.", "ondeVive": "fAprovacoes + fCobranca", "ondeStatus": "existe", "portao": "P6→encerramento"}</bpmn:documentation></bpmn:exclusiveGateway>
+<bpmn:subProcess id="T12" name="Sub-processo de Diligência com SLA &amp; Loop"><bpmn:documentation>{"id": "T12", "stage": "S6", "sub": "S6.6", "dono": "Controladoria", "evidencia": "Resposta protocolada + correção.", "ondeVive": "fCobranca + fAprovacoes", "ondeStatus": "existe", "portao": "P6→encerramento"}</bpmn:documentation><bpmn:startEvent id="T12_start"/><bpmn:userTask id="T12_responder" name="Responder e corrigir"/><bpmn:exclusiveGateway id="T12_gate" name="Corrigido?"/><bpmn:endEvent id="T12_end"/><bpmn:sequenceFlow id="T12_f1" sourceRef="T12_start" targetRef="T12_responder"/><bpmn:sequenceFlow id="T12_f2" sourceRef="T12_responder" targetRef="T12_gate"/><bpmn:sequenceFlow id="T12_f3" sourceRef="T12_gate" targetRef="T12_end" name="sim"/><bpmn:sequenceFlow id="T12_f4" sourceRef="T12_gate" targetRef="T12_responder" name="não"/></bpmn:subProcess>
+<bpmn:userTask id="T14" name="Encerramento Formal do Instrumento"><bpmn:documentation>{"id": "T14", "stage": "S6", "sub": "S6.6", "dono": "Presidência + Controladoria", "evidencia": "Termo de encerramento + quitação.", "ondeVive": "dPlanoVersoes + fInventario + fAprovacoes + DRP", "ondeStatus": "existe", "portao": "P6→encerramento"}</bpmn:documentation></bpmn:userTask>
+<bpmn:endEvent id="E4" name="Fim do Instrumento"><bpmn:documentation>{"id": "E4", "stage": "S6", "sub": "S6.6", "dono": "Presidência", "evidencia": "Instrumento encerrado.", "ondeVive": "—", "ondeStatus": "evento", "portao": "—"}</bpmn:documentation></bpmn:endEvent>
 <bpmn:userTask id="E3_coletar" name="Coletar evidências do ritual mensal"/><bpmn:endEvent id="E3_end"/><bpmn:sequenceFlow id="E3_f1" sourceRef="E3" targetRef="E3_coletar"/><bpmn:sequenceFlow id="E3_f2" sourceRef="E3_coletar" targetRef="E3_end"/>
 <bpmn:sequenceFlow id="F_S6_0" sourceRef="T5" targetRef="T6"/>
 <bpmn:sequenceFlow id="F_S6_1" sourceRef="T6" targetRef="G4"/>

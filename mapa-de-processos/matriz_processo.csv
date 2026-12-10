@@ -1,0 +1,34 @@
+﻿id_bpmn;etapa;subetapa;nome;tipo;onde_vive;onde_status;site_url;site_label;dono;evidencia;portao
+E1;S1;S1.1;Início do Ciclo / Oportunidade Institucional;startEvent;dEntidade;existe;/diagnostico-de-prontidao/;Diagnóstico de prontidão;Presidência;Demanda registrada ou edital recebido.;P1
+T1;S1;S1.2;Diagnóstico Institucional & Prontidão;userTask;dEntidade + dControles_Internos;existe;/diagnostico-de-prontidao/;Diagnóstico de prontidão;Presidência;Relatório de diagnóstico + matriz SWOT.;P1→2
+T2;S2;S2.1;Planejamento Estratégico Simplificado (5W2H/SMART);userTask;6a - Metas + 6b - Etapas;existe;/guias/;Guias práticos;Presidência;Plano estratégico aprovado.;P2→3
+T2b;S2;S2.2;Orçamento Base & Precificação do Projeto;userTask;9 - Plano de Aplicação Detalhado + 10 - Plano de Aplicação Consolidado;existe;/guias/;Guias práticos;Presidência + Controladoria;Planilha orçamentária (abas 9/10).;P2→3
+G0;S3;S3.1;Gate de Aderência Estratégica e Capacidade;exclusiveGateway;dEntidade + dPlanoVersoes;existe;/radar/;Radar de oportunidades;Presidência;Parecer de aderência datado.;P3→4
+F1;S3;S3.2;Declínio / Ajuste de Portfólio;endEvent;dPlanoVersoes + fLog_Alteracoes;existe;/radar/;Radar de oportunidades;Presidência;Registro de declínio com motivo.;—
+T3;S4;S4.1;Verificar Habilitação Jurídica, Certidões e CNAE;userTask;dCertidoes + dEntidade;existe;/captacao-de-recursos/;Captação de recursos;Administrativo;Checklist de habilitação com validades.;P5→6
+G1;S4;S4.1;Gate de Regularidade & Aptidão Documental;exclusiveGateway;dCertidoes;existe;/captacao-de-recursos/;Captação de recursos;Administrativo;Checklist regular e assinado.;P5→6
+T4;S4;S4.2;Submissão de Proposta & Captação em Carteira;userTask;dPlataformas + fCobranca;existe;/captacao-de-recursos/;Captação de recursos;Captação;Protocolo de submissão + comprovante.;P4→5
+T4b;S4;S4.3;Classificar Mecanismo e Esfera Fiscal;userTask;dPlataformas + dRegimeTributario;existe;/captacao-de-recursos/;Captação de recursos;Captação + Controladoria;Classificação registrada no instrumento.;P4→5
+T4c;S5;S5.1;Formalizar Instrumento, Banco & Parcelas;userTask;7 - Cronograma de Desembolso + dPlanoVersoes;existe;/checklist-prestacao/;Checklist de prestação;Presidência + Tesouraria;Instrumento assinado + conta + quadro de parcelas.;P5→6
+T5a;S5;S5.2;Parametrizar Plano de Contas (ITG 2002 R1);userTask;dPlanoContas_ETL + dCentroCusto;existe;/checklist-prestacao/;Checklist de prestação;Controladoria;Plano de contas ativo.;P5→6
+E2;S6;S6.1;Recebimento do Aporte por Parcela;subProcess;fExtrato_Bancario + fLivro_Eventos + 7 - Cronograma de Desembolso;existe;/como-sabemos/;Como sabemos;Tesouraria;Extrato + lançamento.;P6
+T5;S6;S6.1;Escriturar, Conciliar e Controlar;userTask;fLivro_Eventos + fLancamentos_Diarios + fAprovacoes + fBatimento_Mensal;existe;/como-sabemos/;Como sabemos;Controladoria;Lançamentos conciliados.;P6
+T6;S6;S6.2;Controle Orçamentário (Previsto × Realizado);userTask;fOrcamento_Controle_ETL + fExtrato_Bancario;existe;/como-sabemos/;Como sabemos;Controladoria;Relatório orçamentário.;P6
+G4;S6;S6.2;Gate de Equilíbrio Financeiro na DRP;exclusiveGateway;DRP + fOrcamento_Controle_ETL;existe;/como-sabemos/;Como sabemos;Controladoria;DRP do período.;P6
+T6a;S6;S6.2;Constituir Reserva / Aplicar Superávit;userTask;DRP + dPlanoContas_ETL + fAprovacoes;existe;/como-sabemos/;Como sabemos;Tesouraria;Ata/deliberação + lançamento.;P6
+T6b;S6;S6.2;Renegociar / Remanejar Orçamento;userTask;dPlanoVersoes + fAprovacoes + dPlanoContas_ETL;existe;/como-sabemos/;Como sabemos;Controladoria + Direção;Termo de remanejamento.;P6
+T7;S6;S6.3;Controles Internos, Inventário & Termos;userTask;dControles_Internos + fInventario + vTermos;existe;/como-sabemos/;Como sabemos;Controladoria;Inventário + termos.;P6
+T8;S6;S6.3;Execução Finalística & Destinação Social;userTask;12 - Destinação Física + fExecucao_Metas;existe;/como-sabemos/;Como sabemos;Responsável técnico;Relatório de execução + evidências.;P6
+E3;S6;S6.3;Monitoramento Periódico (Boundary Timer);boundaryEvent;fBatimento_Mensal + fLog_Alteracoes;existe;/como-sabemos/;Como sabemos;Responsável técnico;Pauta/ata do ritual mensal.;P6
+T9;S6;S6.3;Monitoramento & Coleta de Evidências;userTask;fLivro_Eventos + fExecucao_Metas + fInventario;existe;/como-sabemos/;Como sabemos;Accountability;Registro de escuta + evidências.;P6
+T10;S6;S6.4;Avaliação de Métricas 5D & Achados de Impacto;userTask;dMetricas_Indicadores_DAX + dAchados_Auditoria;existe;/como-sabemos/;Como sabemos;Accountability;Painel 5D + achados.;P6
+T13;S6;S6.6;CEBAS — Processo Próprio de Isenção & Renovação;callActivity;dRegimeTributario + dCertidoes + dCEBAS (a levantar);a_levantar;/como-sabemos/;Como sabemos;Controladoria;dCEBAS + protocolo SISCEBAS.;—
+G6;S6;S6.5;Gateway OR — Seleção de Rotas de Prestação & Divulgação;inclusiveGateway;fAprovacoes + dPlataformas;existe;/como-sabemos/;Como sabemos;Accountability;Matriz de rotas por financiador.;P6→encerramento
+T11a;S6;S6.5;Prestação de Contas Formal ao Financiador;userTask;dDemonstracoes_ETL + fLivro_Eventos + fAprovacoes;existe;/como-sabemos/;Como sabemos;Controladoria;Protocolo + relatório.;P6→encerramento
+T11b;S6;S6.5;Demonstração de Impacto para Stakeholders;userTask;dMetricas_Indicadores_DAX + dAchados_Auditoria;existe;/como-sabemos/;Como sabemos;Accountability;Relatório de impacto.;P6→encerramento
+T11c;S6;S6.5;Transparência Ativa & Relatório Anual Público;userTask;dMetricas_Indicadores_DAX + dPlataformas;existe;/como-sabemos/;Como sabemos;Comunicação;Publicação no site/portal.;P6→encerramento
+G6j;S6;S6.5;Convergência OR Join das Rotas de Prestação;inclusiveGateway;fAprovacoes + dPlanoVersoes;existe;/como-sabemos/;Como sabemos;Accountability;Checklist de rotas concluídas.;P6→encerramento
+G7;S6;S6.6;Gate de Aprovação de Contas ou Diligência;exclusiveGateway;fAprovacoes + fCobranca;existe;/como-sabemos/;Como sabemos;Presidência;Parecer de aprovação.;P6→encerramento
+T12;S6;S6.6;Sub-processo de Diligência com SLA & Loop;subProcess;fCobranca + fAprovacoes;existe;/como-sabemos/;Como sabemos;Controladoria;Resposta protocolada + correção.;P6→encerramento
+T14;S6;S6.6;Encerramento Formal do Instrumento;userTask;dPlanoVersoes + fInventario + fAprovacoes + DRP;existe;/como-sabemos/;Como sabemos;Presidência + Controladoria;Termo de encerramento + quitação.;P6→encerramento
+E4;S6;S6.6;Fim do Instrumento;endEvent;—;evento;/como-sabemos/;Como sabemos;Presidência;Instrumento encerrado.;—
