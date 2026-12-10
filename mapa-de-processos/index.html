@@ -81,19 +81,14 @@
     color:var(--teal-light);border-radius:20px;padding:2px 8px;font-size:10px;margin:2px 4px 0 0}
   #search{background:var(--navy3);border:1px solid var(--line);border-radius:8px;color:var(--text);
     padding:6px 10px;font:12px "Segoe UI";min-width:220px}
-  #stageInfo{max-width:1240px;margin:0 0 14px}
-  .stage-info{background:var(--navy2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-  .stage-info .si-kicker{font:700 10px "Segoe UI";letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
-  .stage-info h2{font-size:15px;margin:4px 0 0;color:var(--text);font-weight:600;line-height:1.3}
-  .stage-info .si-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
-  .stage-info .cell{border-top:1px solid var(--line);padding-top:8px}
-  .stage-info .cell b{display:block;font:700 9.5px "Segoe UI";letter-spacing:.08em;
-    text-transform:uppercase;color:var(--teal-light);margin-bottom:4px}
-  .stage-info .cell p{margin:0;font-size:11.5px;line-height:1.5;color:var(--text)}
-  .stage-info .si-foot{margin-top:10px;font-size:10.5px;color:var(--muted);line-height:1.5}
-  .stage-info .si-foot b{color:var(--text)}
-  .stage-info .si-foot a{color:var(--teal-light)}
-  @media(max-width:900px){.stage-info .si-grid{grid-template-columns:1fr}}
+  .stage-ref{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+  .stage-ref .k{font:700 9.5px "Segoe UI";letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+  .stage-ref h2{font-size:13px;margin:4px 0 0;color:var(--text);font-weight:600;line-height:1.3}
+  .stage-ref .row{margin-top:8px}
+  .stage-ref .row b{display:block;font:700 9px "Segoe UI";letter-spacing:.06em;text-transform:uppercase;color:var(--teal-light)}
+  .stage-ref .row p{margin:2px 0 0;font-size:11.5px;line-height:1.45;color:var(--text)}
+  .stage-ref .foot{margin-top:8px;font-size:10.5px;color:var(--muted);line-height:1.45}
+  .stage-ref .foot a{color:var(--teal-light)}
   #legend{font-size:10.5px;color:var(--muted);margin-top:8px;display:flex;gap:12px;flex-wrap:wrap}
   #legend b{color:var(--teal-light)}
   #msgTable{margin-top:12px}
@@ -102,7 +97,7 @@
   table.msgs th{background:var(--thead);color:var(--teal-light);font-size:10px;text-transform:uppercase;letter-spacing:.04em}
   table.msgs td b{color:var(--teal-light)}
   .hint{font-size:11px;color:var(--muted);margin-top:6px}
-  @media(max-width:900px){#panel{position:fixed;right:0;top:62px;bottom:0;width:92vw;max-width:none;z-index:40}}
+  @media(max-width:900px){#panel{position:fixed;right:0;top:0;bottom:0;width:min(92vw,420px);max-width:none;z-index:60;box-shadow:-12px 0 30px rgba(0,0,0,.35)}}
 </style>
 <style>.mapa-footer{max-width:1680px;margin:18px auto 0;padding:14px 18px 28px;border-top:1px solid #1E4A52;font:11.5px "Segoe UI",Arial,sans-serif;color:#A9CFCB;display:flex;gap:14px;flex-wrap:wrap}.mapa-footer a{color:#7FE3D8;text-decoration:none}.mapa-footer a:hover{text-decoration:underline}</style>
 </head>
@@ -117,6 +112,7 @@
     <input id="search" placeholder="Buscar ID, nome, regra, dono..." aria-label="Buscar elemento">
     <button id="btnMacro" class="on">Macro (6 etapas)</button>
     <button id="btnEtapas">Ver etapas</button>
+    <button id="btnGuia">Guia da etapa</button>
     <button id="btnZoomOut">−</button>
     <button id="btnZoomIn">+</button>
     <button id="btnZoomFit">Ajustar</button>
@@ -128,7 +124,6 @@
 <div id="app">
   <div id="stageArea">
     <div id="bc"></div>
-    <div id="stageInfo"></div>
     <div id="canvas"></div>
     <div id="msgTable"></div>
     <div id="legend"><b>— sequência</b> <span style="color:var(--teal)">- - mensagem</span> <b>gateway (XOR/OR)</b> <b>evento (círculo)</b> <b>tarefa (retângulo)</b> <b>subprocesso (retângulo +)</b> <b>call activity (borda dupla)</b></div>
@@ -198,7 +193,7 @@ function shapeFor(n, x, y, w, h, parent) {
       txt(bx, by+5, '+', 'label', g);
     }
   }
-  g.addEventListener('click', () => { if (t === 'subProcess' || t === 'callActivity') openSub(n); else select(n.id); });
+  g.addEventListener('click', (e) => { e.stopPropagation(); if (t === 'subProcess' || t === 'callActivity') openSub(n); else select(n.id); });
   g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (t === 'subProcess' || t === 'callActivity') openSub(n); else select(n.id); } });
   return g;
 }
@@ -236,7 +231,6 @@ function clearCanvas(w,h,fit=false) {
 function renderMacro() {
   state.view = 'macro'; state.stage = null; state.selected = null;
   closePanel();
-  const info = $('#stageInfo'); if (info) info.innerHTML = '';
   $('#bc').innerHTML = `<a data-go="macro">Ciclo Capta+</a> <span>›</span> <span>visão macro</span>`;
   $('#btnMacro').classList.add('on'); $('#btnEtapas').classList.remove('on');
   const W = 1680, H = 520;
@@ -295,22 +289,6 @@ function openStage(id) {
   closePanel();
   state.zoom = 1;
   const mt = $('#msgTable'); if (mt) mt.innerHTML = '';
-  const st = STAGE[id];
-  const info = $('#stageInfo');
-  if (info) info.innerHTML = `<section class="stage-info">
-    <div class="si-kicker">${id} · ${st.nome} (${st.verbo})</div>
-    <h2>${st.def}</h2>
-    <div class="si-grid">
-      <div class="cell"><b>Registra</b><p>${st.registra}</p></div>
-      <div class="cell"><b>Informa</b><p>${st.informa}</p></div>
-      <div class="cell"><b>Responde como solução</b><p>${st.responde}</p></div>
-    </div>
-    <div class="si-foot">Dono: <b>${st.owner}</b> · Portão: <b>${st.gate}</b> · Na Capta+ Plataforma: <a data-plataforma="1" target="_blank" rel="noopener">${st.plataforma[1]}</a></div>
-  </section>`;
-  if (info) {
-    const link = info.querySelector('[data-plataforma]');
-    if (link) link.href = st.plataforma[0];
-  }
   $('#bc').innerHTML = `<a data-go="macro">Ciclo Capta+</a> <span>›</span> <span>${id} · ${STAGE[id].nome} (${STAGE[id].verbo})</span>`;
   $('#btnMacro').classList.remove('on'); $('#btnEtapas').classList.add('on');
   renderStage(id);
@@ -326,15 +304,21 @@ function renderStage(id) {
   const h = top + 4*laneH + 220;
   const svg = clearCanvas(w, h);
   // cabeçalho do pool (formato BPMN)
-  el('rect', {x:30, y:30, width:w-60, height:42, fill:'rgba(10,188,176,.08)',
+  const pool = el('rect', {x:30, y:30, width:w-60, height:42, fill:'rgba(10,188,176,.08)',
     stroke:'#2A7C86', rx:6}, svg);
+  pool.style.cursor = 'pointer';
+  pool.addEventListener('click', () => openStagePanel(id));
   txt(44, 56, 'OSC · CICLO CAPTA+', 'lane-title', svg);
   // raias com cabeçalho vertical (formato BPMN)
   M.lanes.forEach((l, i) => {
     const y = top + i*laneH;
-    el('rect', {x:30, y, width:w-60, height:laneH, class:'lane-band'}, svg);
-    el('rect', {x:30, y, width:headerW, height:laneH, fill:'rgba(10,188,176,.06)',
+    const band = el('rect', {x:30, y, width:w-60, height:laneH, class:'lane-band'}, svg);
+    band.style.cursor = 'pointer';
+    band.addEventListener('click', () => openStagePanel(id));
+    const head = el('rect', {x:30, y, width:headerW, height:laneH, fill:'rgba(10,188,176,.06)',
       stroke:'#1B444D'}, svg);
+    head.style.cursor = 'pointer';
+    head.addEventListener('click', () => openStagePanel(id));
     el('line', {x1:30+headerW, y1:y, x2:30+headerW, y2:y+laneH, stroke:'#1B444D'}, svg);
     const cx = 30 + headerW/2, cy = y + laneH/2;
     const t = el('text', {x:cx, y:cy, class:'lane-title', 'text-anchor':'middle',
@@ -456,7 +440,33 @@ function select(id) {
     <div class="field"><div class="k">ONDE VIVE</div><div class="v">${n.ondeVive}</div></div>
     <div class="field"><div class="k">Base legal</div><div class="v">${n.baseLegal}</div></div>
     <div class="field"><div class="k">Portão</div><div class="v">${n.portao}</div></div>
-  `;
+  ` + stageRefHTML(s);
+  bindPlataforma($('#panel'), s);
+}
+function stageRefHTML(st) {
+  return `<div class="stage-ref">
+    <div class="k">Nesta etapa · ${st.id} ${st.nome} (${st.verbo})</div>
+    <div class="row"><b>Registra</b><p>${st.registra}</p></div>
+    <div class="row"><b>Informa</b><p>${st.informa}</p></div>
+    <div class="row"><b>Responde como solução</b><p>${st.responde}</p></div>
+    <div class="foot">Dono: <b>${st.owner}</b> · Portão: <b>${st.gate}</b> · <a data-plataforma="1" target="_blank" rel="noopener">${st.plataforma[1]}</a></div>
+  </div>`;
+}
+function bindPlataforma(el, st) {
+  const a = el.querySelector('[data-plataforma]');
+  if (a) a.href = st.plataforma[0];
+}
+function openStagePanel(id) {
+  const st = STAGE[id]; if (!st) return;
+  $('#panel').classList.add('open');
+  $('#panel').innerHTML = `
+    <button class="close" aria-label="Fechar" onclick="closePanel()">×</button>
+    <div class="id">${st.id} · etapa do ciclo</div>
+    <h2>${st.nome} (${st.verbo})</h2>
+    <div class="v" style="margin-top:6px">${st.def}</div>
+  ` + stageRefHTML(st);
+  bindPlataforma($('#panel'), st);
+  document.querySelectorAll('.node').forEach(g => g.classList.remove('sel'));
 }
 function openSub(n) {
   select(n.id);
@@ -479,6 +489,7 @@ document.addEventListener('click', (e) => {
 });
 $('#btnMacro').onclick = renderMacro;
 $('#btnEtapas').onclick = () => openStage(state.stage || 'S1');
+$('#btnGuia').onclick = () => openStagePanel(state.stage || 'S1');
 $('#btnZoomIn').onclick = () => { state.zoom = Math.min(2.5, state.zoom*1.18); applyZoom(); };
 $('#btnZoomOut').onclick = () => { state.zoom = Math.max(.2, state.zoom/1.18); applyZoom(); };
 $('#btnZoomFit').onclick = fitView;
