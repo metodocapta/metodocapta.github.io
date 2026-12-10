@@ -297,6 +297,7 @@ function openStage(id) {
   $('#btnMacro').classList.remove('on'); $('#btnEtapas').classList.add('on');
   renderStage(id);
   applyZoom();
+  openStagePanel(id);
 }
 function renderStage(id) {
   const s = STAGE[id];
@@ -467,7 +468,7 @@ function openStagePanel(id) {
     <div class="id">${st.id} · etapa do ciclo</div>
     <h2>${st.nome} (${st.verbo})</h2>
     <div class="v" style="margin-top:6px">${st.def}</div>
-  ` + stageRefHTML(st);
+  ` + stageRefHTML(st) + `<div class="hint" style="margin-top:10px">Feche este painel (×) para ver o diagrama inteiro.</div>`;
   bindPlataforma($('#panel'), st);
   document.querySelectorAll('.node').forEach(g => g.classList.remove('sel'));
 }
