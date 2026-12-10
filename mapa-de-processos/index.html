@@ -107,6 +107,7 @@
     <button id="btnZoomOut">−</button>
     <button id="btnZoomIn">+</button>
     <button id="btnZoomFit">Ajustar</button>
+    <button id="btnZoom100">100%</button>
     <a href="capta_processo_v3.bpmn" download><button>Baixar .bpmn</button></a>
     <a class="hd-cta" data-cta-primario="1" href="https://metodocapta.github.io/diagnostico-de-prontidao/">Pedir diagnóstico</a>
   </div>
@@ -144,30 +145,40 @@ function txt(x, y, s, cls='label', parent) {
 function shapeFor(n, x, y, w, h, parent) {
   const g = el('g', {class:'node', 'data-id':n.id, tabindex:'0', role:'button'}, parent);
   const t = n.tipo;
+  const ti = el('title', {}, g); ti.textContent = n.id + ' · ' + n.nome;
   if (t === 'exclusiveGateway' || t === 'inclusiveGateway') {
     const cx = x + w/2, cy = y + h/2;
     el('polygon', {points:`${cx},${y} ${x+w},${cy} ${cx},${y+h} ${x},${cy}`,
       class:'shape', fill:'#0A3A45', stroke: t==='inclusiveGateway' ? '#C9A6E0' : '#E0A458', 'stroke-width':'2.4'}, g);
-    txt(cx, cy+32, n.id + ' · ' + (t==='inclusiveGateway'?'OR':'XOR'), 'label small', g);
+    txt(cx, y + h + 18, n.id + ' · ' + (t==='inclusiveGateway'?'OR':'XOR'), 'label small', g);
   } else if (t === 'startEvent' || t === 'endEvent' || t === 'boundaryEvent') {
     const cx = x + w/2, cy = y + h/2;
     el('circle', {cx, cy, r: Math.min(w,h)/2, class:'shape', fill:'#0A3A45',
       stroke: t==='endEvent' ? '#E07A5F' : (t==='boundaryEvent' ? '#E0C46A' : '#7FE3D8'),
       'stroke-width':'2.6', 'stroke-dasharray': t==='boundaryEvent' ? '3 2' : '0'}, g);
-    txt(cx, cy+34, n.id, 'label small', g);
+    txt(cx, y + h + 16, n.id, 'label small', g);
   } else {
     const isSub = t === 'subProcess', isCall = t === 'callActivity';
     el('rect', {x, y, width:w, height:h, rx:8, class:'shape', fill:'#123F4A',
       stroke: isCall ? '#7FE3D8' : (isSub ? '#C9A6E0' : '#2A7C86'),
       'stroke-width': isCall ? '3' : (isSub ? '2.2' : '1.4'),
       'stroke-dasharray': isSub ? '4 3' : '0'}, g);
-    if (isSub) txt(x + w - 14, y + 16, '+', 'label', g);
-    const words = wrap(n.nome, 22);
-    words.slice(0,3).forEach((line,i) => txt(x + w/2, y + 16 + i*13, line, 'label', g));
-    txt(x + w/2, y + h - 6, n.id, 'label small', g);
+    if (isCall) el('rect', {x:x+4, y:y+4, width:w-8, height:h-8, rx:6, fill:'none',
+      stroke:'#7FE3D8', 'stroke-width':'1'}, g);
+    const words = wrap(n.nome, 18);
+    const show = words.slice(0, 3);
+    if (words.length > 3) show[2] = show[2].replace(/\s+\S*$/, '') + '…';
+    show.forEach((line,i) => txt(x + w/2, y + 18 + i*13, line, 'label', g));
+    txt(x + w/2, y + h - 7, n.id, 'label small', g);
+    if (isSub || isCall) {
+      const bx = x + w - 15, by = y + h - 15;
+      el('rect', {x:bx-8, y:by-8, width:16, height:16, rx:3, fill:'#0A3A45',
+        stroke: isCall ? '#7FE3D8' : '#C9A6E0', 'stroke-width':'1.6'}, g);
+      txt(bx, by+5, '+', 'label', g);
+    }
   }
   g.addEventListener('click', () => { if (t === 'subProcess' || t === 'callActivity') openSub(n); else select(n.id); });
-  g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(n.id); } });
+  g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (t === 'subProcess' || t === 'callActivity') openSub(n); else select(n.id); } });
   return g;
 }
 function wrap(s, n) {
@@ -191,6 +202,7 @@ function defs(svg) {
   el('polygon', {points:'0 0, 9 3.5, 0 7', fill:'#0ABCB0'}, m2);
 }
 function clearCanvas(w,h,fit=false) {
+  state.naturalW = w; state.naturalH = h;
   const c = $('#canvas'); c.innerHTML = '';
   const attrs = {viewBox:`0 0 ${w} ${h}`, width: fit ? '100%' : w};
   if (!fit) attrs.height = h;
@@ -202,6 +214,7 @@ function clearCanvas(w,h,fit=false) {
 /* ------------------------------ MACRO ------------------------------ */
 function renderMacro() {
   state.view = 'macro'; state.stage = null; state.selected = null;
+  closePanel();
   $('#bc').innerHTML = `<a data-go="macro">Ciclo Capta+</a> <span>›</span> <span>visão macro</span>`;
   $('#btnMacro').classList.add('on'); $('#btnEtapas').classList.remove('on');
   const W = 1680, H = 520;
@@ -227,6 +240,9 @@ function renderMacro() {
     txt(x+12, y+58, `dono: ${s.owner}`, 'stage-sub', g);
     txt(x+12, y+74, `portão: ${s.gate}`, 'stage-sub', g);
     txt(x+12, y+90, `${s.subs.length} subetapas`, 'stage-sub', g);
+    el('rect', {x:x+w-22, y:y+h-22, width:16, height:16, rx:3, fill:'#062531',
+      stroke:'#7FE3D8', 'stroke-width':'1.4'}, g);
+    txt(x+w-14, y+h-11, '+', 'label', g);
     g.addEventListener('click', () => openStage(s.id));
     g.addEventListener('keydown', (e) => { if (e.key==='Enter'||e.key===' ') { e.preventDefault(); openStage(s.id); } });
     if (i < M.stages.length-1) arrow(svg, x+w, y+h/2, x+250-10, y+h/2);
@@ -254,19 +270,22 @@ function renderMacro() {
 /* ------------------------------ ETAPAS ------------------------------ */
 function openStage(id) {
   state.view = 'stage'; state.stage = id; state.selected = null;
+  closePanel();
+  state.zoom = 1;
   const mt = $('#msgTable'); if (mt) mt.innerHTML = '';
   $('#bc').innerHTML = `<a data-go="macro">Ciclo Capta+</a> <span>›</span> <span>${id} · ${STAGE[id].nome} (${STAGE[id].verbo})</span>`;
   $('#btnMacro').classList.remove('on'); $('#btnEtapas').classList.add('on');
   renderStage(id);
+  applyZoom();
 }
 function renderStage(id) {
   const s = STAGE[id];
   const nodes = M.nodes.filter(n => n.stage === id);
   const laneIdx = Object.fromEntries(M.lanes.map((l,i) => [l.id, i]));
-  const laneH = 110, top = 70;
+  const laneH = 130, top = 80, step = 230, cardW = 180, cardH = 84;
   const maxOrd = Math.max(...nodes.map(n => n.ord), 1);
-  const w = 280 + maxOrd * 180 + 340;
-  const h = top + 4*laneH + 180;
+  const w = 340 + maxOrd * step + 380;
+  const h = top + 4*laneH + 220;
   const svg = clearCanvas(w, h);
   // lanes
   M.lanes.forEach((l, i) => {
@@ -278,36 +297,32 @@ function renderStage(id) {
   const pos = {};
   nodes.filter(n => n.id !== 'E3').sort((a,b) => a.ord - b.ord).forEach(n => {
     if (n.id === 'E2') {
-      pos[n.id] = {x:170, y:top + 4*laneH + 30, w:320, h:96};
-    } else if (n.id === 'T12') {
-      pos[n.id] = {x:170 + (n.ord-1)*180, y:top + laneIdx[n.lane]*laneH + 26, w:150, h:70};
+      pos[n.id] = {x:190, y:top + 4*laneH + 36, w:360, h:110};
     } else {
       const isGw = n.tipo === 'exclusiveGateway' || n.tipo === 'inclusiveGateway';
       const isEv = n.tipo === 'startEvent' || n.tipo === 'endEvent' || n.tipo === 'boundaryEvent';
-      const nw = isGw ? 50 : (isEv ? 44 : 150);
-      const nh = isGw ? 50 : (isEv ? 44 : 70);
-      pos[n.id] = {x:170 + (n.ord-1)*180, y:top + laneIdx[n.lane]*laneH + 26, w:nw, h:nh};
+      const nw = isGw ? 56 : (isEv ? 46 : cardW);
+      const nh = isGw ? 56 : (isEv ? 46 : cardH);
+      pos[n.id] = {x:190 + (n.ord-1)*step, y:top + laneIdx[n.lane]*laneH + 28, w:nw, h:nh};
     }
   });
-  if (pos.T8) pos.E3 = {x:pos.T8.x + 75, y:pos.T8.y + 58, w:34, h:34};
+  if (pos.T8) pos.E3 = {x:pos.T8.x + pos.T8.w - 20, y:pos.T8.y + pos.T8.h - 20, w:38, h:38};
   // grupos de subetapa (E2 não entra no grupo: é event subprocess)
   s.subs.forEach(sub => {
     const ns = nodes.filter(n => n.sub === sub.id && n.id !== 'E2' && pos[n.id]);
     if (!ns.length) return;
-    const xs = ns.map(n => pos[n.id].x);
-    const ys = ns.map(n => pos[n.id].y);
-    const x1 = Math.min(...xs) - 14;
-    const x2 = Math.max(...ns.map(n => pos[n.id].x + pos[n.id].w)) + 14;
-    const y1 = Math.min(...ys) - 18;
-    const y2 = Math.max(...ns.map(n => pos[n.id].y + pos[n.id].h)) + 10;
+    const x1 = Math.min(...ns.map(n => pos[n.id].x)) - 18;
+    const x2 = Math.max(...ns.map(n => pos[n.id].x + pos[n.id].w)) + 18;
+    const y1 = Math.min(...ns.map(n => pos[n.id].y)) - 26;
+    const y2 = Math.max(...ns.map(n => pos[n.id].y + pos[n.id].h)) + 16;
     el('rect', {x:x1, y:y1, width:x2-x1, height:y2-y1, class:'group', rx:14}, svg);
-    txt(x1+8, y1+12, sub.id + ' · ' + sub.nome, 'group-label', svg);
+    txt(x1+8, y1+14, sub.id + ' · ' + sub.nome, 'group-label', svg);
   });
   // nós
   nodes.forEach(n => {
     const p = pos[n.id]; if (!p) return;
     shapeFor(n, p.x, p.y, p.w, p.h, svg);
-    if (n.id === 'E2') txt(p.x + 8, p.y - 8, 'E2 · event subprocess (aporte por parcela)', 'group-label', svg);
+    if (n.id === 'E2') txt(p.x + 8, p.y - 10, 'E2 · event subprocess (aporte por parcela)', 'group-label', svg);
   });
   // fluxos
   M.flows.filter(f => f.stage === id).forEach(f => {
@@ -315,25 +330,43 @@ function renderStage(id) {
     if (!a || !b) return;
     const x1 = a.x + a.w, y1 = a.y + a.h/2;
     const x2 = b.x, y2 = b.y + b.h/2;
-    if (Math.abs(y1-y2) < 6) {
-      arrow(svg, x1+2, y1, x2-4, y2);
+    if (x2 >= x1) {
+      if (Math.abs(y1-y2) < 6) {
+        arrow(svg, x1+2, y1, x2-4, y2);
+      } else {
+        const mx = x1 + 42;
+        el('path', {d:`M ${x1} ${y1} L ${mx} ${y1} L ${mx} ${y2} L ${x2-4} ${y2}`, class:'edge', 'marker-end':'url(#arw)'}, svg);
+      }
     } else {
-      const mx = x1 + 30;
-      el('path', {d:`M ${x1} ${y1} L ${mx} ${y1} L ${mx} ${y2} L ${x2-4} ${y2}`, class:'edge', 'marker-end':'url(#arw)'}, svg);
+      const yb = Math.max(a.y + a.h, b.y + b.h) + 22;
+      el('path', {d:`M ${x1} ${y1} L ${x1+22} ${y1} L ${x1+22} ${yb} L ${x2-22} ${yb} L ${x2-22} ${y2} L ${x2-4} ${y2}`, class:'edge', 'marker-end':'url(#arw)'}, svg);
     }
-    if (f.label) txt((x1+x2)/2, Math.min(y1,y2)-4, f.label, 'edge-label', svg);
+    if (f.label) txt((x1+x2)/2, Math.min(y1,y2)-6, f.label, 'edge-label', svg);
   });
+  // setas do início/fim da etapa (containers)
+  const seq = nodes.filter(n => n.id !== 'E2' && n.id !== 'E3').sort((a,b) => a.ord - b.ord);
+  if (seq.length && !nodes.some(n => n.tipo==='startEvent')) {
+    const p = pos[seq[0].id], sx = 90, sy = top+40, ty = p.y + p.h/2;
+    if (Math.abs(sy-ty) < 6) arrow(svg, sx+14, sy, p.x-4, ty);
+    else el('path', {d:`M ${sx+14} ${sy} L ${sx+40} ${sy} L ${sx+40} ${ty} L ${p.x-4} ${ty}`, class:'edge', 'marker-end':'url(#arw)'}, svg);
+  }
+  if (seq.length && !nodes.some(n => n.tipo==='endEvent' && n.id!=='F1')) {
+    const p = pos[seq[seq.length-1].id], lx = 190 + maxOrd*step + 80, ly = top+40;
+    const sx = p.x + p.w, sy = p.y + p.h/2;
+    if (Math.abs(sy-ly) < 6) arrow(svg, sx, sy, lx-14, ly);
+    else el('path', {d:`M ${sx} ${sy} L ${sx+30} ${sy} L ${sx+30} ${ly} L ${lx-14} ${ly}`, class:'edge', 'marker-end':'url(#arw)'}, svg);
+  }
   // start/end containers
   if (!nodes.some(n => n.tipo==='startEvent')) {
-    el('circle', {cx:80, cy:top+30, r:14, fill:'#0A3A45', stroke:'#7FE3D8', 'stroke-width':2.4}, svg);
-    txt(80, top+52, 'início', 'label small', svg);
+    el('circle', {cx:90, cy:top+40, r:14, fill:'#0A3A45', stroke:'#7FE3D8', 'stroke-width':2.4}, svg);
+    txt(90, top+62, 'início', 'label small', svg);
   }
   if (!nodes.some(n => n.tipo==='endEvent' && n.id!=='F1')) {
-    const lx = 170 + maxOrd * 180 + 40;
-    el('circle', {cx:lx, cy:top+30, r:14, fill:'#0A3A45', stroke:'#E07A5F', 'stroke-width':2.4}, svg);
-    txt(lx, top+52, 'fim', 'label small', svg);
+    const lx = 190 + maxOrd * step + 80;
+    el('circle', {cx:lx, cy:top+40, r:14, fill:'#0A3A45', stroke:'#E07A5F', 'stroke-width':2.4}, svg);
+    txt(lx, top+62, 'fim', 'label small', svg);
   }
-  txt(42, h-14, 'Clique em um nó para inspecionar. Subprocessos/call activities abrem o detalhe interno no painel.', 'label small', svg);
+  txt(42, h-14, 'Clique em um nó para inspecionar. Subprocessos e call activities têm o marcador [+] e abrem o detalhe interno no painel.', 'label small', svg);
 }
 
 /* ------------------------------ PAINEL ------------------------------ */
@@ -378,10 +411,26 @@ document.addEventListener('click', (e) => {
 });
 $('#btnMacro').onclick = renderMacro;
 $('#btnEtapas').onclick = () => openStage(state.stage || 'S1');
-$('#btnZoomIn').onclick = () => { state.zoom = Math.min(2, state.zoom*1.15); applyZoom(); };
-$('#btnZoomOut').onclick = () => { state.zoom = Math.max(.4, state.zoom/1.15); applyZoom(); };
-$('#btnZoomFit').onclick = () => { state.zoom = 1; applyZoom(); };
-function applyZoom(){ $('#canvas').style.transform = `scale(${state.zoom})`; }
+$('#btnZoomIn').onclick = () => { state.zoom = Math.min(2.5, state.zoom*1.18); applyZoom(); };
+$('#btnZoomOut').onclick = () => { state.zoom = Math.max(.2, state.zoom/1.18); applyZoom(); };
+$('#btnZoomFit').onclick = fitView;
+$('#btnZoom100').onclick = () => { state.zoom = 1; applyZoom(); };
+function applyZoom(){
+  const svg=document.querySelector('svg'); if(!svg) return;
+  const c=$('#canvas'); c.style.transform='none';
+  if(state.view==='macro'){ svg.style.width='100%'; svg.style.height='auto'; return; }
+  svg.style.width = Math.round(state.naturalW * state.zoom) + 'px';
+  svg.style.height = 'auto';
+}
+function fitView(){
+  if(state.view==='macro'){ renderMacro(); return; }
+  const area=document.getElementById('stageArea');
+  const aw=Math.max(320, area.clientWidth-40);
+  const ah=Math.max(320, area.clientHeight-40);
+  state.zoom=Math.min(aw/state.naturalW, ah/state.naturalH, 1);
+  state.zoom=Math.max(0.15, state.zoom);
+  applyZoom();
+}
 $('#search').addEventListener('input', (e) => {
   const q = e.target.value.trim().toLowerCase();
   document.querySelectorAll('.node').forEach(g => {
