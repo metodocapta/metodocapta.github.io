@@ -43,6 +43,9 @@
     border-radius:8px;padding:6px 10px;font:12px "Segoe UI";cursor:pointer}
   button:hover{border-color:var(--teal);color:var(--teal-light)}
   button.on{background:var(--teal);color:var(--navy0);border-color:var(--teal);font-weight:700}
+  #btnNext{background:var(--teal);color:var(--navy0);border-color:var(--teal);font-weight:700}
+  #btnNext:hover{filter:brightness(1.08)}
+  .node.next .shape{stroke:var(--teal)!important;stroke-width:2.6!important;stroke-dasharray:5 4}
   #app{display:flex;min-height:calc(100vh - 62px)}
   #stageArea{flex:1;min-width:0;position:relative;overflow:auto;padding:18px}
   #bc{font-size:12px;color:var(--muted);margin-bottom:10px;display:flex;gap:6px;align-items:center}
@@ -118,12 +121,11 @@
     <button id="btnMacro" class="on">Macro (6 etapas)</button>
     <button id="btnEtapas">Ver etapas</button>
     <button id="btnGuia">Guia da etapa</button>
+    <button id="btnNext">Próximo passo →</button>
     <button id="btnZoomOut">−</button>
     <button id="btnZoomIn">+</button>
     <button id="btnZoomFit">Ajustar</button>
     <button id="btnZoom100">100%</button>
-    <a href="capta_processo_v3_completo.bpmn" download><button>Baixar .bpmn</button></a>
-    <a href="matriz_processo.csv" download><button>Baixar matriz</button></a>
     <a class="hd-cta" data-cta-primario="1" href="https://metodocapta.github.io/diagnostico-de-prontidao/">Pedir diagnóstico</a>
   </div>
 </div>
@@ -144,6 +146,16 @@ const LANE = Object.fromEntries(M.lanes.map(l => [l.id, l.nome]));
 const NODE = Object.fromEntries(M.nodes.map(n => [n.id, n]));
 const STAGE = Object.fromEntries(M.stages.map(s => [s.id, s]));
 const state = {view:'macro', stage:null, selected:null, zoom:1};
+const FIRST = {S1:'E1', S2:'T2', S3:'G0', S4:'T3', S5:'T4c', S6:'T5'};
+const NEXT = {
+  E1:'T1', T1:'S2',
+  T2:'T2b', T2b:'S3',
+  G0:'S4',
+  T3:'G1', G1:'T4', T4:'T4b', T4b:'S5',
+  T4c:'T5a', T5a:'S6',
+  T5:'T6', T6:'G4', G4:'T6a', T6a:'T7', T7:'T8', T8:'T9', T9:'T10',
+  T10:'T13', T13:'G6', G6:'T11a', T11a:'G6j', G6j:'G7', G7:'T14', T14:'E4', E4:'FIM'
+};
 
 const $ = (s) => document.querySelector(s);
 const svgNS = 'http://www.w3.org/2000/svg';
@@ -431,7 +443,11 @@ function renderStage(id) {
 /* ------------------------------ PAINEL ------------------------------ */
 function select(id) {
   state.selected = id;
-  document.querySelectorAll('.node').forEach(g => g.classList.toggle('sel', g.dataset.id === id));
+  const nx = NEXT[id];
+  document.querySelectorAll('.node').forEach(g => {
+    g.classList.toggle('sel', g.dataset.id === id);
+    g.classList.toggle('next', g.dataset.id === nx);
+  });
   const n = NODE[id]; if (!n) return;
   const s = STAGE[n.stage];
   const sub = (s.subs.find(x => x.id === n.sub)||{}).nome || n.sub;
@@ -476,6 +492,34 @@ function openStagePanel(id) {
   bindPlataforma($('#panel'), st);
   document.querySelectorAll('.node').forEach(g => g.classList.remove('sel'));
 }
+function nextStep() {
+  if (state.view === 'macro') { openStage('S1'); select('E1'); return; }
+  if (!state.selected) { const f = FIRST[state.stage]; if (f) select(f); return; }
+  const id = state.selected;
+  const nx = NEXT[id];
+  if (nx === 'FIM') { finalPanel(); return; }
+  if (nx && STAGE[nx]) { openStage(nx); select(FIRST[nx]); return; }
+  if (nx && NODE[nx]) { select(nx); return; }
+  // exceções/alternativas: segue a ordem da etapa
+  const arr = M.nodes.filter(n => n.stage === state.stage && n.id !== 'E2' && n.id !== 'E3')
+    .sort((a,b) => a.ord - b.ord);
+  const i = arr.findIndex(n => n.id === id);
+  if (i >= 0 && i < arr.length - 1) { select(arr[i+1].id); return; }
+  const si = M.stages.findIndex(s => s.id === state.stage);
+  if (si >= 0 && si < M.stages.length - 1) {
+    const ns = M.stages[si+1].id; openStage(ns); select(FIRST[ns]); return;
+  }
+  finalPanel();
+}
+function finalPanel() {
+  $('#panel').classList.add('open');
+  $('#panel').innerHTML = `<button class="close" aria-label="Fechar" onclick="closePanel()">×</button>
+    <div class="id">Fim do ciclo</div>
+    <h2>Ciclo concluído</h2>
+    <div class="v" style="margin-top:6px">Você percorreu a sequência lógica do processo. O próximo ciclo começa em E1.</div>
+    <div class="stage-jump"><button onclick="renderMacro()">Voltar ao início ↺</button></div>`;
+  document.querySelectorAll('.node').forEach(g => g.classList.remove('sel', 'next'));
+}
 function openSub(n) {
   select(n.id);
   const extra = n.id === 'T12'
@@ -488,7 +532,7 @@ function openSub(n) {
   $('#panel').insertAdjacentHTML('beforeend', extra);
 }
 function closePanel(){ $('#panel').classList.remove('open'); state.selected=null;
-  document.querySelectorAll('.node').forEach(g=>g.classList.remove('sel')); }
+  document.querySelectorAll('.node').forEach(g=>g.classList.remove('sel','next')); }
 
 /* ------------------------------ NAVEGAÇÃO ------------------------------ */
 document.addEventListener('click', (e) => {
@@ -498,6 +542,7 @@ document.addEventListener('click', (e) => {
 $('#btnMacro').onclick = renderMacro;
 $('#btnEtapas').onclick = () => openStage(state.stage || 'S1');
 $('#btnGuia').onclick = () => openStagePanel(state.stage || 'S1');
+$('#btnNext').onclick = nextStep;
 $('#btnZoomIn').onclick = () => { state.zoom = Math.min(2.5, state.zoom*1.18); applyZoom(); };
 $('#btnZoomOut').onclick = () => { state.zoom = Math.max(.2, state.zoom/1.18); applyZoom(); };
 $('#btnZoomFit').onclick = fitView;
