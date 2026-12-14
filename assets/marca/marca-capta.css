@@ -1599,7 +1599,7 @@ select option:checked{background:#0A4A4A;color:#ffffff}
 .fm-pillars .fm-pillar:nth-child(4){--etapa:#D97B4D}
 .fm-pillars .fm-pillar:nth-child(5){--etapa:#4FD1C5}
 .fm-pillars .fm-pillar:nth-child(6){--etapa:#F0A57C}
-.fm-pillars .fm-pillar::after{content:";position:absolute;left:0;right:0;top:0;height:3px;
+.fm-pillars .fm-pillar::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;
   background:var(--etapa);opacity:.9;pointer-events:none}
 .fm-pillars .fm-pillar > span{color:var(--etapa) !important}
 .fm-pillars .fm-pillar .fm-pillar-verb,
