@@ -692,17 +692,21 @@ if (!rm) {
 })();
 
 /* --------------------------------------------------------------------------
-   14) AMBIENTE — campo de partículas leve nas demais seções escuras
-   (Canvas 2D: barato, roda também no mobile; nunca compete com o conteúdo)
+   14) AMBIENTE — campo LÍQUIDO nas demais seções escuras
+   (Canvas 2D de baixo buffer: barato, roda também no mobile; nunca compete
+   com o conteúdo. Um único canvas reparentado entre as seções.)
    -------------------------------------------------------------------------- */
 (function ambienteNasSecoes() {
   if (rm) return;
-  if (renderizacaoPorSoftware()) return;    // GPU emulada: sem partículas de fundo
+  if (renderizacaoPorSoftware()) return;    // GPU emulada: sem campo de fundo
   const alvos = Array.from(doc.querySelectorAll(
-    '#fm-parceiros, #fm-destaques, #fm-publico, #fm-riscos, #fm-decisao'
+    '#fm-destaques, #fm-decisao-mapa, #fm-parceiros, #fm-problema, #fm-comparativo,'
+    + '#fm-capta, #fm-publico, #fm-riscos, #fm-evidencias, #fm-faq, #fm-decisao, #fm-contato'
   ));
   if (!alvos.length) return;
-  emOcioso(() => import('./ambiente-particulas.js').then((mod) => {
+  // O ?v= é obrigatório: import dinâmico NÃO herda o quebra-cache do HTML.
+  // Sem ele o navegador serve o módulo antigo e a mudança "não aparece".
+  emOcioso(() => import('./ambiente-particulas.js?v=7').then((mod) => {
     if (!mod || typeof mod.iniciarAmbiente !== 'function') return;
     // auditoria V2.5, §2.7 (item 13): UM canvas para as cinco seções, não cinco
     ambientes = [mod.iniciarAmbiente(alvos, { lite: !fine })].filter(Boolean);
