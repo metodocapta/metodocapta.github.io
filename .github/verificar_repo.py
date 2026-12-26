@@ -38,7 +38,7 @@ IGNORAR = (".git", "_arquivo", "wp-content")
 
 # unico host externo permitido: as miniaturas do slider de Destaques, que sao
 # carregadas em runtime pelo JS a partir de assets/destaques.json.
-EXTERNO_OK = ("substackcdn.com",)
+EXTERNO_OK = ("substackcdn.com", "substack-post-media.s3.amazonaws.com")
 
 EXTS_TEXTO = (".html", ".htm", ".css", ".js", ".json", ".xml", ".txt")
 RX_CAIXA = re.compile("[\u2500-\u257f\u2310\u25c0-\u25ff]")
@@ -702,7 +702,7 @@ def checar_destaques(raiz):
                 erro("destaques.json: link repetido no slider: %s" % link[:60])
             links.append(link)
         img = str(it.get("imagem") or "")
-        if img and "substackcdn.com" not in img:
+        if img and "substackcdn.com" not in img and "substack-post-media.s3.amazonaws.com" not in img:
             erro("destaques.json: item %d com imagem fora do substackcdn: %s" % (pos, img[:60]))
         datas.append(str(it.get("data") or "")[:10])
 
