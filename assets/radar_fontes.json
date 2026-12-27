@@ -10,12 +10,12 @@
    "aproveitamento": 0.0
   },
   "pncp-busca": {
-   "rodadas": 104,
+   "rodadas": 105,
    "chamadas": 3,
-   "candidatos": 5,
-   "aceitos": 0,
+   "candidatos": 6,
+   "aceitos": 1,
    "ultima": "2026-12-27",
-   "aproveitamento": 0.0
+   "aproveitamento": 16.7
   },
   "links": {
    "rodadas": 47,

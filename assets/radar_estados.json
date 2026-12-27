@@ -4,7 +4,7 @@
  "nota": "Números agregados por UF. Nenhuma organização é identificada.",
  "estados": {
   "PR": {
-   "oportunidades": 1003,
+   "oportunidades": 1006,
    "areas": [
     {
      "codigo": "ROUANET",
@@ -29,7 +29,7 @@
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 66
+     "total": 68
     },
     {
      "codigo": "FUNDO_IDOSO",
@@ -39,12 +39,12 @@
     {
      "codigo": "LIE",
      "rotulo": "LIE",
-     "total": 1
+     "total": 2
     }
    ]
   },
   "SP": {
-   "oportunidades": 236,
+   "oportunidades": 237,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
@@ -64,7 +64,7 @@
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 58
+     "total": 59
     },
     {
      "codigo": "LIR",
@@ -84,7 +84,7 @@
    ]
   },
   "SC": {
-   "oportunidades": 324,
+   "oportunidades": 325,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
@@ -94,7 +94,7 @@
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 208
+     "total": 209
     },
     {
      "codigo": "FIA",
@@ -214,7 +214,7 @@
    ]
   },
   "MG": {
-   "oportunidades": 64,
+   "oportunidades": 66,
    "areas": [
     {
      "codigo": "MROSC",
@@ -234,7 +234,7 @@
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 16
+     "total": 18
     },
     {
      "codigo": "EDITAL_PUBLICO",
@@ -284,12 +284,12 @@
    ]
   },
   "SE": {
-   "oportunidades": 18,
+   "oportunidades": 24,
    "areas": [
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 16
+     "total": 22
     },
     {
      "codigo": "EDITAL_PUBLICO",
@@ -459,7 +459,7 @@
    ]
   },
   "ES": {
-   "oportunidades": 7,
+   "oportunidades": 8,
    "areas": [
     {
      "codigo": "ROUANET",
@@ -469,7 +469,7 @@
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 2
+     "total": 3
     }
    ]
   },

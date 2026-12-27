@@ -1,10 +1,10 @@
 {
  "gerado_em": "2026-12-27",
- "gerado_em_ts": "2026-12-27T17:10:08-03:00",
+ "gerado_em_ts": "2026-12-27T17:13:52-03:00",
  "fonte": "Capta+ Plataforma · Radar de Oportunidades",
  "nota": "Números agregados do sistema. Nenhuma organização é identificada.",
  "kpis": {
-  "oportunidades": 3376,
+  "oportunidades": 3397,
   "elegiveis": 15,
   "estruturados": 6,
   "matches": 4
@@ -13,7 +13,7 @@
   {
    "codigo": "EDITAL_PUBLICO",
    "rotulo": "EDITAIS",
-   "total": 1509
+   "total": 1519
   },
   {
    "codigo": "MROSC",
@@ -23,7 +23,7 @@
   {
    "codigo": "ROUANET",
    "rotulo": "PRONAC ROUANET",
-   "total": 1449
+   "total": 1459
   },
   {
    "codigo": "LIR",
@@ -48,7 +48,7 @@
   {
    "codigo": "LIE",
    "rotulo": "LIE",
-   "total": 16
+   "total": 17
   },
   {
    "codigo": "PNAB",
@@ -1066,20 +1066,20 @@
    }
   },
   {
-   "oportunidades": 3376,
+   "oportunidades": 3397,
    "elegiveis": 15,
    "estruturados": 6,
    "matches": 4,
    "data": "2026-12-27",
    "areas": {
-    "EDITAL_PUBLICO": 1509,
+    "EDITAL_PUBLICO": 1519,
     "MROSC": 86,
-    "ROUANET": 1449,
+    "ROUANET": 1459,
     "LIR": 250,
     "EMENDA": 1,
     "FIA": 38,
     "FUNDO_IDOSO": 16,
-    "LIE": 16,
+    "LIE": 17,
     "PNAB": 11
    }
   }
