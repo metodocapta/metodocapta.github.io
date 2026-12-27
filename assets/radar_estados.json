@@ -1,20 +1,20 @@
 {
- "gerado_em": "2026-12-14",
+ "gerado_em": "2026-12-27",
  "fonte": "Capta+ Plataforma · Radar · por UF",
  "nota": "Números agregados por UF. Nenhuma organização é identificada.",
  "estados": {
   "PR": {
-   "oportunidades": 886,
+   "oportunidades": 1003,
    "areas": [
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 807
+     "total": 906
     },
     {
      "codigo": "MROSC",
      "rotulo": "CHAMAMENTOS PÚBLICOS",
-     "total": 7
+     "total": 12
     },
     {
      "codigo": "LIR",
@@ -24,27 +24,32 @@
     {
      "codigo": "FIA",
      "rotulo": "FIA",
-     "total": 5
+     "total": 6
     },
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 56
+     "total": 66
     },
     {
      "codigo": "FUNDO_IDOSO",
      "rotulo": "FUNDO DO IDOSO",
-     "total": 7
+     "total": 8
+    },
+    {
+     "codigo": "LIE",
+     "rotulo": "LIE",
+     "total": 1
     }
    ]
   },
   "SP": {
-   "oportunidades": 195,
+   "oportunidades": 236,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 123
+     "total": 153
     },
     {
      "codigo": "MROSC",
@@ -59,7 +64,7 @@
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 49
+     "total": 58
     },
     {
      "codigo": "LIR",
@@ -69,27 +74,32 @@
     {
      "codigo": "LIE",
      "rotulo": "LIE",
+     "total": 2
+    },
+    {
+     "codigo": "PNAB",
+     "rotulo": "PNAB",
      "total": 1
     }
    ]
   },
   "SC": {
-   "oportunidades": 302,
+   "oportunidades": 324,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 73
+     "total": 90
     },
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 207
+     "total": 208
     },
     {
      "codigo": "FIA",
      "rotulo": "FIA",
-     "total": 5
+     "total": 8
     },
     {
      "codigo": "LIR",
@@ -100,26 +110,31 @@
      "codigo": "PNAB",
      "rotulo": "PNAB",
      "total": 1
+    },
+    {
+     "codigo": "FUNDO_IDOSO",
+     "rotulo": "FUNDO DO IDOSO",
+     "total": 1
     }
    ]
   },
   "GO": {
-   "oportunidades": 20,
+   "oportunidades": 27,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 8
+     "total": 11
     },
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 7
+     "total": 9
     },
     {
      "codigo": "FIA",
      "rotulo": "FIA",
-     "total": 2
+     "total": 3
     },
     {
      "codigo": "LIE",
@@ -129,7 +144,7 @@
     {
      "codigo": "MROSC",
      "rotulo": "CHAMAMENTOS PÚBLICOS",
-     "total": 1
+     "total": 2
     },
     {
      "codigo": "LIR",
@@ -199,12 +214,12 @@
    ]
   },
   "MG": {
-   "oportunidades": 54,
+   "oportunidades": 64,
    "areas": [
     {
      "codigo": "MROSC",
      "rotulo": "CHAMAMENTOS PÚBLICOS",
-     "total": 3
+     "total": 4
     },
     {
      "codigo": "LIE",
@@ -214,17 +229,17 @@
     {
      "codigo": "FIA",
      "rotulo": "FIA",
-     "total": 3
+     "total": 4
     },
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 13
+     "total": 16
     },
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 33
+     "total": 38
     },
     {
      "codigo": "LIR",
@@ -234,7 +249,7 @@
    ]
   },
   "RS": {
-   "oportunidades": 29,
+   "oportunidades": 34,
    "areas": [
     {
      "codigo": "FIA",
@@ -244,7 +259,7 @@
     {
      "codigo": "MROSC",
      "rotulo": "CHAMAMENTOS PÚBLICOS",
-     "total": 2
+     "total": 5
     },
     {
      "codigo": "EDITAL_PUBLICO",
@@ -254,7 +269,7 @@
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 17
+     "total": 19
     },
     {
      "codigo": "LIR",
@@ -269,12 +284,12 @@
    ]
   },
   "SE": {
-   "oportunidades": 6,
+   "oportunidades": 18,
    "areas": [
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 4
+     "total": 16
     },
     {
      "codigo": "EDITAL_PUBLICO",
@@ -304,12 +319,12 @@
    ]
   },
   "BA": {
-   "oportunidades": 14,
+   "oportunidades": 18,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 7
+     "total": 8
     },
     {
      "codigo": "LIR",
@@ -319,7 +334,12 @@
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 6
+     "total": 7
+    },
+    {
+     "codigo": "MROSC",
+     "rotulo": "CHAMAMENTOS PÚBLICOS",
+     "total": 2
     }
    ]
   },
@@ -374,12 +394,12 @@
    ]
   },
   "PI": {
-   "oportunidades": 5,
+   "oportunidades": 7,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 3
+     "total": 5
     },
     {
      "codigo": "ROUANET",
@@ -439,12 +459,12 @@
    ]
   },
   "ES": {
-   "oportunidades": 6,
+   "oportunidades": 7,
    "areas": [
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 4
+     "total": 5
     },
     {
      "codigo": "EDITAL_PUBLICO",
@@ -506,6 +526,16 @@
      "rotulo": "PRONAC ROUANET",
      "total": 1
     },
+    {
+     "codigo": "EDITAL_PUBLICO",
+     "rotulo": "EDITAIS",
+     "total": 1
+    }
+   ]
+  },
+  "RR": {
+   "oportunidades": 1,
+   "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
