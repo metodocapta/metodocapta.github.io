@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27",
+ "gerado_em": "2026-12-28",
  "criterio": "Entram só oportunidades abertas hoje, com link verificado (não morto), mecanismo reconhecido e documento lido nos últimos 90 dias. A ordem começa pelo prazo publicado mais próximo de encerrar; entre os que estão sem prazo na coleta, decide o cruzamento com a carteira acompanhada (maior nota de fila e mais entidades) e a confiança da classificação no documento. Sem prazo publicado, a data não é estimada.",
  "itens": [
   {
@@ -12,7 +12,7 @@
    "mecanismo": "EDITAL_PUBLICO",
    "mecanismo_rotulo": "Edital público",
    "prazo": "2027-06-30",
-   "dias": 185,
+   "dias": 184,
    "valor": null,
    "a_captar": null,
    "url": "https://www.procultura.rs.gov.br/upload/17857630451785762057edital_lic_272026_eventos_1_sem_de_2027.pdf",
@@ -31,7 +31,7 @@
    "mecanismo": "MROSC",
    "mecanismo_rotulo": "Chamamento MROSC",
    "prazo": "2036-11-10",
-   "dias": 3606,
+   "dias": 3605,
    "valor": null,
    "a_captar": null,
    "url": "https://www.pncp.gov.br/app/editais/22980973000177/2026/221#1",

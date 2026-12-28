@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-27",
- "gerado_em_ts": "2026-12-27T17:18:36-03:00",
+ "gerado_em": "2026-12-28",
+ "gerado_em_ts": "2026-12-28T09:24:24-03:00",
  "fonte": "Capta+ Plataforma · Radar de Oportunidades",
  "nota": "Números agregados do sistema. Nenhuma organização é identificada.",
  "kpis": {
@@ -1071,6 +1071,24 @@
    "estruturados": 6,
    "matches": 4,
    "data": "2026-12-27",
+   "areas": {
+    "EDITAL_PUBLICO": 1519,
+    "MROSC": 86,
+    "ROUANET": 1459,
+    "LIR": 250,
+    "EMENDA": 1,
+    "FIA": 38,
+    "FUNDO_IDOSO": 16,
+    "LIE": 17,
+    "PNAB": 11
+   }
+  },
+  {
+   "oportunidades": 3397,
+   "elegiveis": 15,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-28",
    "areas": {
     "EDITAL_PUBLICO": 1519,
     "MROSC": 86,

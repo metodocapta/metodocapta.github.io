@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27",
+ "atualizado_em": "2026-12-28",
  "fontes": {
   "prazos": {
    "rodadas": 1,
@@ -10,19 +10,19 @@
    "aproveitamento": 0.0
   },
   "pncp-busca": {
-   "rodadas": 106,
+   "rodadas": 107,
    "chamadas": 3,
    "candidatos": 5,
    "aceitos": 0,
-   "ultima": "2026-12-27",
+   "ultima": "2026-12-28",
    "aproveitamento": 0.0
   },
   "links": {
-   "rodadas": 47,
-   "conferidos": 40,
-   "vivos": 28,
-   "ultima": "2026-12-27",
-   "aproveitamento": 70.0
+   "rodadas": 48,
+   "conferidos": 41,
+   "vivos": 27,
+   "ultima": "2026-12-28",
+   "aproveitamento": 65.9
   }
  }
 }
