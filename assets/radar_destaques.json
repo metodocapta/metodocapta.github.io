@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-28",
- "gerado_em_ts": "2026-12-28T11:03:11-03:00",
+ "gerado_em": "2026-12-29",
+ "gerado_em_ts": "2026-12-29T09:18:33-03:00",
  "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
  "criterio": "Mínimo de 5 prioridades por atualização, cobrindo editais, LIR, chamamentos públicos, projetos captando no SALIC e leis em fluxo contínuo. Todo item tem prazo, valor, UF e link direto da fonte; prazos vencidos saem.",
  "pesquisa_deepseek": {
@@ -36,7 +36,7 @@
    "url": "https://salic.cultura.gov.br/cidadao/consultar?NrPronacConsulta=2516104",
    "fonte": "Fonte oficial (SALIC)",
    "fonte_nome": "SALIC — Ministério da Cultura",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": "O projeto Centro Cultural e Universitário Hip Hop Brasil tem como objetivo criar um espaço permanente de formação, pesquisa e difusão da cultura Hip Hop, integrando arte, educação e tecnologia no Horto Florestal quilombo"
   },
   {
@@ -58,7 +58,7 @@
    "url": "https://saojoao.sc.gov.br/sao-joao-do-oeste-abre-chamamentos-publicos-para-cultura-e-esporte-em-2027/",
    "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
    "fonte_nome": "Prefeitura de São João do Oeste/SC",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": ""
   },
   {
@@ -80,7 +80,7 @@
    "url": "https://www.fundobrasil.org.br/edital/geral-2027-fortalecendo-as-bases-da-democracia/",
    "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
    "fonte_nome": "Fundo Brasil de Direitos Humanos",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": ""
   },
   {
@@ -101,7 +101,7 @@
    "fonte_nome": "Lei nº 14.260/2021 (Planalto) · Portaria GM/MMA nº 1.250/2024",
    "resumo": "Lei nº 14.260/2021; teto de dedução para empresas do Lucro Real e pessoas físicas; projeto precisa ser aprovado no SINIR.",
    "fonte": "Fonte oficial (lei / cadastro de mecanismos)",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "a_captar": null,
    "inicio": ""
   },
@@ -123,7 +123,7 @@
    "fonte_nome": "LC nº 222/2025 (Planalto) · Ministério do Esporte",
    "resumo": "Incentivo federal regido pela LC nº 222/2025; projeto precisa de aprovação e autorização do Ministério do Esporte.",
    "fonte": "Fonte oficial (lei / cadastro de mecanismos)",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "a_captar": null,
    "inicio": ""
   }
@@ -148,7 +148,7 @@
    "url": "https://salic.cultura.gov.br/cidadao/consultar?NrPronacConsulta=2516001",
    "fonte": "Fonte oficial (SALIC)",
    "fonte_nome": "SALIC — Ministério da Cultura",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": "Criação de uma Tábua Cronológica Digital que apresenta, de forma acessível, a história das Missões Jesuíticas no Sul do Brasil e países vizinhos. O projeto inclui site educativo com linha do tempo ilustrada, galeria mult"
   },
   {
@@ -170,7 +170,7 @@
    "url": "https://salic.cultura.gov.br/cidadao/consultar?NrPronacConsulta=2516104",
    "fonte": "Fonte oficial (SALIC)",
    "fonte_nome": "SALIC — Ministério da Cultura",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": "O projeto Centro Cultural e Universitário Hip Hop Brasil tem como objetivo criar um espaço permanente de formação, pesquisa e difusão da cultura Hip Hop, integrando arte, educação e tecnologia no Horto Florestal quilombo"
   },
   {
@@ -192,7 +192,7 @@
    "url": "https://saojoao.sc.gov.br/sao-joao-do-oeste-abre-chamamentos-publicos-para-cultura-e-esporte-em-2027/",
    "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
    "fonte_nome": "Prefeitura de São João do Oeste/SC",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": ""
   },
   {
@@ -214,7 +214,7 @@
    "url": "https://guabiruba.sc.gov.br/guabiruba-abre-edital-do-fia-2027-com-r-600-mil-e-novas-regras-para-apresentacao-de-projetos/",
    "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
    "fonte_nome": "Prefeitura de Guabiruba/SC",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": ""
   },
   {
@@ -236,7 +236,7 @@
    "url": "https://diariomunicipal.sc.gov.br/arquivosbd/atos/2026/12/1796730765_01._edital_042026_extrato.pdf",
    "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
    "fonte_nome": "Prefeitura de Treze Tílias/SC (Diário Municipal)",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": ""
   },
   {
@@ -258,7 +258,7 @@
    "url": "https://www.fundobrasil.org.br/edital/geral-2027-fortalecendo-as-bases-da-democracia/",
    "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
    "fonte_nome": "Fundo Brasil de Direitos Humanos",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": ""
   },
   {
@@ -280,7 +280,7 @@
    "url": "https://www.finep.gov.br/w/finep-lan%C3%A7a-edital-de-r-50-milh%C3%B5es-para-levar-tecnologia-a-cooperativas-de-catadores",
    "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
    "fonte_nome": "Finep / MCTI",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "resumo": ""
   },
   {
@@ -301,7 +301,7 @@
    "fonte_nome": "Lei nº 14.260/2021 (Planalto) · Portaria GM/MMA nº 1.250/2024",
    "resumo": "Lei nº 14.260/2021; teto de dedução para empresas do Lucro Real e pessoas físicas; projeto precisa ser aprovado no SINIR.",
    "fonte": "Fonte oficial (lei / cadastro de mecanismos)",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "a_captar": null,
    "inicio": ""
   },
@@ -323,7 +323,7 @@
    "fonte_nome": "LC nº 222/2025 (Planalto) · Ministério do Esporte",
    "resumo": "Incentivo federal regido pela LC nº 222/2025; projeto precisa de aprovação e autorização do Ministério do Esporte.",
    "fonte": "Fonte oficial (lei / cadastro de mecanismos)",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "a_captar": null,
    "inicio": ""
   },
@@ -345,7 +345,7 @@
    "fonte_nome": "Lei nº 8.313/1991 (Planalto) · MinC/SALIC",
    "resumo": "Projeto cultural aprovado no MinC (PRONAC) capta junto a empresas do Lucro Real e pessoas físicas via SALIC.",
    "fonte": "Fonte oficial (lei / cadastro de mecanismos)",
-   "verificado_em": "2026-12-28",
+   "verificado_em": "2026-12-29",
    "a_captar": null,
    "inicio": ""
   }
@@ -371,7 +371,7 @@
     "url": "https://www.finep.gov.br/w/finep-lan%C3%A7a-edital-de-r-50-milh%C3%B5es-para-levar-tecnologia-a-cooperativas-de-catadores",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Finep / MCTI",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -393,7 +393,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "LIR (Reciclagem)",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "lir_mma",
@@ -414,7 +414,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "LIR (Reciclagem)",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "lir_rfb",
@@ -435,7 +435,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "LIR (Reciclagem)",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "lir_sinir",
@@ -456,7 +456,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "LIR (Reciclagem)",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    }
   ],
   "ROUANET": [
@@ -479,7 +479,7 @@
     "url": "https://salic.cultura.gov.br/cidadao/consultar?NrPronacConsulta=2516001",
     "fonte": "Fonte oficial (SALIC)",
     "fonte_nome": "SALIC — Ministério da Cultura",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": "Criação de uma Tábua Cronológica Digital que apresenta, de forma acessível, a história das Missões Jesuíticas no Sul do Brasil e países vizinhos. O projeto inclui site educativo com linha do tempo ilustrada, galeria mult"
    },
    {
@@ -501,7 +501,7 @@
     "url": "https://salic.cultura.gov.br/cidadao/consultar?NrPronacConsulta=2516104",
     "fonte": "Fonte oficial (SALIC)",
     "fonte_nome": "SALIC — Ministério da Cultura",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": "O projeto Centro Cultural e Universitário Hip Hop Brasil tem como objetivo criar um espaço permanente de formação, pesquisa e difusão da cultura Hip Hop, integrando arte, educação e tecnologia no Horto Florestal quilombo"
    },
    {
@@ -523,7 +523,7 @@
     "url": "https://salic.cultura.gov.br/cidadao/consultar?NrPronacConsulta=2516118",
     "fonte": "Fonte oficial (SALIC)",
     "fonte_nome": "SALIC — Ministério da Cultura",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": "O ELA Conecta objetiva proporcionar uma experiência imersiva voltada a empreendedores criativos, que conecta inovação, cultura e tecnologia em torno dos desafios e oportunidades da Inteligência Artificial. O evento combi"
    },
    {
@@ -545,7 +545,7 @@
     "url": "https://salic.cultura.gov.br/cidadao/consultar?NrPronacConsulta=2516129",
     "fonte": "Fonte oficial (SALIC)",
     "fonte_nome": "SALIC — Ministério da Cultura",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": "O que as artistas visuais Lillian Schwartz, Anna Ridler e a Interage Cultural tem em comum? A singularidade na produção do potencial criativo feminino com a IA. O \"EMPOWERARTi - TecnologIA é A.R.T.E.\" nasce como uma fórm"
    },
    {
@@ -567,7 +567,7 @@
     "url": "https://salic.cultura.gov.br/cidadao/consultar?NrPronacConsulta=2516036",
     "fonte": "Fonte oficial (SALIC)",
     "fonte_nome": "SALIC — Ministério da Cultura",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": "OO Festival AFRICANIZE 2026 é um evento cultural inovador e multifacetado, que celebra a cultura afro-brasileira e africana no bairro histórico da Pequena África, região portuária do Rio de Janeiro. O festival integra mú"
    }
   ],
@@ -591,7 +591,7 @@
     "url": "https://diariomunicipal.sc.gov.br/arquivosbd/atos/2026/12/1797278096_44e98100d538_edital_n_02_2027__bolsa_esportiva_municipal.docx_assinado.pdf",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Camboriú/SC (Diário Municipal)",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -613,7 +613,7 @@
     "url": "https://www.itaipu.gov.br/noticias/sala-de-imprensa/itaipu-lanca-editais-de-patrocinio-para-acoes-esportivas-e-culturais",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Itaipu Binacional",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -635,7 +635,7 @@
     "url": "https://www.cemig.com.br/chamada-publica/edital-de-chamada-publica-01-2026-patrocinio-lei-federal-e-estadual-de-incentivo-ao-esporte/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Cemig",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -657,7 +657,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "LIE (Esporte)",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "lie_min_esporte",
@@ -678,7 +678,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "LIE (Esporte)",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    }
   ],
   "FIA": [
@@ -701,7 +701,7 @@
     "url": "https://irani.sc.gov.br/uploads-amauc/sites/427/2026/11/EDITAL-FIA-2026-1.pdf",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Irani/SC",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -723,7 +723,7 @@
     "url": "https://guabiruba.sc.gov.br/guabiruba-abre-edital-do-fia-2027-com-r-600-mil-e-novas-regras-para-apresentacao-de-projetos/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Guabiruba/SC",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -745,7 +745,7 @@
     "url": "https://www.cemig.com.br/chamada-publica/edital-cemig-para-selecao-de-projetos-aprovados-via-fundo-da-infancia-e-adolescencia-edital-01-2026/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Cemig",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -767,7 +767,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "FIA",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "fia_fndca",
@@ -788,7 +788,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "FIA",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    }
   ],
   "FUNDO_IDOSO": [
@@ -811,7 +811,7 @@
     "url": "https://guabiruba.sc.gov.br/guabiruba-destina-r-200-mil-a-projetos-voltados-a-populacao-idosa-em-2027/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Guabiruba/SC",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -833,7 +833,7 @@
     "url": "https://tubarao.sc.gov.br/conselho-dos-direitos-da-pessoa-idosa-lanca-editais-de-chamamento-publico/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Tubarão/SC",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -855,7 +855,7 @@
     "url": "https://www.cemig.com.br/chamada-publica/edital-cemig-para-selecao-de-projetos-aprovados-via-fundo-do-idoso-edital-01-2026/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Cemig",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -877,7 +877,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Fundo do Idoso",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "idoso_lei",
@@ -898,7 +898,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Fundo do Idoso",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    }
   ],
   "PNAB": [
@@ -921,7 +921,7 @@
     "url": "https://penedo.al.gov.br/2026/12/09/editais-da-pnab-estao-com-inscricoes-abertas-em-penedo-e-injetam-mais-de-r-350-mil-na-economia-do-municipio/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Penedo/AL",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -943,7 +943,7 @@
     "url": "https://www.lages.sc.gov.br/noticia-descricao/11400/fundacao-cultural-de-lages-lanca-editais-para-projetos-e-iniciativas-culturais",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Lages/SC",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -965,7 +965,7 @@
     "url": "https://funalfa.com/pjf-abre-inscricoes-para-o-edital-de-apoio-a-acoes-continuadas-da-pnab-com-investimento-de-r-1-milhao/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Funalfa / Prefeitura de Juiz de Fora/MG",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -987,7 +987,7 @@
     "url": "https://fgm.salvador.ba.gov.br/caminhos-da-leitura-edital-da-fgm-oferece-apoio-financeiro-a-bibliotecas-comunitarias/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Salvador/BA — FGM",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -1009,7 +1009,7 @@
     "url": "https://www.gaspar.sc.gov.br/cultura-de-gaspar-abre-edital-da-pnab-com-mais-de-r-65-mil-de-saldo-remanescente-para-coletivos-e-entidades-culturais/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Gaspar/SC",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    }
   ],
@@ -1033,7 +1033,7 @@
     "url": "https://saojoao.sc.gov.br/sao-joao-do-oeste-abre-chamamentos-publicos-para-cultura-e-esporte-em-2027/",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de São João do Oeste/SC",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -1055,7 +1055,7 @@
     "url": "https://diariomunicipal.sc.gov.br/arquivosbd/atos/2026/12/1796730765_01._edital_042026_extrato.pdf",
     "fonte": "Pesquisa DeepSeek Research (need_content) + fontes oficiais",
     "fonte_nome": "Prefeitura de Treze Tílias/SC (Diário Municipal)",
-    "verificado_em": "2026-12-28",
+    "verificado_em": "2026-12-29",
     "resumo": ""
    },
    {
@@ -1077,7 +1077,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Chamamento MROSC",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "mrosc_lei",
@@ -1098,7 +1098,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Chamamento MROSC",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "mrosc_pncp",
@@ -1119,7 +1119,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Chamamento MROSC",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    }
   ],
   "EMENDA": [
@@ -1142,7 +1142,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Emendas parlamentares",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "emenda_mec",
@@ -1163,7 +1163,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Emendas parlamentares",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "emenda_minc",
@@ -1184,7 +1184,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Emendas parlamentares",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "emenda_camara",
@@ -1205,7 +1205,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Emendas parlamentares",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    },
    {
     "id": "emenda_transferegov",
@@ -1226,7 +1226,7 @@
     "a_captar": null,
     "mecanismo_rotulo": "Emendas parlamentares",
     "fonte": "Fonte oficial (lei / portal)",
-    "verificado_em": "2026-12-28"
+    "verificado_em": "2026-12-29"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28",
+ "gerado_em": "2026-12-29",
  "criterio": "Pesquisa DeepSeek Research (need_content) + verificação nas fontes oficiais. Entram no mínimo 5 prioridades por atualização: editais, LIR, chamamentos públicos, projetos captando no SALIC e leis em fluxo contínuo — cada uma com prazo, valor, UF e link direto da fonte. A ordem segue o prazo publicado mais próximo de encerrar; leis sem edital único aparecem como fluxo contínuo. Sem prazo publicado, a data não é estimada; o que venceu sai da lista.",
  "itens": [
   {
@@ -15,8 +15,8 @@
    "mecanismo": "ROUANET",
    "mecanismo_rotulo": "Rouanet (PRONAC)",
    "prazo": "2026-12-30",
-   "dias": 2,
-   "prazo_texto": "30/12/2026 · em 2 dias",
+   "dias": 1,
+   "prazo_texto": "30/12/2026 · em 1 dias",
    "valor": 153725.0,
    "a_captar": 153725.0,
    "valor_texto": "R$ 153.725 a captar · nada captado ainda",
@@ -25,7 +25,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   },
   {
    "posicao": 2,
@@ -40,8 +40,8 @@
    "mecanismo": "ROUANET",
    "mecanismo_rotulo": "Rouanet (PRONAC)",
    "prazo": "2026-12-31",
-   "dias": 3,
-   "prazo_texto": "31/12/2026 · em 3 dias",
+   "dias": 2,
+   "prazo_texto": "31/12/2026 · em 2 dias",
    "valor": 5824537.59,
    "a_captar": 5824537.59,
    "valor_texto": "R$ 5.824.537,59 a captar · nada captado ainda",
@@ -50,7 +50,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   },
   {
    "posicao": 3,
@@ -65,8 +65,8 @@
    "mecanismo": "MROSC",
    "mecanismo_rotulo": "Chamamento MROSC",
    "prazo": "2027-01-08",
-   "dias": 11,
-   "prazo_texto": "08/01/2027 · em 11 dias",
+   "dias": 10,
+   "prazo_texto": "08/01/2027 · em 10 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "R$ 615.000,00 (R$ 315 mil esporte + R$ 300 mil cultura)",
@@ -75,7 +75,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   },
   {
    "posicao": 4,
@@ -90,8 +90,8 @@
    "mecanismo": "FIA",
    "mecanismo_rotulo": "FIA",
    "prazo": "2027-01-18",
-   "dias": 21,
-   "prazo_texto": "18/01/2027 · em 21 dias",
+   "dias": 20,
+   "prazo_texto": "18/01/2027 · em 20 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "R$ 600.000,00 (total) · até R$ 50.000,00 por organização",
@@ -100,7 +100,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   },
   {
    "posicao": 5,
@@ -115,8 +115,8 @@
    "mecanismo": "MROSC",
    "mecanismo_rotulo": "Chamamento MROSC",
    "prazo": "2027-01-29",
-   "dias": 32,
-   "prazo_texto": "29/01/2027 · em 32 dias",
+   "dias": 31,
+   "prazo_texto": "29/01/2027 · em 31 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "R$ 307.500,00 (total para o exercício de 2027)",
@@ -125,7 +125,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   },
   {
    "posicao": 6,
@@ -140,8 +140,8 @@
    "mecanismo": "EDITAL_PUBLICO",
    "mecanismo_rotulo": "Edital público",
    "prazo": "2027-03-03",
-   "dias": 65,
-   "prazo_texto": "03/03/2027 · em 65 dias",
+   "dias": 64,
+   "prazo_texto": "03/03/2027 · em 64 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "Até R$ 50.000,00 por projeto (20 apoios; total até R$ 1.000.000,00)",
@@ -150,7 +150,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   },
   {
    "posicao": 7,
@@ -165,8 +165,8 @@
    "mecanismo": "EDITAL_PUBLICO",
    "mecanismo_rotulo": "Edital público",
    "prazo": "2027-03-25",
-   "dias": 87,
-   "prazo_texto": "25/03/2027 · em 87 dias",
+   "dias": 86,
+   "prazo_texto": "25/03/2027 · em 86 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "R$ 50 milhões (total) · R$ 1 milhão a R$ 5 milhões por projeto",
@@ -175,7 +175,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   },
   {
    "posicao": 8,
@@ -200,7 +200,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   },
   {
    "posicao": 9,
@@ -225,7 +225,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   },
   {
    "posicao": 10,
@@ -250,7 +250,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-28"
+   "verificado_em": "2026-12-29"
   }
  ]
 }
