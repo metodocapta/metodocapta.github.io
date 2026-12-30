@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29",
+ "gerado_em": "2026-12-30",
  "criterio": "Pesquisa DeepSeek Research (need_content) + verificação nas fontes oficiais. Entram no mínimo 5 prioridades por atualização: editais, LIR, chamamentos públicos, projetos captando no SALIC e leis em fluxo contínuo — cada uma com prazo, valor, UF e link direto da fonte. A ordem segue o prazo publicado mais próximo de encerrar; leis sem edital único aparecem como fluxo contínuo. Sem prazo publicado, a data não é estimada; o que venceu sai da lista.",
  "itens": [
   {
@@ -15,8 +15,8 @@
    "mecanismo": "ROUANET",
    "mecanismo_rotulo": "Rouanet (PRONAC)",
    "prazo": "2026-12-30",
-   "dias": 1,
-   "prazo_texto": "30/12/2026 · em 1 dias",
+   "dias": 0,
+   "prazo_texto": "encerra hoje",
    "valor": 153725.0,
    "a_captar": 153725.0,
    "valor_texto": "R$ 153.725 a captar · nada captado ainda",
@@ -40,8 +40,8 @@
    "mecanismo": "ROUANET",
    "mecanismo_rotulo": "Rouanet (PRONAC)",
    "prazo": "2026-12-31",
-   "dias": 2,
-   "prazo_texto": "31/12/2026 · em 2 dias",
+   "dias": 1,
+   "prazo_texto": "31/12/2026 · em 1 dias",
    "valor": 5824537.59,
    "a_captar": 5824537.59,
    "valor_texto": "R$ 5.824.537,59 a captar · nada captado ainda",
@@ -50,10 +50,35 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-29"
+   "verificado_em": "2026-12-30"
   },
   {
    "posicao": 3,
+   "tipo": "salic",
+   "categoria": "SALIC",
+   "categoria_rotulo": "Projeto captando no SALIC",
+   "fonte": "Fonte oficial (SALIC)",
+   "fonte_nome": "SALIC — Ministério da Cultura",
+   "titulo": "EMPOWERARTi - TecnologIA é A.R.T.E.",
+   "orgao": "SALIC / MinC",
+   "uf": "SP",
+   "mecanismo": "ROUANET",
+   "mecanismo_rotulo": "Rouanet (PRONAC)",
+   "prazo": "2026-12-31",
+   "dias": 1,
+   "prazo_texto": "31/12/2026 · em 1 dias",
+   "valor": 3599978.11,
+   "a_captar": 3599978.11,
+   "valor_texto": "R$ 3.599.978,11 a captar · nada captado ainda",
+   "url": "https://salic.cultura.gov.br/cidadao/consultar?NrPronacConsulta=2516129",
+   "nota_fila": 0,
+   "entidades_carteira": 0,
+   "aderencia_alta": 0,
+   "prob_jev": 0,
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "posicao": 4,
    "tipo": "edital",
    "categoria": "CHAMAMENTO",
    "categoria_rotulo": "Chamamento público",
@@ -65,8 +90,8 @@
    "mecanismo": "MROSC",
    "mecanismo_rotulo": "Chamamento MROSC",
    "prazo": "2027-01-08",
-   "dias": 10,
-   "prazo_texto": "08/01/2027 · em 10 dias",
+   "dias": 9,
+   "prazo_texto": "08/01/2027 · em 9 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "R$ 615.000,00 (R$ 315 mil esporte + R$ 300 mil cultura)",
@@ -75,10 +100,10 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-29"
+   "verificado_em": "2026-12-30"
   },
   {
-   "posicao": 4,
+   "posicao": 5,
    "tipo": "edital",
    "categoria": "CHAMAMENTO",
    "categoria_rotulo": "Chamamento público",
@@ -90,8 +115,8 @@
    "mecanismo": "FIA",
    "mecanismo_rotulo": "FIA",
    "prazo": "2027-01-18",
-   "dias": 20,
-   "prazo_texto": "18/01/2027 · em 20 dias",
+   "dias": 19,
+   "prazo_texto": "18/01/2027 · em 19 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "R$ 600.000,00 (total) · até R$ 50.000,00 por organização",
@@ -100,10 +125,10 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-29"
+   "verificado_em": "2026-12-30"
   },
   {
-   "posicao": 5,
+   "posicao": 6,
    "tipo": "edital",
    "categoria": "CHAMAMENTO",
    "categoria_rotulo": "Chamamento público",
@@ -115,8 +140,8 @@
    "mecanismo": "MROSC",
    "mecanismo_rotulo": "Chamamento MROSC",
    "prazo": "2027-01-29",
-   "dias": 31,
-   "prazo_texto": "29/01/2027 · em 31 dias",
+   "dias": 30,
+   "prazo_texto": "29/01/2027 · em 30 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "R$ 307.500,00 (total para o exercício de 2027)",
@@ -125,10 +150,10 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-29"
+   "verificado_em": "2026-12-30"
   },
   {
-   "posicao": 6,
+   "posicao": 7,
    "tipo": "edital",
    "categoria": "EDITAL",
    "categoria_rotulo": "Edital público",
@@ -140,8 +165,8 @@
    "mecanismo": "EDITAL_PUBLICO",
    "mecanismo_rotulo": "Edital público",
    "prazo": "2027-03-03",
-   "dias": 64,
-   "prazo_texto": "03/03/2027 · em 64 dias",
+   "dias": 63,
+   "prazo_texto": "03/03/2027 · em 63 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "Até R$ 50.000,00 por projeto (20 apoios; total até R$ 1.000.000,00)",
@@ -150,10 +175,10 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-29"
+   "verificado_em": "2026-12-30"
   },
   {
-   "posicao": 7,
+   "posicao": 8,
    "tipo": "edital",
    "categoria": "EDITAL",
    "categoria_rotulo": "Edital público",
@@ -165,8 +190,8 @@
    "mecanismo": "EDITAL_PUBLICO",
    "mecanismo_rotulo": "Edital público",
    "prazo": "2027-03-25",
-   "dias": 86,
-   "prazo_texto": "25/03/2027 · em 86 dias",
+   "dias": 85,
+   "prazo_texto": "25/03/2027 · em 85 dias",
    "valor": null,
    "a_captar": null,
    "valor_texto": "R$ 50 milhões (total) · R$ 1 milhão a R$ 5 milhões por projeto",
@@ -175,10 +200,10 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-29"
+   "verificado_em": "2026-12-30"
   },
   {
-   "posicao": 8,
+   "posicao": 9,
    "tipo": "mecanismo",
    "categoria": "LIR",
    "categoria_rotulo": "LIR (Reciclagem)",
@@ -200,10 +225,10 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-29"
+   "verificado_em": "2026-12-30"
   },
   {
-   "posicao": 9,
+   "posicao": 10,
    "tipo": "mecanismo",
    "categoria": "LEI_CONTINUA",
    "categoria_rotulo": "Lei em fluxo contínuo",
@@ -225,32 +250,7 @@
    "entidades_carteira": 0,
    "aderencia_alta": 0,
    "prob_jev": 0,
-   "verificado_em": "2026-12-29"
-  },
-  {
-   "posicao": 10,
-   "tipo": "mecanismo",
-   "categoria": "LEI_CONTINUA",
-   "categoria_rotulo": "Lei em fluxo contínuo",
-   "fonte": "Fonte oficial (lei / cadastro de mecanismos)",
-   "fonte_nome": "Lei nº 8.313/1991 (Planalto) · MinC/SALIC",
-   "titulo": "Lei Rouanet (PRONAC) — projetos culturais aprovados no SALIC",
-   "orgao": "Ministério da Cultura / SALIC",
-   "uf": "Nacional",
-   "mecanismo": "ROUANET",
-   "mecanismo_rotulo": "Rouanet (PRONAC)",
-   "prazo": "",
-   "dias": null,
-   "prazo_texto": "Fluxo contínuo — conforme projeto aprovado e janela do SALIC",
-   "valor": null,
-   "a_captar": null,
-   "valor_texto": "Conforme projeto aprovado (IRPJ/IRPF, dentro dos limites legais)",
-   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8313cons.htm",
-   "nota_fila": 0,
-   "entidades_carteira": 0,
-   "aderencia_alta": 0,
-   "prob_jev": 0,
-   "verificado_em": "2026-12-29"
+   "verificado_em": "2026-12-30"
   }
  ]
 }

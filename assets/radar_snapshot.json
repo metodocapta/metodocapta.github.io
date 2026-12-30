@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-29",
- "gerado_em_ts": "2026-12-29T09:17:58-03:00",
+ "gerado_em": "2026-12-30",
+ "gerado_em_ts": "2026-12-30T09:23:08-03:00",
  "fonte": "Capta+ Plataforma · Radar de Oportunidades",
  "nota": "Números agregados do sistema. Nenhuma organização é identificada.",
  "kpis": {
-  "oportunidades": 3422,
+  "oportunidades": 3431,
   "elegiveis": 15,
   "estruturados": 6,
   "matches": 4
@@ -13,7 +13,7 @@
   {
    "codigo": "EDITAL_PUBLICO",
    "rotulo": "EDITAIS",
-   "total": 1539
+   "total": 1548
   },
   {
    "codigo": "MROSC",
@@ -1109,6 +1109,24 @@
    "data": "2026-12-29",
    "areas": {
     "EDITAL_PUBLICO": 1539,
+    "MROSC": 86,
+    "ROUANET": 1460,
+    "LIR": 250,
+    "EMENDA": 4,
+    "FIA": 38,
+    "FUNDO_IDOSO": 17,
+    "LIE": 17,
+    "PNAB": 11
+   }
+  },
+  {
+   "oportunidades": 3431,
+   "elegiveis": 15,
+   "estruturados": 6,
+   "matches": 4,
+   "data": "2026-12-30",
+   "areas": {
+    "EDITAL_PUBLICO": 1548,
     "MROSC": 86,
     "ROUANET": 1460,
     "LIR": 250,

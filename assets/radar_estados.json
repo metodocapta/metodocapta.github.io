@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-29",
+ "gerado_em": "2026-12-30",
  "fonte": "Capta+ Plataforma · Radar · por UF",
  "nota": "Números agregados por UF. Nenhuma organização é identificada.",
  "estados": {
   "PR": {
-   "oportunidades": 1010,
+   "oportunidades": 1011,
    "areas": [
     {
      "codigo": "ROUANET",
@@ -29,7 +29,7 @@
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 68
+     "total": 69
     },
     {
      "codigo": "FUNDO_IDOSO",
@@ -49,12 +49,12 @@
    ]
   },
   "SP": {
-   "oportunidades": 242,
+   "oportunidades": 243,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 158
+     "total": 159
     },
     {
      "codigo": "MROSC",
@@ -304,12 +304,12 @@
    ]
   },
   "PA": {
-   "oportunidades": 22,
+   "oportunidades": 23,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 18
+     "total": 19
     },
     {
      "codigo": "ROUANET",
