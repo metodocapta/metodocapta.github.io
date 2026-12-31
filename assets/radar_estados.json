@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-30",
+ "gerado_em": "2026-12-31",
  "fonte": "Capta+ Plataforma · Radar · por UF",
  "nota": "Números agregados por UF. Nenhuma organização é identificada.",
  "estados": {
   "PR": {
-   "oportunidades": 1011,
+   "oportunidades": 1012,
    "areas": [
     {
      "codigo": "ROUANET",
@@ -29,7 +29,7 @@
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 69
+     "total": 70
     },
     {
      "codigo": "FUNDO_IDOSO",
@@ -49,12 +49,12 @@
    ]
   },
   "SP": {
-   "oportunidades": 243,
+   "oportunidades": 253,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 159
+     "total": 169
     },
     {
      "codigo": "MROSC",
@@ -219,7 +219,7 @@
    ]
   },
   "MG": {
-   "oportunidades": 66,
+   "oportunidades": 67,
    "areas": [
     {
      "codigo": "MROSC",
@@ -244,7 +244,7 @@
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 38
+     "total": 39
     },
     {
      "codigo": "LIR",
@@ -254,7 +254,7 @@
    ]
   },
   "RS": {
-   "oportunidades": 34,
+   "oportunidades": 35,
    "areas": [
     {
      "codigo": "FIA",
@@ -274,7 +274,7 @@
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 19
+     "total": 20
     },
     {
      "codigo": "LIR",
@@ -404,7 +404,7 @@
    ]
   },
   "PI": {
-   "oportunidades": 7,
+   "oportunidades": 9,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
@@ -414,7 +414,7 @@
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 1
+     "total": 3
     },
     {
      "codigo": "MROSC",
@@ -484,12 +484,12 @@
    ]
   },
   "PE": {
-   "oportunidades": 14,
+   "oportunidades": 15,
    "areas": [
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 10
+     "total": 11
     },
     {
      "codigo": "EDITAL_PUBLICO",
