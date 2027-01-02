@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-31",
+ "gerado_em": "2027-01-02",
  "fonte": "Capta+ Plataforma · Radar · por UF",
  "nota": "Números agregados por UF. Nenhuma organização é identificada.",
  "estados": {
   "PR": {
-   "oportunidades": 1012,
+   "oportunidades": 1015,
    "areas": [
     {
      "codigo": "ROUANET",
      "rotulo": "PRONAC ROUANET",
-     "total": 906
+     "total": 909
     },
     {
      "codigo": "MROSC",
@@ -49,12 +49,12 @@
    ]
   },
   "SP": {
-   "oportunidades": 253,
+   "oportunidades": 259,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 169
+     "total": 175
     },
     {
      "codigo": "MROSC",
@@ -219,7 +219,7 @@
    ]
   },
   "MG": {
-   "oportunidades": 67,
+   "oportunidades": 68,
    "areas": [
     {
      "codigo": "MROSC",
@@ -244,7 +244,7 @@
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 39
+     "total": 40
     },
     {
      "codigo": "LIR",
@@ -304,12 +304,12 @@
    ]
   },
   "PA": {
-   "oportunidades": 23,
+   "oportunidades": 24,
    "areas": [
     {
      "codigo": "EDITAL_PUBLICO",
      "rotulo": "EDITAIS",
-     "total": 19
+     "total": 20
     },
     {
      "codigo": "ROUANET",

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31",
+ "gerado_em": "2027-01-02",
  "fonte": "busca DeepSeek Search + fontes oficiais (links .gov.br e ebc.com.br)",
  "itens": [
   {
@@ -18,11 +18,11 @@
    ],
    "fonte_busca": "deepseek",
    "consulta": "edital cultura educação 2027",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://fundacc.sp.gov.br/wp-content/uploads/2026/11/EDITAL_45-OFICINAS_CULTURAIS_2027-assinado.pdf",
-    "capturado_em": "2026-12-31T09:21:45",
+    "capturado_em": "2027-01-02T12:13:09",
     "consulta": "edital cultura educação 2027",
     "hash": null,
     "versao": 1
@@ -31,21 +31,21 @@
    "prazo_gatilho": "inscric",
    "jev": {
     "mecanismo": "OUTRO",
-    "prob": 0.92,
-    "confianca": 0.91,
+    "prob": 0.9,
+    "confianca": 0.89,
     "naturezas": {
      "associacao": 0.88,
-     "fundacao": 0.18,
-     "cooperativa": 0.81,
-     "federacao": 0.67
+     "fundacao": 0.19,
+     "cooperativa": 0.78,
+     "federacao": 0.69
     },
     "resultado": {
-     "prob": 0.08,
+     "prob": 0.09,
      "base": "documento",
      "carga": 14000
     },
     "cobra_resultado": "NAO_SE_APLICA",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
@@ -66,11 +66,11 @@
    ],
    "fonte_busca": "deepseek",
    "consulta": "edital cultura educação 2027",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://saojoao.sc.gov.br/sao-joao-do-oeste-abre-chamamentos-publicos-para-cultura-e-esporte-em-2027/",
-    "capturado_em": "2026-12-31T09:22:06",
+    "capturado_em": "2027-01-02T12:13:10",
     "consulta": "edital cultura educação 2027",
     "hash": null,
     "versao": 1
@@ -81,8 +81,8 @@
     "confianca": 1.0,
     "naturezas": {
      "associacao": 0.89,
-     "fundacao": 0.73,
-     "cooperativa": 0.62,
+     "fundacao": 0.71,
+     "cooperativa": 0.63,
      "federacao": 0.66
     },
     "resultado": {
@@ -91,7 +91,7 @@
      "carga": 400
     },
     "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
@@ -111,32 +111,32 @@
    ],
    "fonte_busca": "deepseek",
    "consulta": "edital cultura 2027",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://www.ba.gov.br/cultura/sites/site-secult/files/2026-09/EDITAL%20OURO%20NEGRO%202027%20FINAL%20%281%29.pdf",
-    "capturado_em": "2026-12-31T09:22:10",
+    "capturado_em": "2027-01-02T12:13:15",
     "consulta": "edital cultura 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
     "mecanismo": "PNAB",
-    "prob": 0.58,
-    "confianca": 0.54,
+    "prob": 0.55,
+    "confianca": 0.5,
     "naturezas": {
      "associacao": 0.94,
-     "fundacao": 0.83,
-     "cooperativa": 0.72,
-     "federacao": 0.53
+     "fundacao": 0.82,
+     "cooperativa": 0.71,
+     "federacao": 0.54
     },
     "resultado": {
-     "prob": 0.17,
+     "prob": 0.15,
      "base": "documento",
      "carga": 14000
     },
     "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
@@ -155,11 +155,11 @@
    ],
    "fonte_busca": "deepseek",
    "consulta": "edital cultura 2027",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://www.ba.gov.br/cultura/sites/site-secult/files/2026-09/Edital__Carnaval_do_Pelo_27__SECULTBA_0.pdf",
-    "capturado_em": "2026-12-31T09:22:18",
+    "capturado_em": "2027-01-02T12:13:23",
     "consulta": "edital cultura 2027",
     "hash": null,
     "versao": 1
@@ -171,7 +171,7 @@
     "naturezas": {
      "associacao": 0.93,
      "fundacao": 0.84,
-     "cooperativa": 0.84,
+     "cooperativa": 0.83,
      "federacao": 0.62
     },
     "resultado": {
@@ -180,7 +180,7 @@
      "carga": 14000
     },
     "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
@@ -199,24 +199,24 @@
    ],
    "fonte_busca": "deepseek",
    "consulta": "edital cultura 2027",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://www.procultura.rs.gov.br/upload/17857630451785762057edital_lic_272026_eventos_1_sem_de_2027.pdf",
-    "capturado_em": "2026-12-31T09:22:23",
+    "capturado_em": "2027-01-02T12:13:27",
     "consulta": "edital cultura 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
     "mecanismo": "ROUANET",
-    "prob": 0.7,
-    "confianca": 0.67,
+    "prob": 0.71,
+    "confianca": 0.68,
     "naturezas": {
-     "associacao": 0.93,
-     "fundacao": 0.82,
-     "cooperativa": 0.84,
-     "federacao": 0.72
+     "associacao": 0.92,
+     "fundacao": 0.83,
+     "cooperativa": 0.83,
+     "federacao": 0.71
     },
     "resultado": {
      "prob": 0.14,
@@ -224,7 +224,7 @@
      "carga": 14000
     },
     "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
@@ -243,32 +243,32 @@
    ],
    "fonte_busca": "deepseek",
    "consulta": "edital cultura SC 2027",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://cultura.sc.gov.br/downloads/fcc/3560-edital-pic-2026",
-    "capturado_em": "2026-12-31T09:22:23",
+    "capturado_em": "2027-01-02T12:13:27",
     "consulta": "edital cultura SC 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
     "mecanismo": "PNAB",
-    "prob": 0.63,
-    "confianca": 0.59,
+    "prob": 0.57,
+    "confianca": 0.53,
     "naturezas": {
      "associacao": 0.7,
-     "fundacao": 0.58,
+     "fundacao": 0.6,
      "cooperativa": 0.55,
-     "federacao": 0.5
+     "federacao": 0.45
     },
     "resultado": {
-     "prob": 0.34,
+     "prob": 0.32,
      "base": "documento",
      "carga": 14000
     },
     "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
@@ -287,32 +287,32 @@
    ],
    "fonte_busca": "deepseek",
    "consulta": "edital cultura povos indígenas 2027",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://mapacultural.salitre.ce.gov.br/files/opportunity/8185/edital-ciclo-ceara-da-paixao-2027.pdf",
-    "capturado_em": "2026-12-31T09:22:26",
+    "capturado_em": "2027-01-02T12:13:31",
     "consulta": "edital cultura povos indígenas 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
     "mecanismo": "PNAB",
-    "prob": 0.78,
-    "confianca": 0.76,
+    "prob": 0.72,
+    "confianca": 0.69,
     "naturezas": {
-     "associacao": 0.7,
-     "fundacao": 0.53,
+     "associacao": 0.71,
+     "fundacao": 0.52,
      "cooperativa": 0.57,
-     "federacao": 0.38
+     "federacao": 0.39
     },
     "resultado": {
-     "prob": 0.25,
+     "prob": 0.26,
      "base": "trecho",
      "carga": 400
     },
     "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
@@ -329,32 +329,32 @@
    "tags": [],
    "fonte_busca": "deepseek",
    "consulta": "edital cultura povos indígenas 2027",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://mapacultural.carius.ce.gov.br/files/opportunity/8183/7-resultado-preliminar-afoxes.pdf",
-    "capturado_em": "2026-12-31T09:22:26",
+    "capturado_em": "2027-01-02T12:13:31",
     "consulta": "edital cultura povos indígenas 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
     "mecanismo": "PNAB",
-    "prob": 0.87,
-    "confianca": 0.86,
+    "prob": 0.88,
+    "confianca": 0.87,
     "naturezas": {
-     "associacao": 0.71,
+     "associacao": 0.69,
      "fundacao": 0.53,
-     "cooperativa": 0.54,
-     "federacao": 0.47
+     "cooperativa": 0.52,
+     "federacao": 0.43
     },
     "resultado": {
-     "prob": 0.18,
+     "prob": 0.17,
      "base": "trecho",
      "carga": 400
     },
     "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
@@ -373,11 +373,11 @@
    ],
    "fonte_busca": "deepseek",
    "consulta": "edital educação Palhoça SC 2027",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://edicao.dom.sc.gov.br/?r=site/autopublicacaoAssinado&id=9010330",
-    "capturado_em": "2026-12-31T09:22:26",
+    "capturado_em": "2027-01-02T12:13:31",
     "consulta": "edital educação Palhoça SC 2027",
     "hash": null,
     "versao": 1
@@ -389,112 +389,114 @@
     "naturezas": {
      "associacao": 0.46,
      "fundacao": 0.48,
-     "cooperativa": 0.42,
+     "cooperativa": 0.45,
      "federacao": 0.32
     },
     "resultado": {
-     "prob": 0.17,
+     "prob": 0.15,
      "base": "documento",
      "carga": 14000
     },
     "cobra_resultado": "NAO_SE_APLICA",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
   {
-   "titulo": "GOVERNO DO ESTADO DE MINAS GERAIS SEDESE SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL Diretoria de Gestão de Lei de Incentivo ...",
-   "url": "http://incentivo.esportes.mg.gov.br/wp-content/uploads/2018/11/Edital-02.2026-Retificado.pdf",
-   "orgao": "incentivo.esportes.mg.gov.br",
-   "resumo": "# GOVERNO DO ESTADO DE MINAS GERAIS SEDESE SECRETARIA DE ESTADO DE DESENVOLVIMENTO SOCIAL Diretoria de Gestão de Lei de Incentivo ao Esporte \n## EDITAL SEDESE/SUBESP 02/2026 - SELEÇÃO DE PROJETOS ESPORTIVOS 2026 - CAPTAÇÃO LEI ESTADUAL DE INCENTIVO AO ESPORTE DE MINAS GERAIS \n conforme Resolução SEDESE/MG 89/2024, considerando a concessão de incentivo fiscal sobre o crédito outorgado do ICMS a pro",
+   "titulo": "Lei de Incentivo ao Esporte: abertas as inscrições para 2027",
+   "url": "https://radiogov.ebc.com.br/programas/materias-da-voz/lei-de-incentivo-ao-esporte-abertas-as-inscricoes-para-2027",
+   "orgao": "radiogov.ebc.com.br",
+   "resumo": "Lei de Incentivo ao Esporte: abertas as inscrições para 2027\nInstituições interessadas em apresentar projetos pela Lei de Incentivo ao Esporte vão ter até o dia 18 de outubro para apresentarem propostas. Para mais informações, acesse gov.br/esporte e clique na aba Ações e Programas.\n29/09/2026",
    "prazo": "",
    "mecanismo": "LIE",
-   "tipo_item": "pagina",
+   "tipo_item": "edital",
    "status": "CAPTURADA",
    "elegibilidade": "a_verificar",
    "tags": [
     "esporte"
    ],
    "fonte_busca": "deepseek",
-   "consulta": "edital Lei de Incentivo ao Esporte 2026",
-   "doc_em": "2026-12-31",
+   "consulta": "edital Lei de Incentivo ao Esporte 2027",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
-    "url": "http://incentivo.esportes.mg.gov.br/wp-content/uploads/2018/11/Edital-02.2026-Retificado.pdf",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "edital Lei de Incentivo ao Esporte 2026",
+    "url": "https://radiogov.ebc.com.br/programas/materias-da-voz/lei-de-incentivo-ao-esporte-abertas-as-inscricoes-para-2027",
+    "capturado_em": "2027-01-02T12:13:31",
+    "consulta": "edital Lei de Incentivo ao Esporte 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
     "mecanismo": "LIE",
-    "prob": 1.0,
-    "confianca": 1.0,
+    "prob": 0.99,
+    "confianca": 0.99,
     "naturezas": {
-     "associacao": 0.92,
-     "fundacao": 0.81,
-     "cooperativa": 0.75,
-     "federacao": 0.82
+     "associacao": 0.77,
+     "fundacao": 0.65,
+     "cooperativa": 0.57,
+     "federacao": 0.65
     },
     "resultado": {
-     "prob": 0.25,
+     "prob": 0.21,
      "base": "documento",
-     "carga": 14000
+     "carga": 3956
     },
-    "cobra_resultado": "NAO_SE_APLICA",
-    "em": "2026-12-31",
+    "cobra_resultado": "EXECUCAO",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
   {
-   "titulo": "1.2. O procedimento de seleção reger-se-á pela Lei nº 13.019/2014, e pelos demais normativos aplicáveis, além das condições prev...",
-   "url": "https://static.dom.sc.gov.br/?r=site%2FatoView&id=8106195&_x_output_type_b6db407c4_=embedded_pdf",
-   "orgao": "static.dom.sc.gov.br",
-   "resumo": "OBJETO DO TERMO DE FOMENTO \nO Termo de Fomento terá por objeto o financiamento, por intermédio do Fundo da Infância e Adolescência - FIA, de projeto(s) de aten- dimento, promoção, proteção e defesa de direitos de crianças e adolescentes, formação técnico e profissional de adolescentes e inclusão social, em conformidade com as Políticas Públicas voltadas à Criança e ao Adolescente no município e qu",
+   "titulo": "Chamamento Público FIA – Edital nº 001/2026 - MunicÍpio de IRANI",
+   "url": "https://irani.sc.gov.br/chamamento-publico-fia-edital-no-001-2026/",
+   "orgao": "irani.sc.gov.br",
+   "resumo": "# Chamamento Público | FIA – Edital nº 001/2026\nA Prefeitura de Irani informa que está aberto o Chamamento Público para seleção de organizações da sociedade civil interessadas em executar, durante o ano de 2027, projetos voltados a crianças e adolescentes nas áreas de esporte, cultura e lazer, com recursos do Fundo Municipal da Infância e Adolescência (FIA).\nPodem participar OSCs que atuam em Iran",
    "prazo": "",
    "mecanismo": "FIA",
    "tipo_item": "edital",
    "status": "CAPTURADA",
    "elegibilidade": "a_verificar",
    "tags": [
-    "crianca-adolescente"
+    "cultura",
+    "crianca-adolescente",
+    "esporte"
    ],
    "fonte_busca": "deepseek",
-   "consulta": "edital FIA Fundo da Infancia e Adolescencia 2026",
-   "doc_em": "2026-12-31",
+   "consulta": "edital FIA Fundo da Infancia e Adolescencia 2027",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
-    "url": "https://static.dom.sc.gov.br/?r=site%2FatoView&id=8106195&_x_output_type_b6db407c4_=embedded_pdf",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "edital FIA Fundo da Infancia e Adolescencia 2026",
+    "url": "https://irani.sc.gov.br/chamamento-publico-fia-edital-no-001-2026/",
+    "capturado_em": "2027-01-02T12:13:31",
+    "consulta": "edital FIA Fundo da Infancia e Adolescencia 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
-    "mecanismo": "MROSC",
-    "prob": 0.91,
-    "confianca": 0.9,
+    "mecanismo": "FIA",
+    "prob": 0.9,
+    "confianca": 0.89,
     "naturezas": {
-     "associacao": 0.61,
-     "fundacao": 0.52,
-     "cooperativa": 0.51,
-     "federacao": 0.36
+     "associacao": 0.89,
+     "fundacao": 0.7,
+     "cooperativa": 0.49,
+     "federacao": 0.62
     },
     "resultado": {
-     "prob": 0.24,
-     "base": "documento",
-     "carga": 1869
+     "prob": 0.23,
+     "base": "trecho",
+     "carga": 400
     },
     "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
   {
-   "titulo": "12.2. O órgão governamental contemplado com recursos do FUNDO DO IDOSO, deve obrigatoriamente mencionar a origem dos recursos fi...",
-   "url": "https://static.dom.sc.gov.br/?r=site%2FatoView&id=8059622&_x_output_type_b6db407c4_=embedded_pdf",
-   "orgao": "static.dom.sc.gov.br",
-   "resumo": "O órgão governamental contemplado com recursos do FUNDO DO IDOSO,... especificando que o projeto é financiado pelo Fundo Municipal dos Direitos da Pessoa Idosa – FUNDO DO IDOSO.\nA divulgação deverá ser realizada contendo a logomarca do CMPI e a nomenclatura do FUNDO DO IDOSO como financiador e parceiro, respectivamente, em todo o material.\nAo inscrever projeto para obtenção de recursos financeiros",
+   "titulo": "- Ampliação dos mecanismos de prevenção e enfrentamento às violações de direitos e às violências contra a pessoa idosa",
+   "url": "https://diariomunicipal.sc.gov.br/atos/8742367",
+   "orgao": "diariomunicipal.sc.gov.br",
+   "resumo": "Para 2027, foram definidos oito eixos estratégicos. Cada eixo contém ações que poderão ser executadas pelo próprio Conselho, pelo órgão gestor municipal ou mediante projetos e parcerias, conforme a natureza de cada ação.\n| 7 | Financiamento de programas, projetos e serviços | Editais, chamamentos, projetos governamentais e da sociedade civil. |\nCRITÉRIOS PARA PRIORIZAÇÃO E FINANCIAMENTO DE PROJETO",
    "prazo": "",
    "mecanismo": "FUNDO_IDOSO",
    "tipo_item": "pagina",
@@ -502,291 +504,33 @@
    "elegibilidade": "a_verificar",
    "tags": [],
    "fonte_busca": "deepseek",
-   "consulta": "edital Fundo do Idoso 2026",
-   "doc_em": "2026-12-31",
+   "consulta": "edital Fundo do Idoso 2027",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
-    "url": "https://static.dom.sc.gov.br/?r=site%2FatoView&id=8059622&_x_output_type_b6db407c4_=embedded_pdf",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "edital Fundo do Idoso 2026",
-    "hash": null,
-    "versao": 1
-   },
-   "jev": {
-    "mecanismo": "FUNDO_IDOSO",
-    "prob": 0.98,
-    "confianca": 0.98,
-    "naturezas": {
-     "associacao": 0.1,
-     "fundacao": 0.17,
-     "cooperativa": 0.1,
-     "federacao": 0.11
-    },
-    "resultado": {
-     "prob": 0.13,
-     "base": "documento",
-     "carga": 14000
-    },
-    "cobra_resultado": "NAO_SE_APLICA",
-    "em": "2026-12-31",
-    "modelo": "jev-1.14.0"
-   }
-  },
-  {
-   "titulo": "EDITAL Nº 2/2026 Edital de Chamamento Público nº 2/2026",
-   "url": "http://www.gov.br/memp/pt-br/acesso-a-informacao/editais/edital-fomento/sei_58021232_edital_2.pdf/@@display-file/file",
-   "orgao": "www.gov.br",
-   "resumo": "# EDITAL Nº 2/2026 Edital de Chamamento Público nº 2/2026 \n POR INTERMÉDIO DO MINISTÉRIO DO EMPREENDEDORISMO,... torna público o presente Edital de Chamamento Público visando à seleção de organizações da sociedade civil interessadas em celebrar termos de fomento que tenham por objeto a execução de projetos de inclusão socioprodutiva, promoção do cooperativismo como forma de empreender e apoio ao m",
-   "prazo": "",
-   "mecanismo": "EDITAL_PUBLICO",
-   "tipo_item": "edital",
-   "status": "CAPTURADA",
-   "elegibilidade": "a_verificar",
-   "tags": [],
-   "fonte_busca": "deepseek",
-   "consulta": "edital chamamento p?blico cooperativa 2026",
-   "doc_em": "2026-12-31",
-   "lineage": {
-    "fonte": "DeepSeek Search",
-    "url": "http://www.gov.br/memp/pt-br/acesso-a-informacao/editais/edital-fomento/sei_58021232_edital_2.pdf/@@display-file/file",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "edital chamamento p?blico cooperativa 2026",
-    "hash": null,
-    "versao": 1
-   },
-   "jev": {
-    "mecanismo": "MROSC",
-    "prob": 1.0,
-    "confianca": 1.0,
-    "naturezas": {
-     "associacao": 0.84,
-     "fundacao": 0.68,
-     "cooperativa": 0.75,
-     "federacao": 0.65
-    },
-    "resultado": {
-     "prob": 0.38,
-     "base": "trecho",
-     "carga": 400
-    },
-    "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
-    "modelo": "jev-1.14.0"
-   }
-  },
-  {
-   "titulo": "Chamamento Público nº 06/2026 - Secretaria Executiva (SE) | PRONON",
-   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-06-2026-se-pronon/chamamento-publico-no-06-2026-se-pronon",
-   "orgao": "www.gov.br",
-   "resumo": "# Chamamento Público nº 06/2026 - Secretaria Executiva (SE) | PRONON\nStatus: Aberto | Chamamento Público que tem por finalidade a seleção de propostas e a habilitação de pessoas jurídicas de direito privado, associativas ou fundacionais, sem fins lucrativos, para a execução de projetos, no âmbito do PRONON.\nPublicado em 05/10/2026 12h27 Atualizado em 21/10/2026 09h43\nO Ministério da Saúde, por int",
-   "prazo": "",
-   "mecanismo": "PRONON",
-   "tipo_item": "edital",
-   "status": "CAPTURADA",
-   "elegibilidade": "a_verificar",
-   "tags": [],
-   "fonte_busca": "deepseek",
-   "consulta": "edital chamamento associa??o sem fins lucrativos 2026",
-   "doc_em": "2026-12-31",
-   "lineage": {
-    "fonte": "DeepSeek Search",
-    "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-06-2026-se-pronon/chamamento-publico-no-06-2026-se-pronon",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "edital chamamento associa??o sem fins lucrativos 2026",
-    "hash": null,
-    "versao": 1
-   },
-   "jev": {
-    "mecanismo": "PRONON",
-    "prob": 0.99,
-    "confianca": 0.99,
-    "naturezas": {
-     "associacao": 0.71,
-     "fundacao": 0.65,
-     "cooperativa": 0.47,
-     "federacao": 0.44
-    },
-    "resultado": {
-     "prob": 0.11,
-     "base": "documento",
-     "carga": 6533
-    },
-    "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
-    "modelo": "jev-1.14.0"
-   }
-  },
-  {
-   "titulo": "EDITAL",
-   "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/participacao-social/Editais-de-chamamento-publico/2026/edital-de-chamamento-publico-no-02-2026-seab/sei_56260248_edital.pdf",
-   "orgao": "www.gov.br",
-   "resumo": "Edital de Chamamento Público nº 02/2026 \n POR INTERMÉDIO DO MINISTÉRIO DO DESENVOLVIMENTO AGRÁRIO E AGRICULTURA FAMILIAR, com esteio da Lei nº 13.019, de 31 de julho de 2014, no Decreto nº 8.726, de 27 de abril de 2016, e na Lei nº 14.802, de 10 de janeiro de 2024 (institui o Plano Plurianual da União para o período de 2024 a 2027), torna público o presente Edital de Chamamento Público visando sel",
-   "prazo": "",
-   "mecanismo": "EDITAL_PUBLICO",
-   "tipo_item": "edital",
-   "status": "CAPTURADA",
-   "elegibilidade": "a_verificar",
-   "tags": [
-    "cultura",
-    "seguranca-alimentar"
-   ],
-   "fonte_busca": "deepseek",
-   "consulta": "edital chamamento associa??o sem fins lucrativos 2026",
-   "doc_em": "2026-12-31",
-   "lineage": {
-    "fonte": "DeepSeek Search",
-    "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/participacao-social/Editais-de-chamamento-publico/2026/edital-de-chamamento-publico-no-02-2026-seab/sei_56260248_edital.pdf",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "edital chamamento associa??o sem fins lucrativos 2026",
-    "hash": null,
-    "versao": 1
-   },
-   "jev": {
-    "mecanismo": "MROSC",
-    "prob": 1.0,
-    "confianca": 1.0,
-    "naturezas": {
-     "associacao": 0.97,
-     "fundacao": 0.93,
-     "cooperativa": 0.8,
-     "federacao": 0.36
-    },
-    "resultado": {
-     "prob": 0.41,
-     "base": "documento",
-     "carga": 14000
-    },
-    "cobra_resultado": "MISTO",
-    "em": "2026-12-31",
-    "modelo": "jev-1.14.0"
-   }
-  },
-  {
-   "titulo": "Edital de Chamamento Público nº 02/2026 – Rede de Acesso e Desenvolvimento Rural",
-   "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/participacao-social/Editais-de-chamamento-publico/2026/edital-de-chamamento-publico-no-02-2026-seab",
-   "orgao": "www.gov.br",
-   "resumo": "# Edital de Chamamento Público nº 02/2026 – Rede de Acesso e Desenvolvimento Rural\nPublicado em 16/09/2026 18h06 Atualizado em 21/09/2026 10h48\nO Ministério do Desenvolvimento Agrário e Agricultura Familiar (MDA), por meio da Secretaria de Abastecimento, Cooperativismo e Soberania Alimentar (SEAB), informa que o Programa nº 4900020260025, referente ao Edital de Chamamento Público nº 02/2026 – Rede",
-   "prazo": "",
-   "mecanismo": "EDITAL_PUBLICO",
-   "tipo_item": "edital",
-   "status": "CAPTURADA",
-   "elegibilidade": "a_verificar",
-   "tags": [
-    "cultura",
-    "seguranca-alimentar"
-   ],
-   "fonte_busca": "deepseek",
-   "consulta": "edital chamamento associa??o sem fins lucrativos 2026",
-   "doc_em": "2026-12-31",
-   "lineage": {
-    "fonte": "DeepSeek Search",
-    "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/participacao-social/Editais-de-chamamento-publico/2026/edital-de-chamamento-publico-no-02-2026-seab",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "edital chamamento associa??o sem fins lucrativos 2026",
-    "hash": null,
-    "versao": 1
-   },
-   "jev": {
-    "mecanismo": "MROSC",
-    "prob": 1.0,
-    "confianca": 1.0,
-    "naturezas": {
-     "associacao": 0.96,
-     "fundacao": 0.94,
-     "cooperativa": 0.82,
-     "federacao": 0.44
-    },
-    "resultado": {
-     "prob": 0.39,
-     "base": "documento",
-     "carga": 14000
-    },
-    "cobra_resultado": "EXECUCAO",
-    "em": "2026-12-31",
-    "modelo": "jev-1.14.0"
-   }
-  },
-  {
-   "titulo": "PRESIDÊNCIA DA REPÚBLICA Conselho Nacional de Fomento e Colaboração - PRESIDÊNCIA DA REPÚBLICA Conselho Nacional de Fomento e Colaboração",
-   "url": "https://www.gov.br/secretariageral/pt-br/confoco/processo-seletivo/edital-confoco-01-2026.pdf",
-   "orgao": "www.gov.br",
-   "resumo": "EDITAL DE SELEÇÃO Nº 01/2026/CONFOCO, DE 28 DE OUTUBRO DE 2026 \n## SELEÇÃO DE ORGANIZAÇÕES DA SOCIEDADE CIVIL, REDES E MOVIMENTOS SOCIAIS PARA PARTICIPAREM DO CONSELHO NACIONAL DE FOMENTO E COLABORAÇÃO – MANDATO 2026-2029 \n torna pública a abertura de Edital para selecionar organizações da sociedade civil, redes e movimentos sociais para comporem o Conselho Nacional de Fomento e Colaboração – Conf",
-   "prazo": "",
-   "mecanismo": "",
-   "tipo_item": "pagina",
-   "status": "CAPTURADA",
-   "elegibilidade": "a_verificar",
-   "tags": [],
-   "fonte_busca": "deepseek",
-   "consulta": "edital chamamento associa??o sem fins lucrativos 2026",
-   "doc_em": "2026-12-31",
-   "lineage": {
-    "fonte": "DeepSeek Search",
-    "url": "https://www.gov.br/secretariageral/pt-br/confoco/processo-seletivo/edital-confoco-01-2026.pdf",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "edital chamamento associa??o sem fins lucrativos 2026",
+    "url": "https://diariomunicipal.sc.gov.br/atos/8742367",
+    "capturado_em": "2027-01-02T12:13:31",
+    "consulta": "edital Fundo do Idoso 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
     "mecanismo": "OUTRO",
-    "prob": 0.6,
-    "confianca": 0.56,
+    "prob": 0.72,
+    "confianca": 0.69,
     "naturezas": {
-     "associacao": 0.85,
-     "fundacao": 0.63,
-     "cooperativa": 0.6,
-     "federacao": 0.7
+     "associacao": 0.46,
+     "fundacao": 0.4,
+     "cooperativa": 0.4,
+     "federacao": 0.3
     },
     "resultado": {
-     "prob": 0.17,
-     "base": "trecho",
-     "carga": 400
-    },
-    "cobra_resultado": "NAO_SE_APLICA",
-    "em": "2026-12-31",
-    "modelo": "jev-1.14.0"
-   }
-  },
-  {
-   "titulo": "FUNDAÇÃO JOAQUIM NABUCO DIRETORIA DE PESQUISAS SOCIAIS PROGRAMAS DE INICIAÇÃO CIENTÍFICA EDITAL IC nº 01/2026 - FUNDAÇÃO JOAQUIM NABUCO DIRETORIA DE PESQUISAS S",
-   "url": "https://www.gov.br/fundaj/pt-br/composicao/dipes-1/pibic/prorrogacao_-final-editalpibicgraduacao2026_2027-1.pdf",
-   "orgao": "www.gov.br",
-   "resumo": "# FUNDAÇÃO JOAQUIM NABUCO DIRETORIA DE PESQUISAS SOCIAIS PROGRAMAS DE INICIAÇÃO CIENTÍFICA EDITAL IC nº 01/2026 \n## I Retificação do EDITAL IC nº 01/2025 (Prorrogação das inscrições) \nA Fundação Joaquim Nabuco, por meio do Comitê Institucional dos Programas de Iniciação Científica, no uso de suas atribuições regulamentadas pelo Regimento aprovado pela Resolução Fundaj nº 572 de 29/09/2025,... tend",
-   "prazo": "",
-   "mecanismo": "EDITAL_PUBLICO",
-   "tipo_item": "edital",
-   "status": "CAPTURADA",
-   "elegibilidade": "a_verificar",
-   "tags": [],
-   "fonte_busca": "deepseek",
-   "consulta": "edital funda??o 2026 chamamento p?blico",
-   "doc_em": "2026-12-31",
-   "lineage": {
-    "fonte": "DeepSeek Search",
-    "url": "https://www.gov.br/fundaj/pt-br/composicao/dipes-1/pibic/prorrogacao_-final-editalpibicgraduacao2026_2027-1.pdf",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "edital funda??o 2026 chamamento p?blico",
-    "hash": null,
-    "versao": 1
-   },
-   "jev": {
-    "mecanismo": "OUTRO",
-    "prob": 0.98,
-    "confianca": 0.98,
-    "naturezas": {
-     "associacao": 0.08,
-     "fundacao": 0.6,
-     "cooperativa": 0.07,
-     "federacao": 0.09
-    },
-    "resultado": {
-     "prob": 0.09,
+     "prob": 0.16,
      "base": "documento",
-     "carga": 14000
+     "carga": 1888
     },
     "cobra_resultado": "NAO_SE_APLICA",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
@@ -794,7 +538,7 @@
    "titulo": "Finep lança edital de R$ 50 milhões para levar tecnologia a cooperativas de catadores",
    "url": "https://www.finep.gov.br/w/finep-lan%C3%A7a-edital-de-r-50-milh%C3%B5es-para-levar-tecnologia-a-cooperativas-de-catadores",
    "orgao": "www.finep.gov.br",
-   "resumo": "# Finep lança edital de R$ 50 milhões para levar tecnologia a cooperativas de catadores\nSeleção pública vai apoiar parcerias entre empresas inovadoras e organizações de catadores para desenvolver soluções que aumentem renda, produtividade e segurança no trabalho\n18/12/26 às 03:22\nA Finep lança hoje a seleção pública Soluções Tecnológicas para Cooperativas de Reciclagem, com R$ 50 milhões em recurs",
+   "resumo": "# Finep lança edital de R$ 50 milhões para levar tecnologia a cooperativas de catadores\nSeleção pública vai apoiar parcerias entre empresas inovadoras e organizações de catadores para desenvolver soluções que aumentem renda, produtividade e segurança no trabalho\n18/12/26 03:22\nA Finep lança hoje a seleção pública Soluções Tecnológicas para Cooperativas de Reciclagem, com R$ 50 milhões em recursos ",
    "prazo": "",
    "mecanismo": "LIR",
    "tipo_item": "edital",
@@ -804,130 +548,122 @@
     "reciclagem"
    ],
    "fonte_busca": "deepseek",
-   "consulta": "chamamento p?blico coleta seletiva cooperativa catadores 2026",
-   "doc_em": "2026-12-31",
+   "consulta": "chamamento p?blico coleta seletiva cooperativa catadores 2027",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
     "url": "https://www.finep.gov.br/w/finep-lan%C3%A7a-edital-de-r-50-milh%C3%B5es-para-levar-tecnologia-a-cooperativas-de-catadores",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "chamamento p?blico coleta seletiva cooperativa catadores 2026",
+    "capturado_em": "2027-01-02T12:13:31",
+    "consulta": "chamamento p?blico coleta seletiva cooperativa catadores 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
     "mecanismo": "OUTRO",
-    "prob": 0.72,
-    "confianca": 0.69,
+    "prob": 0.7,
+    "confianca": 0.67,
     "naturezas": {
      "associacao": 0.16,
-     "fundacao": 0.24,
-     "cooperativa": 0.09,
-     "federacao": 0.23
+     "fundacao": 0.26,
+     "cooperativa": 0.1,
+     "federacao": 0.25
     },
     "resultado": {
-     "prob": 0.58,
+     "prob": 0.59,
      "base": "documento",
      "carga": 6021
     },
     "cobra_resultado": "NAO_SE_APLICA",
-    "em": "2026-12-31",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
   {
-   "titulo": "Edital de Chamamento Público SNSA/MCID nº 01/2026",
-   "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico/edital-de-chamamento-publico-snsa-mcid-no-01-2026",
-   "orgao": "www.gov.br",
-   "resumo": "# Edital de Chamamento Público SNSA/MCID nº 01/2026\nPublicado em 06/07/2026 11h06\nApoio à Inclusão Socioeconômica de Mulheres Catadoras de Materiais Reutilizáveis e Recicláveis\nObjeto: seleção de organização da sociedade civil interessada em celebrar termo de fomento que tenha por objeto a execução de projetos apresentados por cooperativas e associações de catadoras e catadores de materiais reutil",
+   "titulo": "Assinaturas do documento \"CHAMADA PÚBLICA SMLCP Nº 011.000-SMLCP-2026 - revisado\"",
+   "url": "https://edicao.dom.sc.gov.br/2026/02/1770242406_edicao_146_4112_assinada.pdf",
+   "orgao": "edicao.dom.sc.gov.br",
+   "resumo": "Prefeitura Municipal de Florianópolis\nSecretaria Municipal do Meio Ambiente e Desenvolvimento\nEXTRATO DO TERCEIRO TERMO ADITIVO DO TERMO DE CREDENCIAMENTO\nNº 163/SMMADS/2023- PMF X COOPERATIVA DE TRABALHO BENEFICENTE DE\nCOLETORES DE MATERIAIS RECICLÁVEIS RENASCER 4R. \n com início em 08 de fevereiro de 2026 e término em 07 de fevereiro de 2027,...57, inciso II,...O Termo de Credenciamento referido ",
    "prazo": "",
-   "mecanismo": "LIR",
+   "mecanismo": "EDITAL_PUBLICO",
    "tipo_item": "edital",
    "status": "CAPTURADA",
    "elegibilidade": "a_verificar",
    "tags": [
-    "reciclagem"
+    "meio-ambiente"
    ],
    "fonte_busca": "deepseek",
-   "consulta": "chamamento p?blico coleta seletiva cooperativa catadores 2026",
-   "doc_em": "2026-12-31",
+   "consulta": "credenciamento cooperativa catadores prefeitura 2027",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
-    "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico/edital-de-chamamento-publico-snsa-mcid-no-01-2026",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "chamamento p?blico coleta seletiva cooperativa catadores 2026",
+    "url": "https://edicao.dom.sc.gov.br/2026/02/1770242406_edicao_146_4112_assinada.pdf",
+    "capturado_em": "2027-01-02T12:13:31",
+    "consulta": "credenciamento cooperativa catadores prefeitura 2027",
     "hash": null,
     "versao": 1
    },
    "jev": {
-    "mecanismo": "MROSC",
-    "prob": 1.0,
-    "confianca": 1.0,
+    "mecanismo": "OUTRO",
+    "prob": 0.91,
+    "confianca": 0.9,
     "naturezas": {
-     "associacao": 0.93,
-     "fundacao": 0.55,
-     "cooperativa": 0.85,
+     "associacao": 0.44,
+     "fundacao": 0.52,
+     "cooperativa": 0.41,
      "federacao": 0.29
     },
     "resultado": {
-     "prob": 0.82,
+     "prob": 0.11,
      "base": "documento",
      "carga": 14000
     },
-    "cobra_resultado": "RESULTADO",
-    "em": "2026-12-31",
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2027-01-02",
     "modelo": "jev-1.14.0"
    }
   },
   {
-   "titulo": "EDITAL DE CHAMAMENTO PÚBLICO 04/2026",
-   "url": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/assistencia-social-e-direitos-humanos/edital_04_26_publicado.pdf",
-   "orgao": "prefeitura.pbh.gov.br",
-   "resumo": "EDITAL DE CHAMAMENTO PÚBLICO 04/2026 \nSELEÇÃO DE ORGANIZAÇÃO DA SOCIEDADE CIVIL PARA A IMPLEMENTAÇÃO DO PROGRAMA MUNICIPAL DE ATENDIMENTO AOS CATADORES DE MATERIAIS RECICLÁVEIS AUTÔNOMOS (PMACRA) NO ÂMBITO DO MUNICÍPIO DE BELO HORIZONTE.\n por meio da SMASDH,... por meio deste Chamamento Público, selecionará propostas de Organizações da Sociedade Civil – OSC, regularmente constituídas, com sede ou ",
+   "titulo": "Finep lança edital de R$ 50 milhões para levar tecnologia a cooperativas de catadores",
+   "url": "https://faleconosco.finep.gov.br/en/web/guest/w/finep-lan%C3%A7a-edital-de-r-50-milh%C3%B5es-para-levar-tecnologia-a-cooperativas-de-catadores",
+   "orgao": "faleconosco.finep.gov.br",
+   "resumo": "# Finep lança edital de R$ 50 milhões para levar tecnologia a cooperativas de catadores\nSeleção pública vai apoiar parcerias entre empresas inovadoras e organizações de catadores para desenvolver soluções que aumentem renda, produtividade e segurança no trabalho\nPostado em:\n12/18/26 3:22 AM\nA Finep lança hoje a seleção pública Soluções Tecnológicas para Cooperativas de Reciclagem, com R$ 50 milhõe",
    "prazo": "",
    "mecanismo": "LIR",
    "tipo_item": "edital",
-   "status": "CAPTURADA",
+   "status": "PRE_INSCRICAO",
    "elegibilidade": "a_verificar",
    "tags": [
     "reciclagem"
    ],
    "fonte_busca": "deepseek",
-   "consulta": "chamamento p?blico coleta seletiva cooperativa catadores 2026",
-   "doc_em": "2026-12-31",
+   "consulta": "termo de fomento catadores reciclagem 2027",
+   "doc_em": "2027-01-02",
    "lineage": {
     "fonte": "DeepSeek Search",
-    "url": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/assistencia-social-e-direitos-humanos/edital_04_26_publicado.pdf",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "chamamento p?blico coleta seletiva cooperativa catadores 2026",
+    "url": "https://faleconosco.finep.gov.br/en/web/guest/w/finep-lan%C3%A7a-edital-de-r-50-milh%C3%B5es-para-levar-tecnologia-a-cooperativas-de-catadores",
+    "capturado_em": "2027-01-02T12:13:31",
+    "consulta": "termo de fomento catadores reciclagem 2027",
     "hash": null,
     "versao": 1
-   }
-  },
-  {
-   "titulo": "Termos de Fomento - TERMO DE FOMENTO N",
-   "url": "https://aderes.es.gov.br/GrupodeArquivos/termos-de-fomento",
-   "orgao": "aderes.es.gov.br",
-   "resumo": "TERMO DE FOMENTO N.º 043 -2026 E ANEXO I - ASCAMARE ASSOCIAÇÃO DE CATADORES DE MATERIAIS RECICLÁVEIS DE ECOPORANGA - 2026-QT8H9  | 23/11/2026  | pdf  | 2 MB  | Abrir  \nTERMO DE FOMENTO N.º 042 -2026 E ANEXO I - NUCLEO DE DESENVOLVIMENTO SOCIOAMBIENTAL E CULTURAL RECICLAFOLIA - 2026-BLWZ1  | 23/11/2026  | pdf  | 3 MB  | Abrir  \nTERMO DE FOMENTO N.º 033-2026 E ANEXO I - ASSOCIAÇÃO DE CATADORES DE MA",
-   "prazo": "",
-   "mecanismo": "MROSC",
-   "tipo_item": "edital",
-   "status": "CAPTURADA",
-   "elegibilidade": "a_verificar",
-   "tags": [
-    "cultura",
-    "meio-ambiente",
-    "reciclagem"
-   ],
-   "fonte_busca": "deepseek",
-   "consulta": "termo de fomento catadores reciclagem 2026",
-   "doc_em": "2026-12-31",
-   "lineage": {
-    "fonte": "DeepSeek Search",
-    "url": "https://aderes.es.gov.br/GrupodeArquivos/termos-de-fomento",
-    "capturado_em": "2026-12-31T09:22:26",
-    "consulta": "termo de fomento catadores reciclagem 2026",
-    "hash": null,
-    "versao": 1
+   },
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 0.68,
+    "confianca": 0.65,
+    "naturezas": {
+     "associacao": 0.14,
+     "fundacao": 0.24,
+     "cooperativa": 0.09,
+     "federacao": 0.25
+    },
+    "resultado": {
+     "prob": 0.53,
+     "base": "documento",
+     "carga": 5959
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2027-01-02",
+    "modelo": "jev-1.14.0"
    }
   },
   {
@@ -981,288 +717,181 @@
     "elegibilidade_nota": "Proponente deve ser produtora audiovisual com CNAE 59.11-1/01, 59.11-1/02 ou 59.11-1/99 (produtora registrada na Ancine). A Associação Berê Xikrin não é proponente direta; candidata a parceria com produtora registrada.",
     "parceria_necessaria": true
    },
-   "nota": "Pré-inscrição: página oficial exibe 'Edital e Inscrições: Em breve' em 23/12/2026; edital oficial previsto para janeiro/2027; prazo não publicado. Elegibilidade a verificar."
+   "nota": "Pré-inscrição: página oficial exibe 'Edital e Inscrições: Em breve' em 23/12/2026; edital oficial previsto para janeiro/2027; prazo não publicado. Elegibilidade a verificar.",
+   "jev": {
+    "mecanismo": "OUTRO",
+    "prob": 0.74,
+    "confianca": 0.71,
+    "naturezas": {
+     "associacao": 0.68,
+     "fundacao": 0.5,
+     "cooperativa": 0.57,
+     "federacao": 0.3
+    },
+    "resultado": {
+     "prob": 0.15,
+     "base": "trecho",
+     "carga": 400
+    },
+    "cobra_resultado": "NAO_SE_APLICA",
+    "em": "2027-01-02",
+    "modelo": "jev-1.14.0"
+   }
   },
   {
-   "titulo": "EDITAL DE CHAMAMENTO PÚBLICO PARA CREDENCIAMENTO - EDITAL DE CHAMAMENTO PÚBLICO PARA CREDENCIAMENTO",
-   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18239624000121/compras/2026/118/arquivos/1#1",
+   "titulo": "Edital de Chamamento Público nº 22/2027",
+   "url": "https://pncp.gov.br/app/editais/26994558000123/2027/3?utm_source=bidfinder&utm_medium=tender-page&utm_campaign=202611-official#1",
    "orgao": "GOV.BR",
-   "prazo": "2027-11-17",
+   "prazo": "2027-11-09",
    "prazo_origem": "bd-search",
-   "prazo_ctx": "As inscrições permanecerão abertas durante a vigência inicial do chamamento, até 17/11/2027, às 11h59, salvo prorrogação formal e publicada.",
+   "prazo_ctx": "Data fim de recebimento de propostas: 09/11/2027 18:00 (horário de Brasília)",
    "prazo_conf": "alta",
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "fonte": "pncp-busca"
   },
   {
-   "titulo": "Edital de Chamamento Público nº 00003/2026",
-   "url": "https://pncp.gov.br/app/editais/47970769000104/2026/152#1",
+   "titulo": "Página: 1 / 1 - prorrogado até a data de 10/03/2027.",
+   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/81650525000174/compras/2026/47/arquivos/1#10",
    "orgao": "GOV.BR",
-   "prazo": "2026-06-08",
+   "prazo": "2027-03-10",
    "prazo_origem": "bd-search",
-   "prazo_ctx": "Data fim de recebimento de propostas: 08/06/2026 23:59 (horário de Brasília)",
+   "prazo_ctx": "Pelo período de 12 (doze) meses, contados de 10/03/2026 a 10/03/2027, permanecerão abertas as inscrições para o Credenciamento Público a todos os interessados que atendam as normas",
    "prazo_conf": "alta",
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "fonte": "pncp-busca"
   },
   {
-   "titulo": "Praça Dezesseis de Setembro, nº 24 – CEP: 37440-000 – Caxambu-MG - Praça Dezesseis de Setembro, nº 24 – CEP: 37440-000 – Caxambu-MG",
-   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18008870000172/compras/2026/276/arquivos/1#1",
+   "titulo": "a partir do dia 13/11/2026 até o dia 08/10/2027, das 09:00 as 11:00 e 13:00 as 17:00 horas, procedimento para o CHAMAMENTO PÚBLI...",
+   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/24850216000104/compras/2026/644/arquivos/2#1",
    "orgao": "GOV.BR",
-   "prazo": "2026-11-29",
+   "prazo": "2027-10-08",
    "prazo_origem": "bd-search",
-   "prazo_ctx": "1.4 - PERÍODO DE APRESENTAÇÃO: De 30/10/2026 ao dia 29/11/2026, das 09:00 às 16:30 horas.",
+   "prazo_ctx": "a partir do dia 13/11/2026 até o dia 08/10/2027, das 09:00 as 11:00 e 13:00 as 17:00 horas, procedimento para o CHAMAMENTO PÚBLICO PARA CREDENCIAMENTO DE CÂMARAS DE ARBITRAGEM",
    "prazo_conf": "alta",
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "fonte": "pncp-busca"
   },
   {
-   "titulo": "Edital de Chamamento Público n° (2438) | 8-0/2026 - Edital de Chamamento Público n° (2438) | 8-0/2026",
-   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11359904000124/compras/2026/20/arquivos/10#1",
+   "titulo": "ANEXO I - CRONOGRAMA OFICIAL",
+   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76282656000106/compras/2026/771/arquivos/20#1",
    "orgao": "GOV.BR",
-   "prazo": "2027-06-16",
+   "prazo": "2027-01-19",
    "prazo_origem": "bd-search",
-   "prazo_ctx": "Data fim de recebimento de propostas: 16/06/2027 07:55 (horário de Brasília)",
+   "prazo_ctx": "| Encerramento das inscrições e Prazo final para o envio das propostas | 19/01/2027, às 23h59 |",
    "prazo_conf": "alta",
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "fonte": "pncp-busca"
   },
   {
-   "titulo": "Anexos: 2026_03_04_PNCP_PE_013_2026.pdf 2026_03_04_SAAE_PE_013_2026.pdf",
-   "url": "https://www.saaeaparecida.sp.gov.br/portal/download/licitacoes-anexos/nqxx-o/#49",
-   "orgao": "Saae Aparecida",
-   "prazo": "2026-03-18",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "Prazo final para o recebimento das propostas: 18/03/2026, às 08:30h.",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "Editeis",
-   "url": "https://www.pncp.gov.br/pncp-api/v1/orgaos/30965214000163/compras/2026/51/arquivos/4#1",
+   "titulo": "Última atualização 18/11/2026",
+   "url": "https://www.pncp.gov.br/pncp-api/v1/orgaos/01409580000138/compras/2027/6/arquivos/11#1",
    "orgao": "GOV.BR",
-   "prazo": "2030-12-31",
+   "prazo": "2026-12-07",
    "prazo_origem": "bd-search",
-   "prazo_ctx": "**Data fim de recebimento de propostas:** 31/12/2030 00:00 (horário de Brasília)",
+   "prazo_ctx": "Data fim de recebimento de propostas: 07/12/2026 09:00 (horário de Brasília)",
    "prazo_conf": "alta",
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "fonte": "pncp-busca"
   },
   {
-   "titulo": "Ministério da Saúde Secretaria-Executiva Departamento de Cooperação Técnica, Inovação e Desenvolvimento em Saúde Coordenação-Ger...",
-   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-07-2026-se-pronas/alteracao-do-edital-04-12.2026#1",
+   "titulo": "CRONOGRAMA",
+   "url": "https://semanadobrincar.prefeitura.sp.gov.br/documents/d/direitos_humanos/cronograma-1-pdf#1",
+   "orgao": "Estádio Municipal de Beisebol Mie Nishi",
+   "prazo": "2026-11-06",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "| Inscrição e entrega das propostas | 24/09/2026 a 06/11/2026 |",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2027-01-02",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "Edital nº 123892/2027 - Edital nº 123892/2027",
+   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01409580000138/compras/2027/11/arquivos/11#1",
    "orgao": "GOV.BR",
-   "prazo": "2026-10-26",
+   "prazo": "2026-12-09",
    "prazo_origem": "bd-search",
-   "prazo_ctx": "| 3 | Envio das propostas de projeto | 05/10/2026 a 26/10/2026 |",
+   "prazo_ctx": "Data fim de recebimento de propostas: 09/12/2026 09:00 (horário de Brasília)",
    "prazo_conf": "alta",
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
    "fonte": "pncp-busca"
   },
   {
-   "titulo": "Portal Nacional de Contratações Públicas",
-   "url": "https://www.pncp.gov.br/pncp-api/v1/orgaos/92401553000174/compras/2026/56/arquivos/4#1",
-   "orgao": "GOV.BR",
-   "prazo": "2027-08-05",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "Data fim de recebimento de propostas: 05/08/2027 00:00 (horário de Brasília)",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "Cronograma do Chamamento Público nº 01/2026",
-   "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/casosdesucessoempi/cronograma#1",
-   "orgao": "GOV.BR",
-   "prazo": "2026-07-31",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "2 | Inscrições | 23/06/2026 a 31/07/2026",
-   "prazo_conf": "alta",
-   "idioma": "outro",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "FASES DATA",
-   "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-25-2026/Alteracao_cronograma_04_11.pdf#1",
-   "orgao": "GOV.BR",
-   "prazo": "2026-08-12",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "Data limite para submissão das propostas | 12/08/2026",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "Edital",
-   "url": "https://www.pncp.gov.br/pncp-api/v1/orgaos/35050756000120/compras/2027/1/arquivos/3#1",
-   "orgao": "GOV.BR",
-   "prazo": "2027-03-12",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "Data fim de recebimento de propostas: 12/03/2027 10:00 (horário de Brasília)",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "Contratação 1/2026 | GanhaLicita",
-   "url": "https://ganhalicita.com.br/contratacao/d4e09b06-0ad5-4130-91ea-8f34c595cd0f/#1",
-   "orgao": "Contratação 009/2025 | GanhaLicita",
-   "prazo": "2026-05-07",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "Encerramento da Proposta\n\n07/05/2026 10:00",
-   "prazo_conf": "alta",
-   "idioma": "outro",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "PREGÃO ELETRÔNICO Nº 17/2026 - PREGÃO ELETRÔNICO Nº 17/2026",
-   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/43976166000150/compras/2026/55/arquivos/1#1",
-   "orgao": "GOV.BR",
-   "prazo": "2026-09-04",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "As propostas serão recebidas exclusivamente pela plataforma BNC até 04/09/2026, até às 9:00 horas, horário de Brasília.",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "AVISO DE LICITAÇÃO - CONCORRÊNCIA ELETRÔNICA Nº 006/2026 - PROCESSO INTERNO Nº 2233/2026. OBJETO: CONTRATAÇÃO DE EMPRESA DE ENGE...",
-   "url": "https://www.dosp.com.br/exibe_do.php?i=ODE4MzMz#6",
-   "orgao": "DiOE - Diário Oficial Eletrônico",
-   "prazo": "2026-06-26",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "Data final para recebimento das propostas: 26/06/2026, às 09h30min (horário de Brasília)",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "PREFEITURA MUNICIPAL DE INDAIATUBA - PREFEITURA MUNICIPAL DE INDAIATUBA",
-   "url": "https://www.pncp.gov.br/pncp-api/v1/orgaos/44733608000109/compras/2026/850/arquivos/1#1",
-   "orgao": "GOV.BR",
-   "prazo": "2026-10-05",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "Período para Apresentação das Propostas: Das 09:00h do dia 30/09/2026 às 08:59h do dia 05/10/2026",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "SÃO FRANCISCO DE GOIÁS, ESTADO DE GOIÁS - SÃO FRANCISCO DE GOIÁS, ESTADO DE GOIÁS",
-   "url": "https://www.pncp.gov.br/pncp-api/v1/orgaos/11335530000107/compras/2026/69/arquivos/1#1",
-   "orgao": "GOV.BR",
-   "prazo": "2026-12-02",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "02/12/2026 até às 08h00min",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "Documento - 8º dia útil (Dia do Vencimento / Sessão): 29/09/2026 (Terça-feira) - Incluído no cômputo",
-   "url": "https://pesquisa.apps.tcu.gov.br/documento/acordao-completo/*/NUMACORDAO%253A2921%2520ANOACORDAO%253A2026%2520COLEGIADO%253A%2522Plen%25C3%25A1rio%2522/DTRELEVANCIA%2520desc/0/sinonimos%253Dfalse#2",
-   "orgao": "Portal TCU",
-   "prazo": "2026-09-29",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "Data fim de recebimento de propostas: 29/09/2026 09:00",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "Alagoas, 25 de Novembro de 2026 • Diário Oficial dos Municípios do Estado de Alagoas • ANO XIV Nº 2940 - Os resultados da análise da documen",
-   "url": "https://www.diariomunicipal.com.br/ama/download/edicao/83CBC8F0#23",
-   "orgao": "Diário Oficial dos Municípios",
-   "prazo": "2026-12-28",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "RECEBIMENTO DAS PROPOSTAS TÉCNICAS E ENVELOPE DE DOCUMENTAÇÃO EXIGIDA: sede da prefeitura Municipal de Senador Rui Palmeira/AL, situada na Rua Santa Terezinha, nº 19,Centro, a part",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "EDITAL DE CONCORRÊNCIA - EDITAL DE CONCORRÊNCIA",
-   "url": "https://pncp.gov.br/pncp-api/v1/orgaos/54393491000107/compras/2026/85/arquivos/1#1",
-   "orgao": "GOV.BR",
-   "prazo": "2026-09-22",
-   "prazo_origem": "bd-search",
-   "prazo_ctx": "Recebimento das Propostas: De 01/09/2026 às 16h até 22/09/2026 às 9h",
-   "prazo_conf": "alta",
-   "idioma": "pt",
-   "mecanismo": "",
-   "tipo_item": "edital",
-   "doc_em": "2026-12-31",
-   "fonte": "pncp-busca"
-  },
-  {
-   "titulo": "PREFEITURA MUNICIPAL DE IGAPORÃ",
-   "url": "https://sai3.io.org.br/HandlerPublicacoesOutrosVeiculos.ashx?query=385%2f2026%2f9%2f16%2fDOU+17+09+26+(3).pdf#1",
+   "titulo": "11. CRONOGRAMA",
+   "url": "https://api.site.fapemig.br/wp-content/uploads/2026-10-08__178__12811__10-cronograma-3a-prorrogacao__3Uy7naHW.pdf#1",
    "orgao": "PNCP",
-   "prazo": "2026-09-30",
+   "prazo": "2026-07-15",
    "prazo_origem": "bd-search",
-   "prazo_ctx": "Data Limite Recebimento Propostas: 30.09.2026 às 08:00 (horário de Brasília).",
+   "prazo_ctx": "Fase 1 - Submissão das ideias inovadoras | 28/05/2026 | 15/07/2026",
+   "prazo_conf": "alta",
+   "idioma": "outro",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2027-01-02",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "PPP de adução de água bruta do Projeto São Francisco (PISF) por 30 anos | Licitações | Saneamento Ambiental",
+   "url": "https://saneamentoambiental.com.br/licitacoes/ppp-de-aducao-de-agua-bruta-do-projeto-sao-francisco-pisf-por-30-anos--03353358000196-1-000002-2027#1",
+   "orgao": "Saneamento Ambiental",
+   "prazo": "2027-03-05",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "Encerramento das propostas\n\n05/03/2027, 12:00",
    "prazo_conf": "alta",
    "idioma": "pt",
    "mecanismo": "",
    "tipo_item": "edital",
-   "doc_em": "2026-12-31",
+   "doc_em": "2027-01-02",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "Consulta ao mercado - TBG - Consulta ao mercado",
+   "url": "https://www.tbg.com.br/pt/consulta-ao-mercado?p_l_back_url=%2Fpt%2Fbusca%3Fq%3Ddiscord%2520hacker%25202022%252C%25E3%2580%2590TelegramChannel%253AKunghac%25E3%2580%2591hack%2520de%2520discord%252Cdiscord%2520servers%2520for%2520hacking%252Cdiscord%2520nitro%2520hacked%252Chack%2520a%2520discord%2520account%252Cdiscord%2520hacking%2520servers%252Cdiscord%2520id%2520hack%252Chackers%2520discord%2520server%252Cdiscord%2520keylogger%2520github%252Ckali%2520linux%2520discord%2520hack%252Chack%2520discord%2520ip%252C..%26category%3D115980%26delta%3D4%26modified%3Dpast-year&p_l_back_url_title=Busca#1",
+   "orgao": "Transportadora Brasileira Gasoduto Bolívia-Brasil SA (TBG)",
+   "prazo": "2026-09-17",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "Apresentação das propostas | 02/09/2026 | 17/09/2026",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2027-01-02",
+   "fonte": "pncp-busca"
+  },
+  {
+   "titulo": "Edital de Chamamento Público nº 4/2027",
+   "url": "https://www10.goiania.go.gov.br/DadosINTER/PUBLIC/arq_8119635.pdf#1",
+   "orgao": "Prefeitura de Goiânia",
+   "prazo": "2027-02-26",
+   "prazo_origem": "bd-search",
+   "prazo_ctx": "**Data fim de recebimento de propostas:** 26/02/2027 16:00 (horário de Brasília)",
+   "prazo_conf": "alta",
+   "idioma": "pt",
+   "mecanismo": "",
+   "tipo_item": "edital",
+   "doc_em": "2027-01-02",
    "fonte": "pncp-busca"
   }
  ],
- "jev_em": "2026-12-31"
+ "jev_em": "2027-01-02"
 }
